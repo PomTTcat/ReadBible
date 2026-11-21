@@ -1,0 +1,366 @@
+[
+  {
+    "id": "ten-plagues",
+    "bookId": "exodus",
+    "title": "十灾",
+    "subtitle": "从法老拒绝，到以色列人获准离开",
+    "reference": "出埃及记 7:8–12:36",
+    "summary": "十灾是一段跨越多章的连续叙事：摩西和亚伦奉命要求法老让以色列人离开埃及、事奉耶和华。法老反复拒绝或附加条件，灾祸逐步加深，直到长子之灾后才催促百姓离开。阅读的中心不仅是十种灾祸，也是奴役如何被打破、谁有权决定百姓的归属。",
+    "background": [
+      {
+        "title": "为什么发生？",
+        "text": "以色列人在埃及受奴役，神听见他们的哀声，呼召摩西领他们出来。摩西首次交涉后，法老反而加重劳役；十灾延续了这场关于释放与事奉的冲突。",
+        "reference": "出 2:23–25；3:7–12；5:1–23"
+      },
+      {
+        "title": "从哪里开始读？",
+        "text": "出7:8–13的杖变蛇是十灾之前的记号，不计为第一灾。第一灾从7:14开始；第十灾的预告、逾越节预备与实际发生需要连着第11、12章阅读。",
+        "reference": "出 7:8–14；11:1–12:36"
+      },
+      {
+        "title": "十灾怎样组成连续叙事？",
+        "text": "前九灾可以按三组阅读：每组前两灾记有向法老宣告的场面，第三灾直接进入施行；第十灾则与逾越节相连，构成高潮。这是根据叙事排列作出的阅读观察，经文没有给这三组另立标题。",
+        "reference": "出 7:14–10:29；11:1–12:36"
+      }
+    ],
+    "plagues": [
+      {
+        "number": 1,
+        "title": "水变血",
+        "reference": "出 7:14–25",
+        "summary": "尼罗河及埃及水源变血，鱼死、水发臭，埃及人寻找饮水。",
+        "response": "术士也照样行；法老转身回宫，没有把这事放在心上。",
+        "stages": [
+          {
+            "title": "清早在河边宣告",
+            "text": "摩西在法老往水边去时传达释放百姓的命令，并预告河水变血。亚伦在法老和臣仆眼前举杖击打河水。",
+            "reference": "出 7:14–21"
+          },
+          {
+            "title": "灾后仍不理会",
+            "text": "埃及人沿河挖地寻找饮水。叙事随后注明，耶和华击打河以后过了七天；没有交代术士所用水源。",
+            "reference": "出 7:22–25"
+          }
+        ],
+        "illustration": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/The_Phillip_Medhurst_Picture_Torah_303._Waters_of_the_Nile_turned_into_blood._Exodus_cap_7_vv_10-11._Caspar_Luyken.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Phillip_Medhurst_Picture_Torah_303._Waters_of_the_Nile_turned_into_blood._Exodus_cap_7_vv_10-11._Caspar_Luyken.jpg",
+          "credit": "Caspar Luyken / Phillip Medhurst",
+          "alt": "尼罗河的水变成血",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      },
+      {
+        "number": 2,
+        "title": "蛙灾",
+        "reference": "出 8:1–15",
+        "summary": "青蛙进入宫殿、卧房、炉灶和抟面盆，侵入日常生活。",
+        "response": "法老求摩西代祷，并答应放行；灾情缓解后又反悔。",
+        "stages": [
+          {
+            "title": "青蛙进入家中",
+            "text": "亚伦伸杖，青蛙上来遮满埃及。术士也使青蛙上来，法老却必须请摩西祈求耶和华使青蛙离开。",
+            "reference": "出 8:1–8"
+          },
+          {
+            "title": "缓解后的反悔",
+            "text": "法老指定次日除蛙；摩西呼求后，屋里、院中和田间的青蛙死亡，堆积发臭。法老见灾情松缓，就硬着心。",
+            "reference": "出 8:9–15"
+          }
+        ],
+        "illustration": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/The_Phillip_Medhurst_Picture_Torah_307._The_plague_of_frogs._Exodus_cap_8_vv_1-7._Jan_Luyken.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Phillip_Medhurst_Picture_Torah_307._The_plague_of_frogs._Exodus_cap_8_vv_1-7._Jan_Luyken.jpg",
+          "credit": "Jan Luyken / Phillip Medhurst",
+          "alt": "青蛙涌入埃及",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      },
+      {
+        "number": 3,
+        "title": "虱灾",
+        "reference": "出 8:16–19",
+        "summary": "亚伦击打尘土，尘土成为虱子，临到人和牲畜。",
+        "response": "术士无法仿行，承认这是神的作为；法老仍不听。",
+        "stages": [
+          {
+            "title": "没有重复预警场面",
+            "text": "这段直接记神吩咐亚伦击打地上的尘土，虱子便临到人和牲畜，没有像前两灾一样先记摩西向法老宣告。",
+            "reference": "出 8:16–17"
+          },
+          {
+            "title": "术士承认限度",
+            "text": "术士试图照样行却不能，向法老承认这是神的作为；他们的承认仍未使法老听从。",
+            "reference": "出 8:18–19"
+          }
+        ],
+        "illustration": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/William_de_Brailes_-_The_Third_Plague_of_Egypt_-_Gnats_(Exodus_8_-17)_-_Walters_W1065R_-_Full_Page.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:William_de_Brailes_-_The_Third_Plague_of_Egypt_-_Gnats_(Exodus_8_-17)_-_Walters_W1065R_-_Full_Page.jpg",
+          "credit": "William de Brailes / Walters Art Museum",
+          "alt": "虫灾的中世纪手稿插画"
+        }
+      },
+      {
+        "number": 4,
+        "title": "蝇灾",
+        "reference": "出 8:20–32",
+        "summary": "成群的苍蝇使埃及受害；经文明说歌珊地被分别出来。",
+        "response": "法老先准在埃及献祭，后准往旷野但不可走远；灾除后再次反悔。",
+        "stages": [
+          {
+            "title": "明确分别歌珊地",
+            "text": "神宣告使蝇群进入法老、臣仆和百姓的房屋，同时分别以色列人居住的歌珊地，使法老知道祂在这地中。",
+            "reference": "出 8:20–24"
+          },
+          {
+            "title": "两次附加条件",
+            "text": "法老先提出在埃及献祭；摩西说明冲突风险，并要求往旷野走三天。法老随后准许出去却不可走远，蝇群除去后又拒绝放行。",
+            "reference": "出 8:25–32"
+          }
+        ],
+        "illustration": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/6/65/Tissot_The_Plague_of_Flies.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Tissot_The_Plague_of_Flies.jpg",
+          "credit": "James Tissot",
+          "alt": "埃及遭遇蝇群"
+        }
+      },
+      {
+        "number": 5,
+        "title": "牲畜瘟疫",
+        "reference": "出 9:1–7",
+        "summary": "田间牲畜遭遇严重瘟疫；以色列人的牲畜被分别保全。",
+        "response": "法老查明以色列人的牲畜没有死亡，仍不放百姓走。",
+        "stages": [
+          {
+            "title": "预先指定时间",
+            "text": "警告针对田间的马、驴、骆驼、牛群和羊群，并说明以色列与埃及的牲畜将被分别。耶和华指定次日施行。",
+            "reference": "出 9:1–5"
+          },
+          {
+            "title": "查验仍未带来顺服",
+            "text": "法老差人查验，得知以色列人的牲畜没有死，却仍然不肯释放百姓。应结合“田间”的范围阅读牲畜死亡的概括表述。",
+            "reference": "出 9:6–7"
+          }
+        ],
+        "illustration": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/William_de_Brailes_-_The_Fifth_Plague_of_Egypt_-_Cattle_(Exodus_9_-1-6)_-_Walters_W1066R_-_Full_Page.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:William_de_Brailes_-_The_Fifth_Plague_of_Egypt_-_Cattle_(Exodus_9_-1-6)_-_Walters_W1066R_-_Full_Page.jpg",
+          "credit": "William de Brailes / Walters Art Museum",
+          "alt": "埃及牲畜遭遇瘟疫"
+        }
+      },
+      {
+        "number": 6,
+        "title": "疮灾",
+        "reference": "出 9:8–12",
+        "summary": "摩西扬起炉灰，人和牲畜身上生起泡的疮；术士也受害，无法站在摩西面前。",
+        "response": "这一灾的记述明确说耶和华使法老的心刚硬，法老仍不听。",
+        "stages": [
+          {
+            "title": "炉灰与起泡的疮",
+            "text": "摩西、亚伦取炉灰站在法老面前，摩西向天扬灰；灰尘遍及埃及，人和牲畜身上生疮。",
+            "reference": "出 9:8–10"
+          },
+          {
+            "title": "术士也无法站立",
+            "text": "术士因身上生疮，不能站在摩西面前。本段随即将法老不听的状态与耶和华使他刚硬相连。",
+            "reference": "出 9:11–12"
+          }
+        ],
+        "illustration": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Egyptian_plague_of_boils_in_the_Toggenburg_Bible_(black_and_white).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Egyptian_plague_of_boils_in_the_Toggenburg_Bible_(black_and_white).jpg",
+          "credit": "《托根堡圣经》",
+          "alt": "疮灾的黑白手稿插画"
+        }
+      },
+      {
+        "number": 7,
+        "title": "雹灾",
+        "reference": "出 9:13–35",
+        "summary": "冰雹夹着火降下，击打田间的人、牲畜与作物；敬畏警告的臣仆提前收进仆人和牲畜。",
+        "response": "法老承认犯罪、求止息雷雹；灾停后，他和臣仆又硬着心。",
+        "stages": [
+          {
+            "title": "警告中给出避灾行动",
+            "text": "神预告次日降下严重冰雹，吩咐把田间的人和牲畜收进屋里。法老臣仆中敬畏这话的人照做，不放在心上的仍将仆人和牲畜留在田间。",
+            "reference": "出 9:13–21"
+          },
+          {
+            "title": "破坏与暂时认罪",
+            "text": "雷、雹与火击打田野，歌珊地没有冰雹。亚麻和大麦受损，小麦和粗麦尚未长成，未受击打。法老认罪求停止，雷雹止息后再次拒绝。",
+            "reference": "出 9:22–35"
+          }
+        ],
+        "illustration": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/William_de_Brailes_-_The_Seventh_Plague_of_Egypt_-_Hail_(Exodus_9_-22-26)_-_Walters_W1067R_-_Full_Page.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:William_de_Brailes_-_The_Seventh_Plague_of_Egypt_-_Hail_(Exodus_9_-22-26)_-_Walters_W1067R_-_Full_Page.jpg",
+          "credit": "William de Brailes / Walters Art Museum",
+          "alt": "冰雹降在埃及的中世纪手稿插画"
+        }
+      },
+      {
+        "number": 8,
+        "title": "蝗灾",
+        "reference": "出 10:1–20",
+        "summary": "东风带来蝗虫，吃尽冰雹后剩下的植物；法老的臣仆已劝他放人。",
+        "response": "法老只愿让男子去；灾来后求赦免，蝗虫被风吹去后仍不放行。",
+        "stages": [
+          {
+            "title": "臣仆催促法老放人",
+            "text": "摩西预告蝗虫将吃尽冰雹剩下的作物。臣仆指出埃及已经败坏；法老询问谁要去，听见老少、儿女和牲畜都要同行，便只准男子离开。",
+            "reference": "出 10:1–11"
+          },
+          {
+            "title": "东风带来，西风带走",
+            "text": "摩西伸杖后，东风吹了一昼夜，带来蝗虫。法老急忙认罪求代祷；耶和华使西风把蝗虫吹入红海，法老仍不放人。",
+            "reference": "出 10:12–20"
+          }
+        ],
+        "illustration": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Holman_The_Plague_of_Locusts.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Holman_The_Plague_of_Locusts.jpg",
+          "credit": "1890 年《霍尔曼圣经》插画",
+          "alt": "蝗群遮蔽天空，田间的人举手抵挡"
+        }
+      },
+      {
+        "number": 9,
+        "title": "黑暗之灾",
+        "reference": "出 10:21–29",
+        "summary": "埃及遍地黑暗三天，人不能相见；以色列人的住处却有亮光。",
+        "response": "法老准许妇孺同行，却要留下羊群牛群；摩西坚持牲畜也须带走，双方决裂。",
+        "stages": [
+          {
+            "title": "三天浓密黑暗",
+            "text": "摩西向天伸手，埃及陷入浓密黑暗。经文强调三天中人不能相见，也不能离开原处；以色列人的住处都有亮光。",
+            "reference": "出 10:21–23"
+          },
+          {
+            "title": "连牲畜也不能留下",
+            "text": "法老愿让妇孺同行，但要求留下牛羊。摩西解释牲畜也要用来事奉，在到达之前尚不知道所需，因而不能留下一蹄。法老愤怒赶走摩西。",
+            "reference": "出 10:24–29"
+          }
+        ],
+        "illustration": {
+          "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/034.The_Ninth_Plague._Darkness.jpg/960px-034.The_Ninth_Plague._Darkness.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:034.The_Ninth_Plague._Darkness.jpg",
+          "credit": "古斯塔夫·多雷",
+          "alt": "黑暗笼罩下的人群"
+        }
+      },
+      {
+        "number": 10,
+        "title": "长子之灾",
+        "reference": "出 11:1–10；12:1–36",
+        "summary": "摩西预告最后一灾；以色列人按吩咐预备逾越节、在门框门楣涂血。午夜埃及长子被击杀，遍地哀哭。",
+        "response": "法老夜间召摩西、亚伦，催促以色列人带着牲畜离开。",
+        "stages": [
+          {
+            "title": "预告与逾越节预备",
+            "text": "最后一灾的预告包括从法老到婢女的长子及牲畜头生的。以色列家庭按吩咐选羊羔、宰杀、涂血，并在当夜吃烤肉、无酵饼和苦菜，作好出发准备。",
+            "reference": "出 11:1–10；12:1–13、21–28"
+          },
+          {
+            "title": "审判、哀哭与放行",
+            "text": "午夜埃及长子遭击杀，法老夜间召摩西、亚伦，准百姓及牛羊离开。埃及人催促他们走，并给他们金器、银器和衣裳；本主题在12:36结束。",
+            "reference": "出 12:29–36"
+          }
+        ],
+        "illustration": {
+          "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/035.The_Firstborn_of_the_Egyptians_Are_Slain.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:035.The_Firstborn_of_the_Egyptians_Are_Slain.jpg",
+          "credit": "古斯塔夫·多雷",
+          "alt": "长子之灾后，家人在死者身旁哀悼"
+        }
+      }
+    ],
+    "chapters": [
+      {
+        "title": "第7章｜交涉的开端与水变血",
+        "text": "先以杖变蛇显明冲突，再记第一灾；法老仍拒绝听从。",
+        "reference": "出 7:8–25"
+      },
+      {
+        "title": "第8章｜灾除之后的反悔",
+        "text": "蛙、虱、蝇三灾接续发生。术士的能力显出限度，法老的允诺也一再落空；蝇灾明确提出歌珊地的分别。",
+        "reference": "出 8:1–32"
+      },
+      {
+        "title": "第9章｜灾祸加重与警告中的余地",
+        "text": "牲畜瘟疫、疮灾与雹灾使冲突加深。雹灾前发出避灾警告，部分埃及臣仆听从；法老灾后再次刚硬。",
+        "reference": "出 9:1–35"
+      },
+      {
+        "title": "第10章｜附带条件的放行",
+        "text": "蝗灾与黑暗之灾中，法老试图限定谁能离开、牲畜是否留下；摩西坚持百姓和牲畜一同出去。",
+        "reference": "出 10:1–29"
+      },
+      {
+        "title": "第11章｜最后一灾的预告",
+        "text": "摩西宣告长子之灾将到，埃及将有大哀哭，随后百姓会被催促离开。",
+        "reference": "出 11:1–10"
+      },
+      {
+        "title": "第12章｜逾越节与离开的转折",
+        "text": "逾越节的吩咐穿插在最后一灾中。百姓按命令预备；长子之灾发生后，法老催促他们离开。12:37起转入出发的叙事。",
+        "reference": "出 12:1–36"
+      }
+    ],
+    "insights": [
+      {
+        "title": "目的：认识耶和华，并释放百姓事奉祂",
+        "text": "叙事反复说明灾祸的目的在于使人认识耶和华。释放也有方向：百姓离开奴役，去事奉神。",
+        "reference": "出 7:5、17；8:1；9:14–16；10:1–2"
+      },
+      {
+        "title": "法老的刚硬有多种表述",
+        "text": "经文既说法老自己硬着心，也说他的心刚硬，又说耶和华使他的心刚硬。阅读时应同时保留这些表述，观察法老持续的拒绝与叙事中的神圣审判，不用一句话抹平全部张力。",
+        "reference": "出 8:15、32；9:12、34–35；10:20"
+      },
+      {
+        "title": "分别与回应，不宜简化成族群标签",
+        "text": "多处经文明确区分埃及与以色列，但并非每一灾都用相同方式说明。雹灾中也有埃及臣仆听从警告；逾越节则要求以色列家庭实际顺服预备。",
+        "reference": "出 8:22–23；9:4、20–21、26；10:23；12:21–28"
+      },
+      {
+        "title": "第十灾与逾越节需要一起读",
+        "text": "长子之灾是带来死亡与哀哭的严肃审判。经文同时记下逾越节的记号、保护与世代记念，使读者从灾祸进入拯救的记忆。",
+        "reference": "出 11:4–6；12:12–14、26–30"
+      }
+    ],
+    "questions": [
+      {
+        "title": "法老的答应，为什么一再没有成为行动？",
+        "text": "比较蛙灾、蝇灾和雹灾之后的反应，观察处境缓解时他的选择。思考：我是否也把暂时的脱困当作改变本身？",
+        "reference": "出 8:8–15、28–32；9:27–35"
+      },
+      {
+        "title": "法老想保留哪些控制权？",
+        "text": "把“在本地献祭”“不可走远”“只有男子去”“留下牲畜”放在一起读，观察每次条件怎样限制离开与事奉。",
+        "reference": "出 8:25–28；10:8–11、24–26"
+      },
+      {
+        "title": "警告出现时，人如何回应？",
+        "text": "对照雹灾前听从警告的臣仆和不放在心上的人，观察敬畏如何表现为实际行动。应用时不应据此断言今天某场灾难是对某个人或群体的惩罚。",
+        "reference": "出 9:18–21"
+      },
+      {
+        "title": "为什么要把这件事讲给下一代？",
+        "text": "经文把认识神与家庭中的讲述、记念联系起来。思考：怎样讲述这段故事，才能同时认真面对受苦、审判与拯救？",
+        "reference": "出 10:1–2；12:24–27"
+      }
+    ],
+    "notes": [
+      "本文为经文概括与阅读辅助，不代替完整经文；章节与节号按常见中文圣经编排。",
+      "“虱”“蝇”等灾名沿用常见中文译名；不同译本对虫类名称可能有不同译法。",
+      "9:6对牲畜死亡使用概括性表述，9:3先限定田间牲畜，9:19又提到可收进屋的牲畜；不应据此写成埃及从此已无任何牲畜。",
+      "十灾与埃及诸神的逐一对应属于解释性研究，本页不把未经论证的对应表写作经文明说。",
+      "这是首个主题样板，尚未经过专门资料审核；《出埃及记》的其他主题待整理。"
+    ]
+  }
+]

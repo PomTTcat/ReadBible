@@ -1,3 +1,4 @@
+import { topicPage } from './components/topic.js';
 import { chapterRecords } from './components/chapter-records.js';
 import { readingGuide } from './components/reading-guide.js';
 import { loadData } from './data.js';
@@ -29,8 +30,9 @@ try {
     return block;
   }
   function home() {
-    main.append(intro('READ / CONNECT / EXPLORE', '从一章开始，看见更大的脉络。', '沿着书卷阅读，在人物关系、地点与事件之间自由切换。'));
+    main.append(intro('READ / CONNECT / EXPLORE', '沿着主题阅读，看见更大的脉络。', '沿着书卷阅读，在人物关系、地点与事件之间自由切换。'));
     const samples = el('div', 'sample-links');
+    samples.append(link('主题样板   出埃及记 · 十灾 →', '#/book/exodus/topic/ten-plagues', 'sample-card'));
     samples.append(link('01   创世记 4章 · 展开人物关系 →', '#/book/genesis/4', 'sample-card'), link('02   列王纪上 12章 · 沿时间看地图 →', '#/book/1-kings/12', 'sample-card'));
     main.append(samples);
     const heading = el('div', 'section-heading');heading.append(el('h2', '', '书卷目录'), el('span', 'muted small', `已有 ${data.catalog.length} 卷样本 · 其余书卷待录入`));
@@ -40,12 +42,22 @@ try {
       const item = link('', `#/book/${book.id}`, 'book-card');
       item.append(el('span', 'eyebrow', book.section), el('h3', '', book.name), el('span', 'muted', `${book.chapters} 章`));
       const ready = data.chapters.filter(c => c.bookId === book.id).map(c => c.number);
-      item.append(el('span', 'small book-status', ready.length ? `示例：第 ${ready.join('、')} 章` : '目录已建 · 内容待整理'));
+      item.append(el('span', 'small book-status', book.navigation === 'topics' ? `${data.topics.filter(t => t.bookId === book.id).length} 个主题已整理` : ready.length ? `示例：第 ${ready.join('、')} 章` : '目录已建 · 内容待整理'));
       books.append(item);
     }
     main.append(books);
   }
   function bookPage(book) {
+    if (book.navigation === 'topics') {
+      main.append(link('← 书卷目录', '#/', 'breadcrumb'), intro(book.section, book.name, '按主题阅读完整事件，进入主题后查看经过、章节概括与思考。当前先收录十灾，其余主题待整理。'));
+      const grid = el('div', 'book-grid');
+      for (const topic of data.topics.filter(t => t.bookId === book.id)) {
+        const card = link('', `#/book/${book.id}/topic/${topic.id}`, 'book-card');
+        card.append(el('span', 'eyebrow', topic.reference), el('h2', '', topic.title), el('p', 'muted', topic.subtitle));
+        grid.append(card);
+      }
+      main.append(grid); return;
+    }
     main.append(link('← 书卷目录', '#/', 'breadcrumb'), intro(book.section, book.name, '选择章节。带圆点的章节已有图表样本，其余章节保留整理入口。'));
     const grid = el('div', 'chapter-grid');
     for (let number = 1; number <= book.chapters; number++) {
@@ -134,6 +146,7 @@ try {
       const book = data.catalog.find(b => b.id === parts[1]);
       const number = Number(parts[2]);
       if (book && parts.length === 2) bookPage(book);
+      else if (book && parts.length === 4 && parts[2] === 'topic' && data.topics.some(t => t.bookId === book.id && t.id === parts[3])) topicPage(main, book, data.topics.find(t => t.bookId === book.id && t.id === parts[3]), intro);
       else if (book && parts.length === 3 && Number.isInteger(number) && number >= 1 && number <= book.chapters) chapterPage(book, number);
       else main.append(intro('404', '没有找到这个章节', '请从书卷目录重新选择。'), link('返回目录', '#/', 'text-link'));
     } else if (parts[0] === 'people') {
