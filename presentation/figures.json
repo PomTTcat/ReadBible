@@ -802,5 +802,17 @@
     "kind": "reading-guide",
     "guideId": "genesis-39-guide",
     "title": "约瑟在埃及：所发生的事与指控"
+  },
+  {
+    "id": "genesis-49-guide",
+    "kind": "reading-guide",
+    "guideId": "genesis-49-guide",
+    "title": "雅各临终的话：逐人读十二个儿子"
+  },
+  {
+    "id": "exodus-25-guide",
+    "kind": "reading-guide",
+    "guideId": "exodus-25-guide",
+    "title": "会幕器物：约柜、陈设饼桌与金灯台"
   }
 ]
