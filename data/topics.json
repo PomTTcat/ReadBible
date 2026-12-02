@@ -374,6 +374,16 @@
         "title": "约柜、陈设饼桌与灯台",
         "href": "#/book/exodus/25",
         "summary": "查看25章器物、施恩座与两个基路伯的参考照片。"
+      },
+      {
+        "title": "献祭与祭司礼仪",
+        "href": "#/topics/sacrifices",
+        "summary": "接着看祭司就职、日常献祭、洗濯与圣物的专用规定。"
+      },
+      {
+        "title": "会幕的建造与立起",
+        "href": "#/topics/tabernacle-building",
+        "summary": "35–40章：从吩咐转入制作、完工检查、立起与同在。"
       }
     ],
     "notes": [
@@ -652,6 +662,1333 @@
         "title": "World English Bible · Exodus 28",
         "url": "https://ebible.org/engwebp/EXO28.htm"
       }
-    ]
+    ],
+    "scriptureChapters": [
+      26,
+      27,
+      28
+    ],
+    "bookId": "exodus"
+  },
+  {
+    "id": "sacrifices",
+    "title": "献祭与祭司礼仪",
+    "subtitle": "谁来献、什么时候献、祭物到哪里去，以及服事之前怎样预备。",
+    "scope": "出埃及记29–30章 · 关联31章背景",
+    "intro": "把祭司就职、日常献祭与圣所礼仪放在一起读。先分清时间，再看每项规定；这里整理的是出埃及记的这一组指示，后续相关经文可继续加入。",
+    "scriptureChapters": [
+      29,
+      30,
+      31
+    ],
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-01",
+      "review": "待内容审核"
+    },
+    "overview": {
+      "title": "先分清：就职礼、每天与每年",
+      "columns": [
+        "场景",
+        "时间",
+        "主要内容",
+        "经文"
+      ],
+      "rows": [
+        [
+          "承接圣职",
+          "七天的就职礼",
+          "公牛与两只公绵羊的规定；每天一牛作赎罪祭明确见29:36。不能当作永远每天的同一菜单。",
+          {
+            "bookId": "exodus",
+            "chapter": 29,
+            "verseStart": 1,
+            "verseEnd": 37
+          }
+        ],
+        [
+          "常献的燔祭",
+          "每天早晨、黄昏",
+          "两只一岁羊羔，早晚各一只；配细面、油与酒。",
+          {
+            "bookId": "exodus",
+            "chapter": 29,
+            "verseStart": 38,
+            "verseEnd": 42
+          }
+        ],
+        [
+          "烧香",
+          "每天早晨、黄昏",
+          "整理灯与点灯时，在香坛烧香；不在香坛献燔祭或素祭。",
+          {
+            "bookId": "exodus",
+            "chapter": 30,
+            "verseStart": 7,
+            "verseEnd": 9
+          }
+        ],
+        [
+          "香坛赎罪之礼",
+          "一年一次",
+          "用赎罪祭牲的血在香坛角上行礼，不是每天多献一只动物的说明。",
+          {
+            "bookId": "exodus",
+            "chapter": 30,
+            "verseStart": 10,
+            "verseEnd": 10
+          }
+        ]
+      ]
+    },
+    "related": [
+      {
+        "title": "会幕与祭司：空间、器物与衣袍",
+        "href": "#/topics/tabernacle",
+        "summary": "先认识院子与幔子，再理解这些礼仪发生在哪里。"
+      },
+      {
+        "title": "约柜、陈设饼桌与金灯台",
+        "href": "#/book/exodus/25",
+        "summary": "器物结构、尺寸与已授权的模型照片。"
+      },
+      {
+        "title": "会幕的建造与立起",
+        "href": "#/topics/tabernacle-building",
+        "summary": "35–40章：从吩咐转入制作、完工检查、立起与同在。"
+      }
+    ],
+    "notes": [
+      "本主题覆盖出29:1–46、30:1–38；31章作为工匠、安息日与石版的相关背景单列。不是整部圣经献祭制度的总表。",
+      "这是给摩西的指示；实际举行亚伦就职礼见利未记8章，此处不把指示等同已经发生的叙事。",
+      "祭物去向必须按具体祭类与场景判断；不能把“剩到早晨烧掉”套到全部祭物上。",
+      "耳、手、脚的抹血动作照经文说明；本段未逐一解释其象征意义。"
+    ],
+    "sources": [
+      {
+        "title": "World English Bible · Exodus 29",
+        "url": "https://ebible.org/engwebp/EXO29.htm"
+      },
+      {
+        "title": "World English Bible · Exodus 30",
+        "url": "https://ebible.org/engwebp/EXO30.htm"
+      },
+      {
+        "title": "World English Bible · Exodus 31",
+        "url": "https://ebible.org/engwebp/EXO31.htm"
+      }
+    ],
+    "sections": [
+      {
+        "id": "ordination",
+        "title": "承接圣职：预备、献祭与食用圣物",
+        "description": "一次完整的就职礼主题：人怎样预备，三只祭牲分别怎样处理。",
+        "blocks": [
+          {
+            "id": "preparation",
+            "title": "洗身、穿衣与膏抹",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 29,
+              "verseStart": 1,
+              "verseEnd": 9
+            },
+            "summary": "先预备祭牲与无酵饼，再把亚伦和儿子带到会幕门口。",
+            "details": [
+              "预备一只公牛犊、两只无残疾公绵羊，以及细麦面做的无酵饼、调油饼和薄饼。",
+              "用水洗身；亚伦穿戴指定圣衣、受膏；儿子穿内袍、束带、包裹头巾。",
+              "亚伦与儿子的服装不完全相同，可与28章服饰主题对照。"
+            ],
+            "flow": [
+              "预备祭物与饼",
+              "会幕门口洗身",
+              "穿戴指定圣衣",
+              "亚伦受膏"
+            ],
+            "assetId": "timna-high-priest",
+            "note": "流程为段落提要，不替代经文的全部动作；模型照片仅展示服饰，不是就职礼现场。"
+          },
+          {
+            "id": "bull",
+            "title": "公牛：赎罪祭",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 29,
+              "verseStart": 10,
+              "verseEnd": 14
+            },
+            "summary": "公牛不是供祭司吃的一餐；血、脂油与其余部分有不同去向。",
+            "details": [
+              "亚伦和儿子按手在牛头上；牛在会幕门口宰杀。",
+              "血抹坛角，其余倒在坛脚；盖脏脂油、肝上的网子与两肾及其脂油烧在坛上。",
+              "皮、肉、粪在营外烧；本段没有把牛肉分给祭司吃。"
+            ],
+            "flow": [
+              "按手、宰杀",
+              "血：坛角与坛脚",
+              "脂油等：坛上烧",
+              "皮、肉、粪：营外烧"
+            ]
+          },
+          {
+            "id": "first-ram",
+            "title": "第一只公绵羊：燔祭",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 29,
+              "verseStart": 15,
+              "verseEnd": 18
+            },
+            "summary": "第一只羊全羊献在坛上，不是留下可食部分后再处理剩菜。",
+            "details": [
+              "亚伦和儿子按手；宰杀后血洒在坛周围。",
+              "羊切块，洗净五脏和腿，连块子带头一起烧在坛上。"
+            ],
+            "flow": [
+              "按手、宰杀",
+              "血洒坛周围",
+              "分块并洗净",
+              "全羊坛上烧"
+            ]
+          },
+          {
+            "id": "second-ram",
+            "title": "第二只公绵羊：承接圣职",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 29,
+              "verseStart": 19,
+              "verseEnd": 25
+            },
+            "summary": "这一只与上一只用途不同：血用于祭司与坛，指定部分作为摇祭后烧在坛上。",
+            "details": [
+              "血抹亚伦和儿子的右耳垂、右手大拇指、右脚大拇指，并洒坛周围。",
+              "取膏油和坛上的血弹在他们与衣服上，使人与衣服一同成圣。",
+              "指定脂油、肥尾、两肾、右腿等，加三种饼各一，先放在他们手上作摇祭，再在坛上烧。"
+            ],
+            "flow": [
+              "按手、宰杀",
+              "血用于右耳、右手、右脚及坛",
+              "血与膏油弹在人和衣服上",
+              "指定部分与饼：摇祭后坛上烧"
+            ],
+            "note": "“听从、服事、行走”等象征解读不是这段逐项明说的解释。"
+          },
+          {
+            "id": "portions",
+            "title": "摇祭与祭司的份",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 29,
+              "verseStart": 26,
+              "verseEnd": 28
+            },
+            "summary": "本次就职礼的分配，与随后提到的常例，需要分别阅读。",
+            "details": [
+              "29:26把承接圣职公绵羊的胸作摇祭，作为摩西的份。",
+              "29:27–28继而说明以色列人平安祭中，胸与腿作为亚伦和儿子的常得之份。",
+              "本次就职羊的右腿已在29:22–25列入坛上焚烧的部分，不能把常例反套回来。"
+            ],
+            "note": "摇祭、举祭描述呈献方式；不能仅凭“摇”字就认定那一份一定由谁吃。"
+          },
+          {
+            "id": "succession",
+            "title": "衣服与继任者",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 29,
+              "verseStart": 29,
+              "verseEnd": 30
+            },
+            "summary": "圣衣传给继任亚伦职分的子孙，承接职分时穿七天。",
+            "details": [
+              "这里讲继任祭司的圣衣与七日穿戴，不是每天换一位祭司。"
+            ]
+          },
+          {
+            "id": "meal",
+            "title": "哪些能吃？剩下怎么办？",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 29,
+              "verseStart": 31,
+              "verseEnd": 34
+            },
+            "summary": "亚伦和儿子在会幕门口吃承接圣职的羊肉与筐内的饼；剩到次晨的必须烧掉。",
+            "details": [
+              "羊肉要在圣处煮；这份圣物只给指定的人吃，外人不能吃。",
+              "若肉或饼剩到早晨，必须用火烧，不再吃，因为是圣物。",
+              "这条规定针对本段的圣物食用，不表示公牛、燔祭羊或每天的燔祭羊羔先让人吃。"
+            ],
+            "flow": [
+              "指定羊肉在圣处煮",
+              "亚伦与儿子吃肉和饼",
+              "余下留到次晨",
+              "用火烧，不再吃"
+            ]
+          },
+          {
+            "id": "seven-days",
+            "title": "七天就职与祭坛成圣",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 29,
+              "verseStart": 35,
+              "verseEnd": 37
+            },
+            "summary": "七天照吩咐承接圣职，并为坛行赎罪、膏抹与分别为圣。",
+            "details": [
+              "29:35要求按前面的吩咐举行七天；29:36明确每天献一只公牛作赎罪祭。",
+              "七天为坛行赎罪、使其成圣；不把七日规定扩大成长期每天一牛两只公绵羊。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "daily",
+        "title": "日常献祭与祭物去向",
+        "description": "把每日常献与七日就职分开，再用一张表回答“是不是都吃，剩下烧掉”。",
+        "blocks": [
+          {
+            "id": "daily-offering",
+            "title": "每天早晚的常献",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 29,
+              "verseStart": 38,
+              "verseEnd": 42
+            },
+            "summary": "长期日常规定是每天两只一岁的羊羔，早晚各一只，作燔祭。",
+            "details": [
+              "每只羊羔配细面一伊法的十分之一、捣成的油一欣的四分之一，以及酒一欣的四分之一作奠祭；黄昏照早晨的安排。",
+              "羊羔作燔祭，不是分给祭司吃的就职羊肉。",
+              "这里没有规定长期每天同时献一只公牛；公牛的每日规定属于前面的七日就职。"
+            ],
+            "flow": [
+              "早晨：一只羊羔 + 配献",
+              "黄昏：一只羊羔 + 配献",
+              "世世代代常献的燔祭"
+            ],
+            "comparison": {
+              "title": "祭物去向对照：不要混用",
+              "columns": [
+                "祭物／场景",
+                "坛上／营外",
+                "谁吃／剩余规定",
+                "经文"
+              ],
+              "rows": [
+                [
+                  "就职公牛",
+                  "脂油等坛上烧；皮、肉、粪营外烧",
+                  "本段不分牛肉给祭司。",
+                  {
+                    "bookId": "exodus",
+                    "chapter": 29,
+                    "verseStart": 10,
+                    "verseEnd": 14
+                  }
+                ],
+                [
+                  "第一只公绵羊",
+                  "全羊坛上烧",
+                  "不留作祭司的一餐。",
+                  {
+                    "bookId": "exodus",
+                    "chapter": 29,
+                    "verseStart": 15,
+                    "verseEnd": 18
+                  }
+                ],
+                [
+                  "承接圣职公绵羊与饼",
+                  "指定部分与饼摇祭后坛上烧",
+                  "指定肉和饼供亚伦与儿子吃；剩到次晨烧掉。",
+                  {
+                    "bookId": "exodus",
+                    "chapter": 29,
+                    "verseStart": 19,
+                    "verseEnd": 34
+                  }
+                ],
+                [
+                  "每天早晚羊羔",
+                  "作常献燔祭",
+                  "不是“先吃、余下才烧”。",
+                  {
+                    "bookId": "exodus",
+                    "chapter": 29,
+                    "verseStart": 38,
+                    "verseEnd": 42
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "id": "presence",
+            "title": "献祭指向相会与同住",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 29,
+              "verseStart": 43,
+              "verseEnd": 46
+            },
+            "summary": "本段最后强调神使会幕、坛与祭司成圣，并住在以色列人中间作他们的神。",
+            "details": [
+              "出埃及的叙述在此与同住相连：百姓认识领他们出埃及的耶和华。",
+              "不把礼仪简化为食物数量表，也不将献祭描述为人能自动操控神同在的办法。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holy-service",
+        "title": "圣所日常礼仪与专用之物",
+        "description": "香坛、洗濯、膏油、圣香与赎价银相关联，但并非都属于动物献祭。",
+        "blocks": [
+          {
+            "id": "incense-altar",
+            "title": "香坛与铜坛分开",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 30,
+              "verseStart": 1,
+              "verseEnd": 10
+            },
+            "summary": "香坛在法柜前的幔外，早晚烧香；不是把外院铜坛缩小后移进去。",
+            "details": [
+              "皂荚木包精金，长宽各1肘、高2肘；有角、金环与包金抬杠。",
+              "亚伦早晨整理灯、黄昏点灯时烧香。",
+              "不可在香坛献异样的香、燔祭、素祭，也不可浇奠祭；每年一次用赎罪祭牲的血在坛角行赎罪之礼。"
+            ],
+            "flow": [
+              "幔外：香坛",
+              "早晨整理灯时烧香",
+              "黄昏点灯时烧香",
+              "每年一次：坛角赎罪之礼"
+            ],
+            "note": "香坛是包金、烧香用；外院铜坛承接燔祭等。两坛的用途不能互换。"
+          },
+          {
+            "id": "census",
+            "title": "数点时的半舍客勒",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 30,
+              "verseStart": 11,
+              "verseEnd": 16
+            },
+            "summary": "被数点者为生命交赎价，作为会幕使用；这是数点场景，不是每日祭牲。",
+            "details": [
+              "二十岁及以上归入被数者的，每人按圣所的平交半舍客勒，富者不多、贫者不少。",
+              "本段不把它规定为每天交一次，也不将银子等同可食祭物。"
+            ]
+          },
+          {
+            "id": "washing",
+            "title": "进会幕与近坛前洗濯",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 30,
+              "verseStart": 17,
+              "verseEnd": 21
+            },
+            "summary": "铜盆和盆座放在会幕与坛之间，供亚伦和儿子洗手洗脚。",
+            "details": [
+              "进会幕或就近坛前供职时必须洗濯；经文以严肃的生死后果强调此规例。",
+              "与29:4就职前洗身相对照：此处是供职时洗手洗脚，不能合成同一个只做一次的动作。",
+              "本段没有给盆的长宽高或容量。"
+            ],
+            "flow": [
+              "会幕与坛之间：铜盆",
+              "洗手、洗脚",
+              "进会幕或近坛供职"
+            ]
+          },
+          {
+            "id": "anointing-oil",
+            "title": "圣膏油：分别人和器物",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 30,
+              "verseStart": 22,
+              "verseEnd": 33
+            },
+            "summary": "圣膏油用于会幕、器物与祭司的分别为圣，不是一般私人香油。",
+            "details": [
+              "流质没药500舍客勒，香肉桂250、菖蒲250、桂皮500，橄榄油一欣，按调香之法配制。",
+              "膏会幕、约柜、桌、灯台、香坛、燔祭坛与洗濯盆等，也膏亚伦和儿子。",
+              "不可照配方仿制私用或用于非指定之人；这不取消本段明令对祭司的膏抹。"
+            ],
+            "note": "古代材料名称有译法差异；保留经文单位，不补造现代植物学身份或精确重量换算。"
+          },
+          {
+            "id": "holy-incense",
+            "title": "圣香：同样是专用",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 30,
+              "verseStart": 34,
+              "verseEnd": 38
+            },
+            "summary": "圣香与圣膏油分别有配料和用途，不是同一配方。",
+            "details": [
+              "和合本列拿他弗、施喜列、喜利比拿与净乳香，各等分；按调香之法制成、加盐，部分捣细放在会幕内法柜前。",
+              "不可照样配制给自己闻；经文强调为耶和华分别为圣。"
+            ],
+            "note": "材料的现代辨认存在分歧，这里不提供自制操作或把不确定物种当作定论。"
+          }
+        ]
+      },
+      {
+        "id": "related-background",
+        "title": "相关背景：制作、安息日与石版",
+        "description": "31章结束这组山上的指示；作为相关背景单列，避免硬塞进献祭步骤。",
+        "blocks": [
+          {
+            "id": "craftspeople",
+            "title": "谁制作这些器物与圣衣？",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 31,
+              "verseStart": 1,
+              "verseEnd": 11
+            },
+            "summary": "比撒列与亚何利亚伯等工匠受托制作会幕、器物、圣衣、膏油与香。",
+            "details": [
+              "比撒列属犹大支派，亚何利亚伯属但支派；神赐智慧与技能，让他们按吩咐制作。",
+              "这是制作人员与工作范围的委任，不能据此认定所有工匠同时担任祭司。"
+            ]
+          },
+          {
+            "id": "sabbath",
+            "title": "安息日仍须遵守",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 31,
+              "verseStart": 12,
+              "verseEnd": 17
+            },
+            "summary": "在制作会幕的指示之后，安息日仍是以色列人与神之间的约的记号。",
+            "details": [
+              "六日做工，第七日安息；这段也保留对亵渎与做工的严厉刑罚规定。",
+              "本段没有展开安息日祭牲安排；不凭此自行取消29章常献，也不从别处补出新的每日数量。"
+            ]
+          },
+          {
+            "id": "tablets",
+            "title": "山上指示的结束",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 31,
+              "verseStart": 18,
+              "verseEnd": 18
+            },
+            "summary": "神把两块法版交给摩西，作为这段山上说话的结束。",
+            "details": [
+              "本节转向法版，不是新增献祭动作。后面的金牛犊叙事宜另立主题。"
+            ]
+          }
+        ]
+      }
+    ],
+    "bookId": "exodus"
+  },
+  {
+    "id": "tabernacle-building",
+    "title": "会幕的建造与立起",
+    "subtitle": "从百姓甘心奉献，到工匠完成制作、摩西检查，再到会幕立起与荣光充满。",
+    "scope": "出埃及记35–40章 · 与25–31章指示对照",
+    "scriptureChapters": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "intro": "把六章作为一条完整的叙事线来读。制作内容按帐幕、器物与圣衣归在一起；材料统计、完工检查及立起则分别看。原有图表和模型照片继续共用。",
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-01",
+      "review": "待内容审核"
+    },
+    "overview": {
+      "title": "从吩咐到完成：对照阅读",
+      "columns": [
+        "主题",
+        "先前的指示",
+        "制作／完成",
+        "继续观察"
+      ],
+      "rows": [
+        [
+          "甘心献礼",
+          {
+            "bookId": "exodus",
+            "chapter": 25,
+            "verseStart": 1,
+            "verseEnd": 9
+          },
+          {
+            "bookId": "exodus",
+            "chapter": 35,
+            "verseStart": 4,
+            "verseEnd": 29
+          },
+          "材料充足后停止收取（36:1–7）。"
+        ],
+        [
+          "帐幕覆盖与骨架",
+          {
+            "bookId": "exodus",
+            "chapter": 26,
+            "verseStart": 1,
+            "verseEnd": 37
+          },
+          {
+            "bookId": "exodus",
+            "chapter": 36,
+            "verseStart": 8,
+            "verseEnd": 38
+          },
+          "内幔、罩棚、竖板、闩与门帘。"
+        ],
+        [
+          "约柜与施恩座",
+          {
+            "bookId": "exodus",
+            "chapter": 25,
+            "verseStart": 10,
+            "verseEnd": 22
+          },
+          {
+            "bookId": "exodus",
+            "chapter": 37,
+            "verseStart": 1,
+            "verseEnd": 9
+          },
+          "两个基路伯与施恩座的连接、朝向。"
+        ],
+        [
+          "桌子与灯台",
+          {
+            "bookId": "exodus",
+            "chapter": 25,
+            "verseStart": 23,
+            "verseEnd": 40
+          },
+          {
+            "bookId": "exodus",
+            "chapter": 37,
+            "verseStart": 10,
+            "verseEnd": 24
+          },
+          "器物已做成，还要在40章安置使用。"
+        ],
+        [
+          "香坛、膏油与圣香",
+          {
+            "bookId": "exodus",
+            "chapter": 30,
+            "verseStart": 1,
+            "verseEnd": 38
+          },
+          {
+            "bookId": "exodus",
+            "chapter": 37,
+            "verseStart": 25,
+            "verseEnd": 29
+          },
+          "制作对应30章相关段落，不是涵盖30章全部项目。"
+        ],
+        [
+          "铜坛与院子",
+          {
+            "bookId": "exodus",
+            "chapter": 27,
+            "verseStart": 1,
+            "verseEnd": 19
+          },
+          {
+            "bookId": "exodus",
+            "chapter": 38,
+            "verseStart": 1,
+            "verseEnd": 20
+          },
+          "洗濯盆另对应30:17–21。"
+        ],
+        [
+          "祭司圣衣",
+          {
+            "bookId": "exodus",
+            "chapter": 28,
+            "verseStart": 1,
+            "verseEnd": 43
+          },
+          {
+            "bookId": "exodus",
+            "chapter": 39,
+            "verseStart": 1,
+            "verseEnd": 31
+          },
+          "反复留意照吩咐完成的措辞。"
+        ],
+        [
+          "立起会幕",
+          {
+            "bookId": "exodus",
+            "chapter": 40,
+            "verseStart": 1,
+            "verseEnd": 16
+          },
+          {
+            "bookId": "exodus",
+            "chapter": 40,
+            "verseStart": 17,
+            "verseEnd": 33
+          },
+          "部件完工、立起会幕、荣光充满是不同节点。"
+        ]
+      ]
+    },
+    "notes": [
+      "按主题收拢经文，不表示页面顺序完全等于逐日施工顺序。经文没有交代各项工作的详细日程。",
+      "制作段落复用前面已维护的图表与照片；模型为现代复原，不是建造过程现场照片。云彩与荣光不配作声称真实的实景图。",
+      "重量保留他连得与舍客勒，不强换公斤；材料统计不是现代采购清单或价格预算。",
+      "本主题将35–40章合读；32–34章的金牛犊、代求与重新立约仍是不同叙事主题。"
+    ],
+    "sources": [
+      {
+        "title": "World English Bible · Exodus 35",
+        "url": "https://ebible.org/engwebp/EXO35.htm"
+      },
+      {
+        "title": "World English Bible · Exodus 36",
+        "url": "https://ebible.org/engwebp/EXO36.htm"
+      },
+      {
+        "title": "World English Bible · Exodus 37",
+        "url": "https://ebible.org/engwebp/EXO37.htm"
+      },
+      {
+        "title": "World English Bible · Exodus 38",
+        "url": "https://ebible.org/engwebp/EXO38.htm"
+      },
+      {
+        "title": "World English Bible · Exodus 39",
+        "url": "https://ebible.org/engwebp/EXO39.htm"
+      },
+      {
+        "title": "World English Bible · Exodus 40",
+        "url": "https://ebible.org/engwebp/EXO40.htm"
+      }
+    ],
+    "related": [
+      {
+        "title": "会幕与祭司：结构、器物与衣袍",
+        "href": "#/topics/tabernacle",
+        "summary": "共用前面已整理的图形、尺寸、现代模型照片与说明。"
+      },
+      {
+        "title": "献祭与祭司礼仪",
+        "href": "#/topics/sacrifices",
+        "summary": "对照分别为圣、洗濯、烧香与献祭的指示。"
+      },
+      {
+        "title": "25章器物资料",
+        "href": "#/book/exodus/25",
+        "summary": "约柜、两个基路伯、桌子与灯台的共用参考。"
+      }
+    ],
+    "sections": [
+      {
+        "id": "offering",
+        "title": "奉献与工匠",
+        "description": "不只有材料：甘心奉献、手艺、教导与安息日都在准备中。",
+        "blocks": [
+          {
+            "id": "sabbath",
+            "title": "开始前先说安息日",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 35,
+              "verseStart": 1,
+              "verseEnd": 3
+            },
+            "summary": "摩西召集会众，先重申安息日，再提出会幕工作。",
+            "details": [
+              "六日做工，第七日为圣安息日；这段也包括违犯的严厉刑罚。",
+              "安息日不可在住处生火的规定照经文保留，不扩写成现代施工规范。"
+            ]
+          },
+          {
+            "id": "call",
+            "title": "邀请献材料与参与制作",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 35,
+              "verseStart": 4,
+              "verseEnd": 19
+            },
+            "summary": "愿意的人带来材料，有智慧的人前来制作所吩咐的项目。",
+            "details": [
+              "材料包含金银铜、线与细麻、毛皮木材、灯油香料和宝石。",
+              "制作清单从帐幕、器物到院子、圣衣，是整体工作范围。"
+            ],
+            "flow": [
+              "甘心带来材料",
+              "有智慧的人参与",
+              "按吩咐制作"
+            ]
+          },
+          {
+            "id": "participation",
+            "title": "男女与首领一同参与",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 35,
+              "verseStart": 20,
+              "verseEnd": 29
+            },
+            "summary": "有人带金饰与木料，有妇女亲手纺线，首领带宝石、油与香料。",
+            "details": [
+              "不是只有金属有价值，纺织与手工也成为这项工作的组成。",
+              "经文强调甘心，不把个人奉献量编造成排名。"
+            ]
+          },
+          {
+            "id": "craftspeople",
+            "title": "工匠有技能，也能教导",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 35,
+              "verseStart": 30,
+              "verseEnd": 35
+            },
+            "summary": "比撒列与亚何利亚伯受赐智慧，既能制作，也能教导。",
+            "details": [
+              "比撒列属犹大支派，亚何利亚伯属但支派。",
+              "金属、宝石、木作、雕刻、刺绣与编织共同参与；不把所有制作都归成单人独力完成。"
+            ]
+          },
+          {
+            "id": "enough",
+            "title": "材料够了，停止继续收取",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 36,
+              "verseStart": 1,
+              "verseEnd": 7
+            },
+            "summary": "工匠从摩西领材料，百姓每天仍带来；工匠报告有余，摩西便传令停止奉献。",
+            "details": [
+              "材料“够作一切当作的物，而且有余”；不是越多越继续收。",
+              "这里的停止指为这项圣所工程带来的奉献，不等于废除一切奉献。"
+            ],
+            "flow": [
+              "工匠领用材料",
+              "百姓继续带来",
+              "工匠报告已经有余",
+              "摩西传令停止收取"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "making",
+        "title": "帐幕、器物与圣衣的制作",
+        "description": "按物件分组，与已有资料相连；本段重点是从“要做”转为“做了”。",
+        "blocks": [
+          {
+            "id": "coverings",
+            "title": "覆盖与内幔织成",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 36,
+              "verseStart": 8,
+              "verseEnd": 19
+            },
+            "summary": "细麻彩线内幔、山羊毛罩棚与皮盖按指示制作。",
+            "details": [
+              "十幅内幔五幅一组，以金钩连接；山羊毛十一幅分五幅与六幅，以铜钩连接。",
+              "材料、层次与尺寸详细图沿用帐幕结构主题；不把这些重复文字当成另一座帐幕。"
+            ],
+            "diagram": "layers",
+            "related": [
+              {
+                "title": "查看共用帐幕结构",
+                "href": "#/topics/tabernacle?section=structure"
+              }
+            ]
+          },
+          {
+            "id": "frames",
+            "title": "竖板、银座与闩做成",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 36,
+              "verseStart": 20,
+              "verseEnd": 34
+            },
+            "summary": "包金竖板落在银座上，横闩把板连接起来。",
+            "details": [
+              "南北各二十块，西面与拐角合八块；每板两银座。",
+              "中闩从一端通到另一端；具体拐角复原仍沿用前面的不确定性说明。"
+            ],
+            "diagram": "frame",
+            "related": [
+              {
+                "title": "查看结构说明",
+                "href": "#/topics/tabernacle?section=structure"
+              }
+            ]
+          },
+          {
+            "id": "curtains",
+            "title": "隔幔与门帘完成",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 36,
+              "verseStart": 35,
+              "verseEnd": 38
+            },
+            "summary": "隔幔与门帘分别制作，支撑的柱数和底座材质不同。",
+            "details": [
+              "隔幔绣基路伯，配四柱及银座；门帘配五柱及铜座。",
+              "它们是已做好的部件，正式立起、安置在40章继续叙述。"
+            ]
+          },
+          {
+            "id": "ark",
+            "title": "约柜与施恩座",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 37,
+              "verseStart": 1,
+              "verseEnd": 9
+            },
+            "summary": "比撒列制作约柜、抬杠、施恩座及两个基路伯。",
+            "details": [
+              "柜为皂荚木包金；基路伯与施恩座连成一体，彼此相向，脸朝施恩座。",
+              "与25章指示对读，可查看约柜尺寸、外观模型与内部参考。"
+            ],
+            "assetId": "osnis-ark-cherubim",
+            "related": [
+              {
+                "title": "查看约柜尺寸与内部补充图",
+                "href": "#/book/exodus/25"
+              }
+            ]
+          },
+          {
+            "id": "table",
+            "title": "陈设饼桌与配套器皿",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 37,
+              "verseStart": 10,
+              "verseEnd": 16
+            },
+            "summary": "桌子、环、抬杠与精金器皿制作完成。",
+            "details": [
+              "此时叙述制作；实际安置与摆饼在40:22–23。"
+            ],
+            "assetId": "timna-showbread-table",
+            "related": [
+              {
+                "title": "查看桌子共用资料",
+                "href": "#/book/exodus/25"
+              }
+            ]
+          },
+          {
+            "id": "lampstand",
+            "title": "金灯台及七灯盏",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 37,
+              "verseStart": 17,
+              "verseEnd": 24
+            },
+            "summary": "主干、枝子、杯球花连为一体，七个灯盏与相关器具也做成。",
+            "details": [
+              "两侧各三枝，加中央灯台；经文仍未给长宽高，不补造尺寸。"
+            ],
+            "assetId": "timna-menorah",
+            "related": [
+              {
+                "title": "查看灯台共用资料",
+                "href": "#/book/exodus/25"
+              }
+            ]
+          },
+          {
+            "id": "incense",
+            "title": "香坛、圣膏油与圣香",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 37,
+              "verseStart": 25,
+              "verseEnd": 29
+            },
+            "summary": "香坛包金，配金环与抬杠；膏油与香按调香之法做成。",
+            "details": [
+              "香坛用途、位置与限制沿用30章礼仪资料；铜坛和香坛不合并。"
+            ],
+            "related": [
+              {
+                "title": "查看香坛与专用圣物",
+                "href": "#/topics/sacrifices?section=holy-service"
+              }
+            ]
+          },
+          {
+            "id": "altar",
+            "title": "铜坛完成",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 38,
+              "verseStart": 1,
+              "verseEnd": 7
+            },
+            "summary": "燔祭坛、铜网、抬杠与配套铜器做成，坛身中空。",
+            "details": [
+              "与27章指示对读；制作的完成不等于这里已展开整套献祭。"
+            ],
+            "diagram": "altar",
+            "assetId": "timna-courtyard",
+            "related": [
+              {
+                "title": "查看院子与铜坛",
+                "href": "#/topics/tabernacle?section=court"
+              }
+            ]
+          },
+          {
+            "id": "basin",
+            "title": "铜镜成为洗濯盆的材料",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 38,
+              "verseStart": 8,
+              "verseEnd": 8
+            },
+            "summary": "洗濯盆与盆座用会幕门前服事妇人的铜镜制作。",
+            "details": [
+              "这节交代材料来源；不自行补定盆的尺寸、容量或妇人服事的具体制度。"
+            ],
+            "related": [
+              {
+                "title": "查看洗濯的礼仪用途",
+                "href": "#/topics/sacrifices?section=holy-service"
+              }
+            ]
+          },
+          {
+            "id": "court",
+            "title": "院帷、柱座与东门",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 38,
+              "verseStart": 9,
+              "verseEnd": 20
+            },
+            "summary": "院子的围帷、柱座、门帘与橛子制作完成。",
+            "details": [
+              "长边100肘、短边50肘；东门帘20肘，高5肘。",
+              "复用院子示意，不补造各器物之间的精确间距。"
+            ],
+            "diagram": "court",
+            "assetId": "timna-courtyard"
+          },
+          {
+            "id": "ephod",
+            "title": "以弗得与肩石",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 39,
+              "verseStart": 1,
+              "verseEnd": 7
+            },
+            "summary": "圣衣开始制作；金子锤薄切成线，织入以弗得，肩石刻上名字。",
+            "details": [
+              "35章的工匠技能在此成为具体制作；肩石作以色列人的纪念石。"
+            ],
+            "assetId": "timna-high-priest",
+            "related": [
+              {
+                "title": "查看祭司服饰资料",
+                "href": "#/topics/tabernacle?section=garments"
+              }
+            ]
+          },
+          {
+            "id": "breastpiece",
+            "title": "胸牌做成并系牢",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 39,
+              "verseStart": 8,
+              "verseEnd": 21
+            },
+            "summary": "胸牌叠为两层，镶十二块石，金链与蓝带使它连在以弗得上。",
+            "details": [
+              "四行各三块，刻十二支派的名字；不把石块编号当成经文明列的支派配对表。"
+            ],
+            "diagram": "breastplate",
+            "related": [
+              {
+                "title": "查看胸牌阅读提醒",
+                "href": "#/topics/tabernacle?section=garments"
+              }
+            ]
+          },
+          {
+            "id": "robe",
+            "title": "外袍、内袍与金牌",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 39,
+              "verseStart": 22,
+              "verseEnd": 31
+            },
+            "summary": "蓝袍、交替的铃铛与石榴、细麻衣物和冠冕上的金牌都完成。",
+            "details": [
+              "额牌刻“归耶和华为圣”；亚伦与儿子的衣物继续分别说明。",
+              "这段是制衣，不等于已经举行29章的全部承接圣职礼。"
+            ],
+            "diagram": "priest",
+            "assetId": "timna-high-priest"
+          }
+        ]
+      },
+      {
+        "id": "inspection",
+        "title": "材料统计与完工检查",
+        "description": "把金银铜的记录与摩西的检查放在一起，区分部件做成和整座立起。",
+        "blocks": [
+          {
+            "id": "accounts",
+            "title": "谁负责统计？材料用了多少？",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 38,
+              "verseStart": 21,
+              "verseEnd": 31
+            },
+            "summary": "按摩西吩咐，由利未人经手、祭司亚伦的儿子以他玛负责的记录，列出金银铜用量。",
+            "details": [
+              "金：29他连得730舍客勒；银：100他连得1775舍客勒；铜：70他连得2400舍客勒。",
+              "银来自603550名被数点者，每人半舍客勒；其中100他连得用于100个银座，其余用于柱钩、柱顶和杆子。",
+              "铜用于门座、铜坛及铜网器具、院座、橛子等。经文没有逐件列出所有器物各用多少金料。"
+            ],
+            "comparison": {
+              "title": "材料记录：保留经文单位",
+              "columns": [
+                "材料",
+                "记录数量",
+                "说明",
+                "经文"
+              ],
+              "rows": [
+                [
+                  "金",
+                  "29他连得 + 730舍客勒",
+                  "圣所工程所用金；不补造逐器物分配。",
+                  {
+                    "bookId": "exodus",
+                    "chapter": 38,
+                    "verseStart": 24,
+                    "verseEnd": 24
+                  }
+                ],
+                [
+                  "银",
+                  "100他连得 + 1775舍客勒",
+                  "数点赎价与银座、柱钩等。",
+                  {
+                    "bookId": "exodus",
+                    "chapter": 38,
+                    "verseStart": 25,
+                    "verseEnd": 28
+                  }
+                ],
+                [
+                  "铜",
+                  "70他连得 + 2400舍客勒",
+                  "坛、座、器具与橛子等。",
+                  {
+                    "bookId": "exodus",
+                    "chapter": 38,
+                    "verseStart": 29,
+                    "verseEnd": 31
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "id": "delivery",
+            "title": "全部部件带到摩西面前",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 39,
+              "verseStart": 32,
+              "verseEnd": 41
+            },
+            "summary": "制作工作完成，帐幕、器物、院子部件与圣衣一并交到摩西面前。",
+            "details": [
+              "清单包含约柜、施恩座、桌、灯台、香坛、铜坛、洗濯盆与圣衣等。",
+              "“作完”是制作阶段的节点；第40章才给出立起日期并叙述安放。"
+            ],
+            "flow": [
+              "完成制作",
+              "汇齐帐幕与器物",
+              "把圣衣等带来",
+              "交到摩西面前"
+            ]
+          },
+          {
+            "id": "inspection",
+            "title": "摩西检查并祝福",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 39,
+              "verseStart": 42,
+              "verseEnd": 43
+            },
+            "summary": "摩西看见百姓照耶和华所吩咐的完成，就为他们祝福。",
+            "details": [
+              "验收标准落在“照所吩咐的”，不只是工艺漂亮或材料昂贵。",
+              "制作的完成与神荣光充满帐幕也不是同一件事。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "erection",
+        "title": "立起、安置与同在",
+        "description": "第二年正月初一立起；叙事最后转向云彩与荣光，以及百姓行程。",
+        "blocks": [
+          {
+            "id": "instructions",
+            "title": "立起与分别为圣的吩咐",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 40,
+              "verseStart": 1,
+              "verseEnd": 16
+            },
+            "summary": "神吩咐正月初一立起会幕、安置器物、膏抹器物与祭司。",
+            "details": [
+              "约柜在幔内；桌与灯台安置，香坛在法柜前，铜坛在会幕门前，盆在会幕与坛之间。",
+              "也吩咐洗身、穿圣衣、膏亚伦和儿子，使他们供职。",
+              "这是指示段，40:16总括摩西照做；这里不重复编写利8章的完整按立过程。"
+            ]
+          },
+          {
+            "id": "erecting",
+            "title": "第二年正月初一立起",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 40,
+              "verseStart": 17,
+              "verseEnd": 19
+            },
+            "summary": "经文给出日期：出埃及后的第二年，正月初一；摩西安座、竖板、穿闩、立柱并铺盖。",
+            "details": [
+              "这个日期不是开工日期；经文未由此给出各项制作所费天数。"
+            ],
+            "flow": [
+              "安座、竖板",
+              "穿闩、立柱",
+              "铺帐幕罩棚与顶盖"
+            ],
+            "diagram": "frame"
+          },
+          {
+            "id": "inside",
+            "title": "约柜入内，圣所器物安放",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 40,
+              "verseStart": 20,
+              "verseEnd": 28
+            },
+            "summary": "法版放进约柜，施恩座安在柜上；约柜入幔内，桌、灯台、香坛依次安放。",
+            "details": [
+              "桌在北面、灯台在南面；摆饼、点灯、烧香，并挂帐幕门帘。",
+              "此处香坛已经明说，可与只展示26章器物位置的旧图区分。"
+            ],
+            "flow": [
+              "法版入柜、安施恩座",
+              "约柜入内、挂隔幔",
+              "北面摆桌与饼、南面点灯",
+              "安香坛、烧香、挂门帘"
+            ],
+            "assetId": "timna-sanctuary-interior"
+          },
+          {
+            "id": "outside",
+            "title": "铜坛、洗濯盆与院子",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 40,
+              "verseStart": 29,
+              "verseEnd": 33
+            },
+            "summary": "铜坛安在会幕门口；盆中盛水供洗手洗脚，院子与院门立起。",
+            "details": [
+              "摩西献上燔祭、素祭；摩西、亚伦与儿子在盆处洗手洗脚。",
+              "立起院子与门帘后，叙述说摩西完了工。"
+            ],
+            "flow": [
+              "铜坛安放、献祭",
+              "盆在会幕与坛之间",
+              "供职时洗手洗脚",
+              "立院子与院门，完工"
+            ]
+          },
+          {
+            "id": "glory",
+            "title": "云彩遮盖，荣光充满",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 40,
+              "verseStart": 34,
+              "verseEnd": 35
+            },
+            "summary": "云彩遮盖会幕，耶和华的荣光充满帐幕，摩西当时不能进去。",
+            "details": [
+              "这不是工匠加上的最后一道材料，而是叙事中神同在的临到。",
+              "摩西当时不能进入；这段突出荣光充满的临在，而非新的建造动作。"
+            ]
+          },
+          {
+            "id": "journey",
+            "title": "云彩与百姓行程",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 40,
+              "verseStart": 36,
+              "verseEnd": 38
+            },
+            "summary": "云彩收上去，百姓起行；若不收上去，就不动身。",
+            "details": [
+              "白日云彩在帐幕上，夜间云中有火，显在全体以色列人眼前。",
+              "全书结尾从“建好了”转向“神同在并引导行程”。"
+            ],
+            "flow": [
+              "云彩收上去 → 起行",
+              "云彩不收上去 → 等候"
+            ],
+            "note": "这是行程条件对照，不是两步连续都要发生的操作。"
+          }
+        ]
+      }
+    ],
+    "bookId": "exodus"
   }
 ]

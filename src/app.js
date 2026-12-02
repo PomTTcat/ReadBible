@@ -34,7 +34,8 @@ try {
     const samples = el('div', 'sample-links');
     samples.append(link('主题样板   出埃及记 · 十灾 →', '#/book/exodus/topic/ten-plagues', 'sample-card'));
     samples.append(link('01   创世记 4章 · 展开人物关系 →', '#/book/genesis/4', 'sample-card'), link('02   列王纪上 12章 · 沿时间看地图 →', '#/book/1-kings/12', 'sample-card'));
-    main.append(samples,link('主题阅读：会幕与祭司 · 出埃及记25–28章 →','#/topics/tabernacle','sample-card'));
+    main.append(samples);
+    for(const topic of data.topics)main.append(link('主题阅读：'+topic.title+' →','#/topics/'+topic.id,'sample-card'));
     const heading = el('div', 'section-heading');heading.append(el('h2', '', '书卷目录'), el('span', 'muted small', `已有 ${data.catalog.length} 卷样本 · 其余书卷待录入`));
     main.append(heading);
     const books = el('div', 'book-grid');
@@ -42,7 +43,7 @@ try {
       const item = link('', `#/book/${book.id}`, 'book-card');
       item.append(el('span', 'eyebrow', book.section), el('h3', '', book.name), el('span', 'muted', `${book.chapters} 章`));
       const ready = data.chapters.filter(c => c.bookId === book.id).map(c => c.number);
-      item.append(el('span', 'small book-status', book.navigation === 'topics' ? `${data.topics.filter(t => t.bookId === book.id || (book.id === 'exodus' && t.id === 'tabernacle')).length} 个主题已整理` : ready.length ? `示例：第 ${ready.join('、')} 章` : '目录已建 · 内容待整理'));
+      item.append(el('span', 'small book-status', book.navigation === 'topics' ? `${data.topics.filter(t => t.bookId === book.id).length} 个主题已整理` : ready.length ? `示例：第 ${ready.join('、')} 章` : '目录已建 · 内容待整理'));
       books.append(item);
     }
     main.append(books);
@@ -51,7 +52,7 @@ try {
     if (book.navigation === 'topics') {
       main.append(link('← 书卷目录', '#/', 'breadcrumb'), intro(book.section, book.name, '按主题阅读完整事件，进入主题后查看经过、章节概括与思考。'));
       const grid = el('div', 'book-grid');
-      for (const topic of data.topics.filter(t => t.bookId === book.id || (book.id === 'exodus' && t.id === 'tabernacle'))) {
+      for (const topic of data.topics.filter(t => t.bookId === book.id)) {
         const card = link('', topic.sections ? `#/topics/${topic.id}` : `#/book/${book.id}/topic/${topic.id}`, 'book-card');
         card.append(el('span', 'eyebrow', topic.reference || topic.scope), el('h2', '', topic.title), el('p', 'muted', topic.subtitle));
         grid.append(card);

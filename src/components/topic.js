@@ -66,6 +66,7 @@ export function topicIndex(data){
 export function topicView(data,topic,sectionId){
   const host=el('div','topic-view');
   host.append(el('p','muted',topic.intro));
+  if(topic.overview)host.append(comparisonTable(topic.overview));
   const nav=el('nav','topic-nav');nav.setAttribute('aria-label','选择主题分组');
   const section=topic.sections.find(s=>s.id===sectionId)||topic.sections[0];
   for(const s of topic.sections){const a=link(s.title,`#/topics/${topic.id}?section=${s.id}`,'button');if(s===section)a.setAttribute('aria-current','page');nav.append(a);}
@@ -75,21 +76,42 @@ export function topicView(data,topic,sectionId){
   function render(index){
     const item=section.blocks[index];controls.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
     body.replaceChildren(el('h3','',item.title),el('p','',item.summary),refLink(item.reference));
-    const visuals=el('div','topic-visuals');const diagram=el('div','topic-diagram');diagram.append(el('span','eyebrow','结构示意 · 非施工图'),topicDiagram(item.diagram));visuals.append(diagram);
-    visuals.append(referencePhoto(data.assetsById.get(item.assetId||section.assetId)));body.append(visuals);
+    if(item.flow){
+      const flow=el('ol','ritual-flow');flow.setAttribute('aria-label','本段阅读流程');
+      item.flow.forEach(text=>flow.append(el('li','',text)));body.append(flow);
+    }
+    const assetId=item.assetId||section.assetId;
+    if(item.diagram||assetId){
+      const visuals=el('div','topic-visuals');
+      if(item.diagram){const diagram=el('div','topic-diagram');diagram.append(el('span','eyebrow','结构示意 · 非施工图'),topicDiagram(item.diagram));visuals.append(diagram);}
+      if(assetId)visuals.append(referencePhoto(data.assetsById.get(assetId)));
+      if(!item.diagram||!assetId)visuals.classList.add('topic-visuals-single');body.append(visuals);
+    }
+    if(item.comparison)body.append(comparisonTable(item.comparison));
     const list=el('ul','topic-facts');for(const text of item.details)list.append(el('li','',text));body.append(list);
     if(item.note)body.append(el('p','muted small',item.note));
+    if(item.related){const links=el('nav','topic-related-links');links.setAttribute('aria-label','共用参考资料');for(const entry of item.related)links.append(link(entry.title+' →',entry.href,'text-link'));body.append(links);}
   }
   host.append(choices,body);render(0);
   const related=el('section','topic-related');related.append(el('h2','','关联主题资料'));
   for(const item of topic.related)related.append(link(item.title+' →',item.href,'text-link'),el('p','muted small',item.summary));
   const sources=el('section','chapter-sources');sources.append(el('h2','','阅读说明与来源'));
   topic.notes.forEach(note=>sources.append(el('p','muted small',note)));
-  for(const n of [26,27,28])sources.append(link('Bible.com · 出埃及记'+n+'章 ↗','https://www.bible.com/bible/48/EXO.'+n,'text-link'));
+  for(const n of topic.scriptureChapters)sources.append(link('Bible.com · 出埃及记'+n+'章 ↗','https://www.bible.com/bible/48/EXO.'+n,'text-link'));
   for(const source of topic.sources)sources.append(link(source.title+' ↗',source.url,'text-link'));
-  sources.append(el('p','muted small','经文核对：和合本与World English Bible；图片署名与许可见每张图片下方。'));
+  sources.append(el('p','muted small','经文核对：和合本与World English Bible；如有参考图片，署名与许可见图下。'));
   sources.append(el('p','muted small','已做原型 · '+topic.processing.review));
   host.append(related,sources);return host;
+}
+function comparisonTable(config){
+  const section=el('section','topic-comparison');section.append(el('h2','',config.title));
+  const scroller=el('div','guide-table-scroll'),table=el('table','guide-name-table');
+  const caption=el('caption','muted small','按时间、用途与经文对照阅读');
+  const head=el('thead'),header=el('tr');
+  for(const title of config.columns){const th=el('th','',title);th.scope='col';header.append(th);}head.append(header);
+  const body=el('tbody');
+  for(const row of config.rows){const tr=el('tr');row.forEach((value,index)=>{const cell=el(index===0?'th':'td');if(index===0)cell.scope='row';if(typeof value==='object')cell.append(refLink(value));else cell.textContent=value;tr.append(cell);});body.append(tr);}
+  table.append(caption,head,body);scroller.append(table);section.append(scroller);return section;
 }
 function referencePhoto(asset){
   const figure=el('figure','topic-photo');figure.append(el('span','eyebrow','网图参考 · 现代模型'));

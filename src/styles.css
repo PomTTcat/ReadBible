@@ -150,3 +150,13 @@
 .topic-facts { margin:0; padding-left:22px; display:grid; gap:12px; }
 .topic-related { display:grid; gap:10px; }
 @media(max-width:750px){.topic-visuals{grid-template-columns:minmax(0,1fr)}.topic-detail{padding:18px}.topic-photo img{height:300px}.topic-nav .button{flex:1 1 100%}}
+
+.topic-comparison { display:grid; gap:16px; min-width:0; }
+.topic-comparison table { min-width:650px; }
+.topic-comparison th,.topic-comparison td { white-space:normal; vertical-align:top; }
+.topic-comparison tbody th { min-width:120px; }
+.topic-comparison .text-link { display:inline; }
+.ritual-flow { margin:0; padding:0; list-style:none; counter-reset:ritual; display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; }
+.ritual-flow li { counter-increment:ritual; padding:18px; background:var(--soft); border-radius:6px; }
+.ritual-flow li:before { content:counter(ritual,decimal-leading-zero); display:block; color:var(--accent); font-size:12px; margin-bottom:8px; }
+.topic-visuals-single { grid-template-columns:minmax(0,1fr); max-width:600px; }

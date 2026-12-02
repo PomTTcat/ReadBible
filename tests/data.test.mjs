@@ -293,3 +293,46 @@ for(const section of tabernacle.sections){
 for(const [chapter,last] of [[26,37],[27,21],[28,43]])for(let v=1;v<=last;v++)assert.ok(covered.has(chapter+':'+v));
 assert.equal(covered.size,101);
 assert.equal(tabernacle.processing.status,'prototype');
+
+const sacrifices=topics.find(t=>t.id==='sacrifices');
+assert.deepEqual(sacrifices.scriptureChapters,[29,30,31]);
+const ritualCoverage=new Set();
+for(const section of sacrifices.sections){
+  index(section.blocks);
+  for(const item of section.blocks){
+    const r=item.reference;assert.equal(r.bookId,'exodus');assert.ok(item.summary && item.details.length);
+    if(item.assetId)assert.ok(assets.some(a=>a.id===item.assetId));
+    for(let v=r.verseStart;v<=r.verseEnd;v++){const key=r.chapter+':'+v;assert.ok(!ritualCoverage.has(key));ritualCoverage.add(key);}
+  }
+}
+for(const [ch,last] of [[29,46],[30,38],[31,18]])for(let v=1;v<=last;v++)assert.ok(ritualCoverage.has(ch+':'+v));
+assert.equal(ritualCoverage.size,102);
+for(const topic of topics.filter(t=>t.sections)){assert.ok(topic.scriptureChapters.length);for(const relation of topic.related.filter(r=>r.href.startsWith('#/topics/')))assert.ok(topics.some(t=>'#/topics/'+t.id===relation.href));}
+const ordination=sacrifices.sections.find(s=>s.id==='ordination');
+assert.deepEqual(ordination.blocks.find(b=>b.id==='meal').reference,{bookId:'exodus',chapter:29,verseStart:31,verseEnd:34});
+assert.ok(sacrifices.sections.find(s=>s.id==='daily').blocks.find(b=>b.id==='daily-offering').comparison.rows.length===4);
+
+const building=topics.find(t=>t.id==='tabernacle-building');
+assert.deepEqual(building.scriptureChapters,[35,36,37,38,39,40]);
+const buildCoverage=new Set();
+for(const section of building.sections){
+  index(section.blocks);
+  for(const item of section.blocks){
+    assert.ok(item.summary && item.details.length);
+    if(item.assetId)assert.ok(assets.some(a=>a.id===item.assetId));
+    const r=item.reference;
+    for(let v=r.verseStart;v<=r.verseEnd;v++){const key=r.chapter+':'+v;assert.ok(!buildCoverage.has(key));buildCoverage.add(key);}
+    for(const entry of item.related||[])assert.ok(entry.href.startsWith('#/topics/')||entry.href==='#/book/exodus/25');
+  }
+}
+for(const [ch,last] of [[35,35],[36,38],[37,29],[38,31],[39,43],[40,38]])for(let v=1;v<=last;v++)assert.ok(buildCoverage.has(ch+':'+v));
+assert.equal(buildCoverage.size,214);
+const completion=building.sections.find(s=>s.id==='erection');
+assert.deepEqual(completion.blocks.find(b=>b.id==='erecting').reference,{bookId:'exodus',chapter:40,verseStart:17,verseEnd:19});
+assert.deepEqual(completion.blocks.find(b=>b.id==='glory').reference,{bookId:'exodus',chapter:40,verseStart:34,verseEnd:35});
+assert.equal(building.overview.rows.length,8);
+
+const plagues=topics.find(t=>t.id==='ten-plagues');
+assert.equal(plagues.bookId,'exodus');
+assert.equal(plagues.plagues.length,10);
+assert.ok(topics.every(t=>books.has(t.bookId)));
