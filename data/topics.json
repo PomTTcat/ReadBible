@@ -364,6 +364,309 @@
     ]
   },
   {
+    "id": "sea-crossing",
+    "bookId": "exodus",
+    "title": "过红海与得救之歌",
+    "subtitle": "从海边的惧怕，到走过干地，再到摩西、以色列人和米利暗的赞美。",
+    "scope": "出埃及记14:1–15:21",
+    "scriptureChapters": [
+      14,
+      15
+    ],
+    "intro": "按追赶、过海、歌唱三个阶段阅读，留意同一场危机中法老、百姓与摩西的不同反应。",
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-02",
+      "review": "待内容审核"
+    },
+    "sources": [
+      {
+        "title": "World English Bible · Exodus 14",
+        "url": "https://ebible.org/engwebp/EXO14.htm"
+      },
+      {
+        "title": "World English Bible · Exodus 15",
+        "url": "https://ebible.org/engwebp/EXO15.htm"
+      }
+    ],
+    "overview": {
+      "title": "从惧怕到敬畏：叙事的转折",
+      "columns": [
+        "节点",
+        "发生的事",
+        "观察重点",
+        "经文"
+      ],
+      "rows": [
+        [
+          "海边与追兵",
+          "法老后悔释放，派战车追来。",
+          "以色列人害怕、呼求，又责问摩西。",
+          {
+            "bookId": "exodus",
+            "chapter": 14,
+            "verseStart": 1,
+            "verseEnd": 12
+          }
+        ],
+        [
+          "保护与道路",
+          "云柱隔开两营，海中出现干地。",
+          "神的保护与百姓向前行并列。",
+          {
+            "bookId": "exodus",
+            "chapter": 14,
+            "verseStart": 13,
+            "verseEnd": 22
+          }
+        ],
+        [
+          "得救与结局",
+          "追兵进入海中，海水回流。",
+          "结尾说百姓敬畏、信靠耶和华和摩西。",
+          {
+            "bookId": "exodus",
+            "chapter": 14,
+            "verseStart": 23,
+            "verseEnd": 31
+          }
+        ],
+        [
+          "歌唱与回应",
+          "摩西与百姓唱歌，米利暗带领妇女回应。",
+          "诗歌回顾拯救，也展望引导与掌权。",
+          {
+            "bookId": "exodus",
+            "chapter": 15,
+            "verseStart": 1,
+            "verseEnd": 21
+          }
+        ]
+      ]
+    },
+    "related": [
+      {
+        "title": "十灾",
+        "href": "#/topics/ten-plagues",
+        "summary": "从法老拒绝释放，到催促百姓离开的前段叙事。"
+      },
+      {
+        "title": "金牛犊、代求与重新立约",
+        "href": "#/topics/covenant-renewal",
+        "summary": "继续观察已经获救的百姓怎样面对等待、信靠与神的同在。"
+      }
+    ],
+    "notes": [
+      "此处止于15:21的得救之歌；15:22之后的玛拉、以琳属于旷野供应的后续主题，未并入本段。",
+      "传统称“红海”，相关希伯来名称常译“芦苇海”；本页不据名称断定现代渡海地点，也不绘制声称已确定的路线。",
+      "事件流程是阅读提要；东风、时间与水墙按经文保留，不自行补出水深、通道宽度、行进速度或科学机制。",
+      "15章诗歌既有已发生的回顾，也有引导百姓进入产业的展望，不把整首当成同一天已经全部完成的行程记录。"
+    ],
+    "sections": [
+      {
+        "id": "pursuit",
+        "title": "海边：追赶与惧怕",
+        "description": "从法老的决定和百姓的反应两边看危机。",
+        "blocks": [
+          {
+            "id": "camp",
+            "title": "转回海边安营",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 14,
+              "verseStart": 1,
+              "verseEnd": 4
+            },
+            "summary": "神吩咐以色列人在海边安营；法老将把这看作百姓被旷野困住。",
+            "details": [
+              "经文给出比哈希录、密夺和巴力洗分等地点名称，但现代对应位置并无在本页确定。",
+              "本段说明神要在法老和军队身上得荣耀，使埃及人认识耶和华。"
+            ]
+          },
+          {
+            "id": "pursuit",
+            "title": "法老后悔放人",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 14,
+              "verseStart": 5,
+              "verseEnd": 9
+            },
+            "summary": "法老和臣仆为失去服事他们的百姓后悔，战车与军队追到海边。",
+            "details": [
+              "经文提六百辆特选战车，也提埃及其他战车；六百并非文中所有战车的总数。",
+              "将“获准离开”与“彻底脱离追兵”分开，才能理解十灾之后为什么还有这一段。"
+            ]
+          },
+          {
+            "id": "fear",
+            "title": "百姓呼求，也责问摩西",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 14,
+              "verseStart": 10,
+              "verseEnd": 12
+            },
+            "summary": "百姓看见追兵便惧怕，向耶和华呼求，同时向摩西抱怨。",
+            "details": [
+              "他们认为服事埃及人胜过死在旷野；这是危机中的人物话语，不等于叙述者对出埃及的评价。"
+            ],
+            "flow": [
+              "看见追兵",
+              "非常惧怕",
+              "向耶和华呼求",
+              "责问摩西为何带他们出来"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "deliverance",
+        "title": "干地、追兵与得救",
+        "description": "注意前后两次伸手，以及云柱、东风与清晨的时间线。",
+        "blocks": [
+          {
+            "id": "forward",
+            "title": "不要惧怕，也要向前走",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 14,
+              "verseStart": 13,
+              "verseEnd": 18
+            },
+            "summary": "摩西安慰百姓看神施行拯救，神又吩咐百姓向前行、摩西举杖伸手。",
+            "details": [
+              "“站住看拯救”和“向前走”出现在相邻段落，不宜把一处独立变成在所有处境一概不行动的口号。",
+              "本段再次强调埃及人要认识耶和华。"
+            ]
+          },
+          {
+            "id": "protection",
+            "title": "云柱移到后面",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 14,
+              "verseStart": 19,
+              "verseEnd": 20
+            },
+            "summary": "神的使者与云柱转到以色列营后，隔在以色列与埃及两营之间。",
+            "details": [
+              "这一夜两营不得相近；经文的保护先于百姓过海的叙述。",
+              "明暗细节在译文中有表述差异，重点先看两营被隔开。"
+            ]
+          },
+          {
+            "id": "dry-ground",
+            "title": "海分开，百姓走干地",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 14,
+              "verseStart": 21,
+              "verseEnd": 22
+            },
+            "summary": "摩西伸手，耶和华用大东风使海水一夜退去，百姓在海中干地上走。",
+            "details": [
+              "经文同时提风、干地与左右水墙，不能只保留其中一个细节。"
+            ],
+            "flow": [
+              "摩西向海伸手",
+              "大东风整夜吹",
+              "海水分开、成为干地",
+              "以色列人走进海中"
+            ]
+          },
+          {
+            "id": "army",
+            "title": "战车受阻，追兵想逃",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 14,
+              "verseStart": 23,
+              "verseEnd": 25
+            },
+            "summary": "埃及军队追入海中；晨更时陷入混乱、战车行驶困难，便想逃跑。",
+            "details": [
+              "这时埃及人自己说耶和华为以色列争战，与摩西先前的话形成呼应。"
+            ]
+          },
+          {
+            "id": "waters-return",
+            "title": "海水回流与百姓得救",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 14,
+              "verseStart": 26,
+              "verseEnd": 31
+            },
+            "summary": "摩西再次伸手，天亮时海水回流，覆盖进入海中的军队；以色列人已经走过干地。",
+            "details": [
+              "叙述明确提战车、马兵与追入海中的军队全被覆盖；本段不另写法老本人是否在其中的具体细节。",
+              "百姓看见作为，由惧怕追兵转为敬畏耶和华，并信靠他和他的仆人摩西。"
+            ],
+            "flow": [
+              "再次向海伸手",
+              "天亮海水回流",
+              "追兵被海水覆盖",
+              "百姓得救、敬畏与信靠"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "song",
+        "title": "摩西与米利暗的得救之歌",
+        "description": "歌唱不只是重复事件，也表达这场拯救的意义。",
+        "blocks": [
+          {
+            "id": "victory-song",
+            "title": "歌唱谁施行了拯救",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 15,
+              "verseStart": 1,
+              "verseEnd": 12
+            },
+            "summary": "摩西与以色列人以歌赞美耶和华得胜，回顾马、骑兵与战车的败亡。",
+            "details": [
+              "诗歌称耶和华为力量、诗歌与拯救，并问有谁能像他。",
+              "敌人说要追赶、掳掠，与神吹风、海水覆盖形成对照；诗歌语言不必强作工程说明。"
+            ]
+          },
+          {
+            "id": "future",
+            "title": "从拯救展望引导与掌权",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 15,
+              "verseStart": 13,
+              "verseEnd": 18
+            },
+            "summary": "歌由脱离追兵，转向神以慈爱引导所救赎的百姓，并展望产业与圣所。",
+            "details": [
+              "以东、摩押、迦南等名字出现在列国战兢的诗歌视野中，不表示百姓当天已经走遍这些地区。",
+              "末尾宣告耶和华永远作王。"
+            ]
+          },
+          {
+            "id": "miriam",
+            "title": "米利暗与妇女回应",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 15,
+              "verseStart": 19,
+              "verseEnd": 21
+            },
+            "summary": "叙述重提海中的拯救，随后女先知米利暗带领妇女击鼓跳舞、唱歌回应。",
+            "details": [
+              "经文称米利暗为亚伦的姐姐；不为她补造年龄或服饰。",
+              "回应再次聚焦耶和华的得胜，使歌唱成为全体百姓共同记念的行动。"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "tabernacle",
     "title": "会幕与祭司",
     "subtitle": "从帐幕的层次，到院子的边界，再到祭司身上的名字。",
@@ -1196,6 +1499,433 @@
     "bookId": "exodus"
   },
   {
+    "id": "covenant-renewal",
+    "bookId": "exodus",
+    "title": "金牛犊、代求与重新立约",
+    "subtitle": "山下的金牛犊与山上的代求交织，叙事从破约、审判走向同在的应许与重新立约。",
+    "scope": "出埃及记32–34章",
+    "scriptureChapters": [
+      32,
+      33,
+      34
+    ],
+    "intro": "按山上山下的事件与对话顺序阅读，把造像、审判、代求、同行的请求和约的更新放在同一条线索中。",
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-02",
+      "review": "待内容审核"
+    },
+    "sources": [
+      {
+        "title": "World English Bible · Exodus 32",
+        "url": "https://ebible.org/engwebp/EXO32.htm"
+      },
+      {
+        "title": "World English Bible · Exodus 33",
+        "url": "https://ebible.org/engwebp/EXO33.htm"
+      },
+      {
+        "title": "World English Bible · Exodus 34",
+        "url": "https://ebible.org/engwebp/EXO34.htm"
+      }
+    ],
+    "overview": {
+      "title": "从破约到更新：四条阅读线索",
+      "columns": [
+        "线索",
+        "问题／行动",
+        "后续发展",
+        "经文"
+      ],
+      "rows": [
+        [
+          "等待与造像",
+          "百姓嫌摩西迟延，亚伦制造金牛犊。",
+          "献祭与节期名称不能使这行动合宜。",
+          {
+            "bookId": "exodus",
+            "chapter": 32,
+            "verseStart": 1,
+            "verseEnd": 6
+          }
+        ],
+        [
+          "代求与审判",
+          "摩西为百姓求情，下山后处理营中罪行。",
+          "代求并不表示经文从此没有后果。",
+          {
+            "bookId": "exodus",
+            "chapter": 32,
+            "verseStart": 7,
+            "verseEnd": 35
+          }
+        ],
+        [
+          "同在的危机",
+          "百姓听见神不在他们中间同去而悲哀。",
+          "摩西继续求神同行、显明道路与荣耀。",
+          {
+            "bookId": "exodus",
+            "chapter": 33,
+            "verseStart": 1,
+            "verseEnd": 23
+          }
+        ],
+        [
+          "重新立约",
+          "新石版、宣告神的名、重申约的要求。",
+          "摩西带版下山，传达命令，面容发光。",
+          {
+            "bookId": "exodus",
+            "chapter": 34,
+            "verseStart": 1,
+            "verseEnd": 35
+          }
+        ]
+      ]
+    },
+    "related": [
+      {
+        "title": "会幕的建造与立起",
+        "href": "#/topics/tabernacle-building",
+        "summary": "对照32章交金饰造牛犊与35章以后甘心奉献建造会幕的不同方向。"
+      },
+      {
+        "title": "献祭与祭司礼仪",
+        "href": "#/topics/sacrifices",
+        "summary": "区分受吩咐的礼仪与32章借用献祭形式的违命。"
+      },
+      {
+        "title": "过红海与得救之歌",
+        "href": "#/topics/sea-crossing",
+        "summary": "回看百姓如何获救，再观察获救之后的信靠与失信。"
+      }
+    ],
+    "notes": [
+      "这个主题独立于会幕的建造流程；32–34章的事件不能直接当作会幕制作中的一个普通施工步骤。",
+      "保留经文中罪、审判与伤亡的严肃性，不将利未人杀戮写成可供现代个人照做的行动指示。",
+      "33章营外的帐棚按其叙事情境说明，不直接套用40章后来立起的整套会幕结构。",
+      "34:6–7同时宣告怜悯与公义，不删去任何一边；有关代际罪责的进一步神学解释应与经文摘要分开。"
+    ],
+    "sections": [
+      {
+        "id": "calf",
+        "title": "金牛犊与山上的代求",
+        "description": "山下的人怎样行动，山上的摩西怎样回应？",
+        "blocks": [
+          {
+            "id": "calf-made",
+            "title": "百姓要求，亚伦造像",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 32,
+              "verseStart": 1,
+              "verseEnd": 6
+            },
+            "summary": "百姓因摩西迟延，要求有神明在前面引路；亚伦收金饰、铸造金牛犊，筑坛并宣告节期。",
+            "details": [
+              "叙述记亚伦加工铸造；不要把后来亚伦的辩解当成真正制作经过。",
+              "即使宣告节期归耶和华，下一段仍明确把这行动称为败坏与偏离。"
+            ],
+            "comparison": {
+              "title": "叙述与辩解分开看",
+              "columns": [
+                "角度",
+                "内容",
+                "阅读提醒",
+                "经文"
+              ],
+              "rows": [
+                [
+                  "叙述者",
+                  "亚伦收金饰、加工，造出铸像。",
+                  "这是事件经过。",
+                  {
+                    "bookId": "exodus",
+                    "chapter": 32,
+                    "verseStart": 2,
+                    "verseEnd": 4
+                  }
+                ],
+                [
+                  "亚伦后来解释",
+                  "把金子丢入火中，就出来这牛犊。",
+                  "这是人物的辩解，不覆盖先前叙述。",
+                  {
+                    "bookId": "exodus",
+                    "chapter": 32,
+                    "verseStart": 21,
+                    "verseEnd": 24
+                  }
+                ]
+              ]
+            }
+          },
+          {
+            "id": "intercession",
+            "title": "神指出败坏，摩西求情",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 32,
+              "verseStart": 7,
+              "verseEnd": 14
+            },
+            "summary": "神指出百姓偏离、硬着颈项；摩西以出埃及、神的名与给列祖的应许为百姓祈求。",
+            "details": [
+              "摩西提亚伯拉罕、以撒、以色列和后裔承受地土的应许。",
+              "14节记神不降原先所说的祸；后文仍有惩治，不能据此抹去整个事件的后果。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "judgment",
+        "title": "下山、审问与再次代求",
+        "description": "看清摔版、毁像、责问、营中惩治与次日再上山的顺序。",
+        "blocks": [
+          {
+            "id": "tablets-broken",
+            "title": "摩西见牛犊，摔碎石版",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 32,
+              "verseStart": 15,
+              "verseEnd": 20
+            },
+            "summary": "摩西带着神所作、两面有字的石版下山，听见营中声音，见到牛犊与跳舞后摔版、毁像。",
+            "details": [
+              "约书亚起初认为是争战声；摩西说听见的是歌唱声。",
+              "牛犊被焚烧磨碎，撒在水面，叫百姓喝；本页不编造材料处理的技术细节。"
+            ],
+            "flow": [
+              "带法版下山",
+              "听见营中声音",
+              "看见牛犊与跳舞",
+              "摔碎石版、毁掉牛犊"
+            ]
+          },
+          {
+            "id": "aaron-answer",
+            "title": "亚伦如何解释",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 32,
+              "verseStart": 21,
+              "verseEnd": 24
+            },
+            "summary": "摩西责问亚伦为什么使百姓陷入大罪，亚伦把压力归给百姓，并说牛犊从火中出来。",
+            "details": [
+              "将这一段与32:2–4的制作经过对照，注意人物如何叙述自己的责任。"
+            ]
+          },
+          {
+            "id": "levites",
+            "title": "营中惩治与伤亡",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 32,
+              "verseStart": 25,
+              "verseEnd": 29
+            },
+            "summary": "摩西在营门呼召归耶和华的人，利未人聚集并执行惩治；经文记当日约三千人倒下。",
+            "details": [
+              "经文包含对亲属、同伴与邻舍的杀戮，不能为了使故事轻松而省略。",
+              "29节把此事与分别为圣、赐福相连；这属于本段特定的叙事情境，不转成现代个人暴力行动的授权。"
+            ]
+          },
+          {
+            "id": "return-prayer",
+            "title": "次日再次上山求赦免",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 32,
+              "verseStart": 30,
+              "verseEnd": 35
+            },
+            "summary": "摩西承认百姓犯大罪，再次向神求赦，甚至愿自己的名从册上被涂抹。",
+            "details": [
+              "神回应犯罪者要负其责，吩咐摩西继续领民，并仍提惩罚之日与降灾。",
+              "这次代求与32:11–14那次分别发生，不合成同一场对话。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "presence",
+        "title": "同行与荣耀的请求",
+        "description": "焦点从“能否去那地”转到“神是否在百姓中间同行”。",
+        "blocks": [
+          {
+            "id": "bad-news",
+            "title": "百姓听见不同去而悲哀",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 33,
+              "verseStart": 1,
+              "verseEnd": 6
+            },
+            "summary": "神提应许之地与使者在前，却说不在百姓中间同去；百姓听见便悲哀、摘下装饰。",
+            "details": [
+              "叙述同时提硬着颈项与神同在可能带来的审判，不把这段简化成旅途安排改变。"
+            ]
+          },
+          {
+            "id": "outside-tent",
+            "title": "营外的帐棚与面对面说话",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 33,
+              "verseStart": 7,
+              "verseEnd": 11
+            },
+            "summary": "摩西把帐棚支在营外，求问耶和华的人到那里去；云柱下降，神与摩西说话。",
+            "details": [
+              "百姓在帐棚门口观看并敬拜；约书亚留在帐棚。",
+              "“面对面，如朋友说话”表达亲密直接的交谈；同章20节仍说明人不能见神的面而存活，两个说法应保留上下文。"
+            ]
+          },
+          {
+            "id": "go-with-us",
+            "title": "求神显明道路并同行",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 33,
+              "verseStart": 12,
+              "verseEnd": 17
+            },
+            "summary": "摩西求认识神的道路，也强调若神不亲自同行，就不要领他们从这里上去。",
+            "details": [
+              "这请求不只是摩西个人的经历，也关乎他与百姓如何蒙恩、与其他民有别。",
+              "神应允摩西所求，并说明他在神眼前蒙恩。"
+            ]
+          },
+          {
+            "id": "glory",
+            "title": "求看荣耀与观看的界限",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 33,
+              "verseStart": 18,
+              "verseEnd": 23
+            },
+            "summary": "摩西求看神的荣耀；神应许使恩慈经过、宣告自己的名，同时设下不能见其面的界限。",
+            "details": [
+              "经文用磐石、磐石穴与遮掩描述这次显现，不据此绘成神的确定外貌。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "renewal",
+        "title": "重新立约与摩西下山",
+        "description": "新石版、神名的宣告与约的要求连在一起，更新包含恩典，也包含回应。",
+        "blocks": [
+          {
+            "id": "new-tablets",
+            "title": "重新凿两块石版",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 34,
+              "verseStart": 1,
+              "verseEnd": 4
+            },
+            "summary": "神吩咐摩西凿两块与先前一样的石版，清晨独自上山。",
+            "details": [
+              "先前的石版已经摔碎；本段是再次预备，不是第三套法版。"
+            ]
+          },
+          {
+            "id": "name",
+            "title": "宣告神的名，摩西再求同行",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 34,
+              "verseStart": 5,
+              "verseEnd": 9
+            },
+            "summary": "神在云中降临，宣告怜悯、恩典、忍耐、慈爱信实，也宣告赦罪与不以有罪为无罪。",
+            "details": [
+              "摩西俯伏敬拜，求神同行、赦免罪孽、以百姓为产业。",
+              "不把宣告删减为只有慈爱或只有惩罚。"
+            ]
+          },
+          {
+            "id": "exclusive-worship",
+            "title": "立约与专一敬拜",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 34,
+              "verseStart": 10,
+              "verseEnd": 17
+            },
+            "summary": "神宣告立约，要百姓留意吩咐，不与那地居民建立使他们陷入偶像敬拜的关系。",
+            "details": [
+              "本段提拆毁祭坛、柱像与木偶，不敬拜别神，不铸造偶像。",
+              "这些吩咐与金牛犊事件形成直接照应；不抽离其古代立约情境。"
+            ]
+          },
+          {
+            "id": "festivals",
+            "title": "节期、头生、安息日与祭物",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 34,
+              "verseStart": 18,
+              "verseEnd": 26
+            },
+            "summary": "重申无酵节、头生归属与赎回、安息日、七七节与收藏节，以及朝见和祭物的规定。",
+            "details": [
+              "即使耕种收割也守安息；每年三次朝见。",
+              "不可把逾越节祭物留到早晨，与29章就职圣物剩余规定分别阅读。",
+              "本段还提初熟之物与不可用山羊羔母乳煮山羊羔；摘要不补写本段没有解释的原因。"
+            ],
+            "related": [
+              {
+                "title": "对照献祭与祭司礼仪",
+                "href": "#/topics/sacrifices"
+              }
+            ]
+          },
+          {
+            "id": "forty-days",
+            "title": "四十昼夜与约的文字",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 34,
+              "verseStart": 27,
+              "verseEnd": 28
+            },
+            "summary": "神吩咐写下立约的话；摩西在山上四十昼夜，不吃饭不喝水，石版记下约的十条诫命。",
+            "details": [
+              "这段把约的文字与山上的停留并述；不把不吃不喝写成可照做的阅读操练。"
+            ]
+          },
+          {
+            "id": "radiant-face",
+            "title": "面容发光，传达命令与蒙帕子",
+            "reference": {
+              "bookId": "exodus",
+              "chapter": 34,
+              "verseStart": 29,
+              "verseEnd": 35
+            },
+            "summary": "摩西带石版下山，不知道自己面容发光；百姓起初害怕，随后靠近听命令。",
+            "details": [
+              "摩西说完话才蒙帕子；进去与神说话时揭去，出来把吩咐告诉百姓，之后再蒙。",
+              "不是摩西一直蒙着脸传达命令。"
+            ],
+            "flow": [
+              "带法版下山，面容发光",
+              "呼召人靠近，传达命令",
+              "说完话蒙帕子",
+              "进去说话时揭去"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "tabernacle-building",
     "title": "会幕的建造与立起",
     "subtitle": "从百姓甘心奉献，到工匠完成制作、摩西检查，再到会幕立起与荣光充满。",
@@ -1990,5 +2720,355 @@
       }
     ],
     "bookId": "exodus"
+  },
+  {
+    "id": "genesis-creation-eden",
+    "bookId": "genesis",
+    "title": "创造与伊甸园",
+    "subtitle": "创造、人与园子，以及违命之后的离开。",
+    "scope": "现有资料：创世记 1、2、3章",
+    "resourceGroups": [
+      {
+        "id": "part-1",
+        "title": "创造的七日",
+        "chapterNumbers": [
+          1
+        ]
+      },
+      {
+        "id": "part-2",
+        "title": "伊甸园与人的关系",
+        "chapterNumbers": [
+          2
+        ]
+      },
+      {
+        "id": "part-3",
+        "title": "违命与离园",
+        "chapterNumbers": [
+          3
+        ]
+      }
+    ],
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-02",
+      "review": "按现有资料整理主题入口，待内容审核"
+    }
+  },
+  {
+    "id": "genesis-first-families",
+    "bookId": "genesis",
+    "title": "起初的家庭与世代",
+    "subtitle": "从该隐与亚伯到亚当后裔，沿家族线索阅读。",
+    "scope": "现有资料：创世记 4、5章",
+    "resourceGroups": [
+      {
+        "id": "part-1",
+        "title": "该隐与亚伯的家族线索",
+        "chapterNumbers": [
+          4
+        ]
+      },
+      {
+        "id": "part-2",
+        "title": "从亚当到挪亚",
+        "chapterNumbers": [
+          5
+        ]
+      }
+    ],
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-02",
+      "review": "按现有资料整理主题入口，待内容审核"
+    }
+  },
+  {
+    "id": "genesis-noah-nations",
+    "bookId": "genesis",
+    "title": "挪亚方舟与洪水后的万族",
+    "subtitle": "查看方舟的尺寸，以及挪亚后裔的族群线索。",
+    "scope": "现有资料：创世记 6、10章",
+    "resourceGroups": [
+      {
+        "id": "part-1",
+        "title": "方舟的建造",
+        "chapterNumbers": [
+          6
+        ]
+      },
+      {
+        "id": "part-2",
+        "title": "洪水后的万族",
+        "chapterNumbers": [
+          10
+        ]
+      }
+    ],
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-02",
+      "review": "按现有资料整理主题入口，待内容审核"
+    }
+  },
+  {
+    "id": "genesis-babel-call",
+    "bookId": "genesis",
+    "title": "从巴别到亚伯兰蒙召",
+    "subtitle": "从分散、家世与迁移，读到前往迦南的呼召。",
+    "scope": "现有资料：创世记 11、12章",
+    "resourceGroups": [
+      {
+        "id": "part-1",
+        "title": "巴别与他拉一家",
+        "chapterNumbers": [
+          11
+        ]
+      },
+      {
+        "id": "part-2",
+        "title": "亚伯兰的旅程",
+        "chapterNumbers": [
+          12
+        ]
+      }
+    ],
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-02",
+      "review": "按现有资料整理主题入口，待内容审核"
+    }
+  },
+  {
+    "id": "genesis-abraham-descendants",
+    "bookId": "genesis",
+    "title": "亚伯拉罕的后裔",
+    "subtitle": "沿以实玛利与以撒两条线认识家族。",
+    "scope": "现有资料：创世记 25章",
+    "resourceGroups": [
+      {
+        "id": "part-1",
+        "title": "后裔与亲属关系",
+        "chapterNumbers": [
+          25
+        ]
+      }
+    ],
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-02",
+      "review": "按现有资料整理主题入口，待内容审核"
+    }
+  },
+  {
+    "id": "genesis-jacob-family",
+    "bookId": "genesis",
+    "title": "雅各的婚姻与儿女",
+    "subtitle": "从亲属与婚姻，读到四位母亲和十二个儿子。",
+    "scope": "现有资料：创世记 28、29、30、35章",
+    "resourceGroups": [
+      {
+        "id": "part-1",
+        "title": "离家与婚姻背景",
+        "chapterNumbers": [
+          28
+        ]
+      },
+      {
+        "id": "part-2",
+        "title": "利亚与拉结",
+        "chapterNumbers": [
+          29
+        ]
+      },
+      {
+        "id": "part-3",
+        "title": "雅各的儿女",
+        "chapterNumbers": [
+          30
+        ]
+      },
+      {
+        "id": "part-4",
+        "title": "以色列与十二子",
+        "chapterNumbers": [
+          35
+        ]
+      }
+    ],
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-02",
+      "review": "按现有资料整理主题入口，待内容审核"
+    }
+  },
+  {
+    "id": "genesis-edom",
+    "bookId": "genesis",
+    "title": "以扫与以东",
+    "subtitle": "以扫、西珥的后裔，以及以东诸王与族长。",
+    "scope": "现有资料：创世记 36章",
+    "resourceGroups": [
+      {
+        "id": "part-1",
+        "title": "家族与诸王名单",
+        "chapterNumbers": [
+          36
+        ]
+      }
+    ],
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-02",
+      "review": "按现有资料整理主题入口，待内容审核"
+    }
+  },
+  {
+    "id": "genesis-joseph-judah",
+    "bookId": "genesis",
+    "title": "约瑟与犹大的故事",
+    "subtitle": "从梦与被卖，到辨认凭据、拒绝诱惑和下监。",
+    "scope": "现有资料：创世记 37、38、39章",
+    "resourceGroups": [
+      {
+        "id": "part-1",
+        "title": "约瑟的梦与被卖",
+        "chapterNumbers": [
+          37
+        ]
+      },
+      {
+        "id": "part-2",
+        "title": "犹大与他玛",
+        "chapterNumbers": [
+          38
+        ]
+      },
+      {
+        "id": "part-3",
+        "title": "约瑟在埃及",
+        "chapterNumbers": [
+          39
+        ]
+      }
+    ],
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-02",
+      "review": "按现有资料整理主题入口，待内容审核"
+    }
+  },
+  {
+    "id": "genesis-jacob-blessings",
+    "bookId": "genesis",
+    "title": "雅各论十二子",
+    "subtitle": "逐人看特点、意象、责备与祝福。",
+    "scope": "现有资料：创世记 49章",
+    "resourceGroups": [
+      {
+        "id": "part-1",
+        "title": "十二子的特点与宣告",
+        "chapterNumbers": [
+          49
+        ]
+      }
+    ],
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-02",
+      "review": "按现有资料整理主题入口，待内容审核"
+    }
+  },
+  {
+    "id": "daniel-faith-exile",
+    "bookId": "daniel",
+    "title": "异国中的身份与信仰",
+    "subtitle": "四位青年、王的梦与火窑中的试炼。",
+    "scope": "现有资料：但以理书 1、2、3章",
+    "resourceGroups": [
+      {
+        "id": "part-1",
+        "title": "身份与坚持",
+        "chapterNumbers": [
+          1
+        ]
+      },
+      {
+        "id": "part-2",
+        "title": "王的梦与大像",
+        "chapterNumbers": [
+          2
+        ]
+      },
+      {
+        "id": "part-3",
+        "title": "金像与火窑",
+        "chapterNumbers": [
+          3
+        ]
+      }
+    ],
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-02",
+      "review": "按现有资料整理主题入口，待内容审核"
+    }
+  },
+  {
+    "id": "kings-division-samaria",
+    "bookId": "1-kings",
+    "title": "王国分裂与撒马利亚",
+    "subtitle": "从南北分裂，到北国都城的建立。",
+    "scope": "现有资料：列王纪上 12、16章",
+    "resourceGroups": [
+      {
+        "id": "part-1",
+        "title": "分裂后的南与北",
+        "chapterNumbers": [
+          12
+        ]
+      },
+      {
+        "id": "part-2",
+        "title": "撒马利亚的建立",
+        "chapterNumbers": [
+          16
+        ]
+      }
+    ],
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-02",
+      "review": "按现有资料整理主题入口，待内容审核"
+    }
+  },
+  {
+    "id": "kings-fall",
+    "bookId": "2-kings",
+    "title": "两国的终局",
+    "subtitle": "对照北国与耶路撒冷的转折。",
+    "scope": "现有资料：列王纪下 17、25章",
+    "resourceGroups": [
+      {
+        "id": "part-1",
+        "title": "北国的转折",
+        "chapterNumbers": [
+          17
+        ]
+      },
+      {
+        "id": "part-2",
+        "title": "耶路撒冷的转折",
+        "chapterNumbers": [
+          25
+        ]
+      }
+    ],
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-02",
+      "review": "按现有资料整理主题入口，待内容审核"
+    }
   }
 ]

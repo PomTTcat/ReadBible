@@ -1,3 +1,4 @@
+import { bookPeople } from './components/book-people.js';
 import { topicPage, topicView, topicIndex } from './components/topic.js';
 import { chapterRecords } from './components/chapter-records.js';
 import { readingGuide } from './components/reading-guide.js';
@@ -30,46 +31,73 @@ try {
     return block;
   }
   function home() {
-    main.append(intro('READ / CONNECT / EXPLORE', '沿着主题阅读，看见更大的脉络。', '沿着书卷阅读，在人物关系、地点与事件之间自由切换。'));
-    const samples = el('div', 'sample-links');
-    samples.append(link('主题样板   出埃及记 · 十灾 →', '#/book/exodus/topic/ten-plagues', 'sample-card'));
-    samples.append(link('01   创世记 4章 · 展开人物关系 →', '#/book/genesis/4', 'sample-card'), link('02   列王纪上 12章 · 沿时间看地图 →', '#/book/1-kings/12', 'sample-card'));
-    main.append(samples);
-    for(const topic of data.topics)main.append(link('主题阅读：'+topic.title+' →','#/topics/'+topic.id,'sample-card'));
-    const heading = el('div', 'section-heading');heading.append(el('h2', '', '书卷目录'), el('span', 'muted small', `已有 ${data.catalog.length} 卷样本 · 其余书卷待录入`));
-    main.append(heading);
+    main.append(intro('READBIBLE', '书卷目录', '选择书卷，按主题阅读。'));
     const books = el('div', 'book-grid');
     for (const book of data.catalog) {
       const item = link('', `#/book/${book.id}`, 'book-card');
-      item.append(el('span', 'eyebrow', book.section), el('h3', '', book.name), el('span', 'muted', `${book.chapters} 章`));
-      const ready = data.chapters.filter(c => c.bookId === book.id).map(c => c.number);
-      item.append(el('span', 'small book-status', book.navigation === 'topics' ? `${data.topics.filter(t => t.bookId === book.id).length} 个主题已整理` : ready.length ? `示例：第 ${ready.join('、')} 章` : '目录已建 · 内容待整理'));
+      const count=data.topics.filter(t=>t.bookId===book.id).length;
+      item.append(el('span','eyebrow',book.section),el('h2','',book.name),el('span','small book-status',count?count+' 个主题 →':'主题整理中'));
       books.append(item);
     }
     main.append(books);
   }
   function bookPage(book) {
-    if (book.navigation === 'topics') {
-      main.append(link('← 书卷目录', '#/', 'breadcrumb'), intro(book.section, book.name, '按主题阅读完整事件，进入主题后查看经过、章节概括与思考。'));
-      const grid = el('div', 'book-grid');
-      for (const topic of data.topics.filter(t => t.bookId === book.id)) {
-        const card = link('', topic.sections ? `#/topics/${topic.id}` : `#/book/${book.id}/topic/${topic.id}`, 'book-card');
-        card.append(el('span', 'eyebrow', topic.reference || topic.scope), el('h2', '', topic.title), el('p', 'muted', topic.subtitle));
-        grid.append(card);
-      }
-      main.append(grid);
-      return;
+    main.append(link('← 书卷目录','#/','breadcrumb'),intro(book.section,book.name,'选择主题，查看相关经文、图表与阅读线索。'));
+    const topics=data.topics.filter(t=>t.bookId===book.id);
+    const grid=el('div','book-grid');
+    for(const topic of topics){
+      const card=link('','#/topics/'+topic.id,'book-card');
+      card.append(el('span','eyebrow',topic.reference||topic.scope),el('h2','',topic.title),el('p','muted',topic.subtitle));grid.append(card);
     }
-    main.append(link('← 书卷目录', '#/', 'breadcrumb'), intro(book.section, book.name, '选择章节。带圆点的章节已有图表样本，其余章节保留整理入口。'));
-
-    const grid = el('div', 'chapter-grid');
-    for (let number = 1; number <= book.chapters; number++) {
-      const ready = data.chapters.some(c => c.bookId === book.id && c.number === number);
-      const a = link(`${number}${ready ? ' ·' : ''}`, `#/book/${book.id}/${number}`, `chapter-tile${ready ? ' ready' : ''}`);
-      a.setAttribute('aria-label', `第${number}章${ready ? '，已有图表样本' : '，待整理'}`);
-      grid.append(a);
-    }
+    if(!topics.length)grid.append(el('p','empty-state','本书卷的主题正在整理。'));
     main.append(grid);
+    const peopleEntry=el('div','book-people-entry');
+    peopleEntry.append(link('重要人物表 →','#/book/'+book.id+'/people','button'));
+    main.append(peopleEntry);
+  }
+  function appendFigures(host,content,options={}){
+    for(const id of content.figureIds){
+      const config=data.figuresById.get(id);
+      if(config.kind==='genealogy')host.append(genealogy(data,config));
+      else if(config.kind==='chapter-records')host.append(chapterRecords(data,config));
+      else if(config.kind==='reading-guide')host.append(readingGuide(data,{...config,topicMode:options.topicMode}));
+      else if(config.kind==='journey')host.append(journey(data,config));
+      else if(config.kind==='event-map')host.append(eventMap(data,config,content.eventId));
+      else if(config.kind==='object-dimensions')host.append(objectDimensions(data,config));
+      else if(config.kind==='illustrated-sequence'){
+        const view=illustratedSequence(data,config);host.append(view);if(view.versionControls)host.append(view.versionControls);
+      }else throw new Error('未知图表类型：'+config.kind);
+    }
+  }
+  function resourceTopic(topic,book,partId){
+    main.append(link('← '+book.name+'主题目录','#/book/'+book.id,'breadcrumb'),intro(topic.scope,topic.title,topic.subtitle));
+    const host=el('div','topic-view'),nav=el('nav','topic-nav');nav.setAttribute('aria-label','主题内容');
+    const selected=topic.resourceGroups.find(g=>g.id===partId)||topic.resourceGroups[0];
+    for(const group of topic.resourceGroups){const a=link(group.title,'#/topics/'+topic.id+'?section='+group.id,'button');if(group===selected)a.setAttribute('aria-current','page');nav.append(a);}
+    host.append(nav,el('h2','',selected.title));
+    for(const number of selected.chapterNumbers){
+      const content=data.chapters.find(c=>c.bookId===book.id&&c.number===number);
+      host.append(el('p','muted',content.summary));appendFigures(host,content,{topicMode:true});
+      if(content.sections?.length){const outline=el('section','chapter-outline');outline.append(el('h2','','阅读线索'));for(const item of content.sections){const block=el('div','outline-section');block.append(el('h3','',item.title),el('p','muted',item.text));outline.append(block);}host.append(outline);}
+      const sources=el('section','chapter-sources');sources.append(el('h2','','经文与资料来源'));
+      for(const note of content.notes||[])sources.append(el('p','muted small',note));
+      for(const source of content.sources||[])sources.append(link(source.title+' ↗',source.url,'text-link'));host.append(sources);
+    }
+    for(const a of host.querySelectorAll('a')){
+      const match=a.getAttribute('href')?.match(/^#\/book\/([^/]+)\/(\d+)$/);
+      if(!match)continue;
+      for(const candidate of data.topics.filter(t=>t.bookId===match[1]&&t.resourceGroups)){
+        const group=candidate.resourceGroups.find(g=>g.chapterNumbers.includes(Number(match[2])));
+        if(group){a.href='#/topics/'+candidate.id+'?section='+group.id;break;}
+      }
+    }
+    main.append(host);
+  }
+  function renderTopic(topic,sectionId){
+    const book=data.catalog.find(b=>b.id===topic.bookId);
+    if(topic.resourceGroups)resourceTopic(topic,book,sectionId);
+    else if(topic.plagues)topicPage(main,book,topic,intro);
+    else main.append(link('← '+book.name+'主题目录','#/book/'+book.id,'breadcrumb'),intro(topic.scope,topic.title,topic.subtitle),topicView(data,topic,sectionId));
   }
   function chapterPage(book, number) {
     const content = data.chapters.find(c => c.bookId === book.id && c.number === number);
@@ -85,21 +113,7 @@ try {
     article.append(intro(`CHAPTER ${String(number).padStart(2, '0')}`, content?.title || `${book.name} 第${number}章`, content?.summary || '这一章的资料尚未整理。可以继续浏览目录，或先查看已有的交互样本。'));
     if (content) {
       if(book.id==='exodus'&&number===25)article.append(link('继续按主题读：帐幕、院子与祭司衣袍 →','#/topics/tabernacle','sample-card'));
-      for (const id of content.figureIds) {
-        const config = data.figuresById.get(id);
-        if (config.kind === 'genealogy') article.append(genealogy(data, config));
-        else if (config.kind === 'chapter-records') article.append(chapterRecords(data, config));
-        else if (config.kind === 'reading-guide') article.append(readingGuide(data, config));
-        else if (config.kind === 'journey') article.append(journey(data, config));
-        else if (config.kind === 'event-map') article.append(eventMap(data, config, content.eventId));
-        else if (config.kind === 'object-dimensions') article.append(objectDimensions(data, config));
-        else if (config.kind === 'illustrated-sequence') {
-          const sequenceView = illustratedSequence(data, config);
-          article.append(sequenceView);
-          if (sequenceView.versionControls) article.append(sequenceView.versionControls);
-        }
-        else throw new Error(`未知图表类型：${config.kind}`);
-      }
+      appendFigures(article,content);
       const relatedMaps = data.mapLibrary.filter(record => record.chapters.some(c => c.bookId === book.id && c.number === number));
       if (relatedMaps.length) {
         const resources = el('section', 'chapter-map-resources');
@@ -150,12 +164,13 @@ try {
       const book = data.catalog.find(b => b.id === parts[1]);
       const number = Number(parts[2]);
       if (book && parts.length === 2) bookPage(book);
-      else if (book && parts.length === 4 && parts[2] === 'topic' && data.topics.some(t => t.bookId === book.id && t.id === parts[3])) topicPage(main, book, data.topics.find(t => t.bookId === book.id && t.id === parts[3]), intro);
+      else if(book&&parts.length===3&&parts[2]==='people')main.append(link('← '+book.name+'主题目录','#/book/'+book.id,'breadcrumb'),intro(book.section,book.name+' · 重要人物表','抓住本书的主线人物与具有标志性意义的人物。'),bookPeople(data,book));
+      else if (book && parts.length === 4 && parts[2] === 'topic' && data.topics.some(t => t.bookId === book.id && t.id === parts[3])) renderTopic(data.topics.find(t => t.bookId === book.id && t.id === parts[3]),params.get('section'));
       else if (book && parts.length === 3 && Number.isInteger(number) && number >= 1 && number <= book.chapters) chapterPage(book, number);
       else main.append(intro('404', '没有找到这个章节', '请从书卷目录重新选择。'), link('返回目录', '#/', 'text-link'));
     } else if(parts[0]==='topics'){
       if(parts.length===1)main.append(intro('TOPICS','主题阅读','从一个主题出发，串起相关经文、图表与参考图片。'),topicIndex(data));
-      else{const topic=data.topics.find(t=>t.id===parts[1]);if(topic?.plagues)topicPage(main, data.catalog.find(book=>book.id===topic.bookId), topic, intro);else if(topic)main.append(link('← 主题目录','#/topics','breadcrumb'),intro(topic.scope,topic.title,topic.subtitle),topicView(data,topic,params.get('section')));else main.append(intro('404','没有找到这个主题','请返回主题目录。'),link('返回主题目录','#/topics','text-link'));}
+      else{const topic=data.topics.find(t=>t.id===parts[1]);if(topic)renderTopic(topic,params.get('section'));else main.append(intro('404','没有找到这个主题','请返回主题目录。'),link('返回主题目录','#/topics','text-link'));}
     } else if (parts[0] === 'people') {
       main.append(intro('PEOPLE & RELATIONSHIPS', '人物可以跨越章节，资料只维护一份。', '全局视图目前接入创世记第4、5、10、11、25、28–30章样本。展开连接处，沿家族分支继续阅读。'), genealogy(data, familyConfig, { global:true, focusId:params.get('focus'), returnHash:params.get('from') }));
     } else if (parts[0] === 'maps') {

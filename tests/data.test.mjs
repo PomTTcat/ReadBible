@@ -1,3 +1,4 @@
+import { importantRelationships } from '../src/components/book-people-graph.js';
 import assert from 'node:assert/strict';
 import { readFile, stat } from 'node:fs/promises';
 import { selectFamilies } from '../src/selectors.js';
@@ -336,3 +337,70 @@ const plagues=topics.find(t=>t.id==='ten-plagues');
 assert.equal(plagues.bookId,'exodus');
 assert.equal(plagues.plagues.length,10);
 assert.ok(topics.every(t=>books.has(t.bookId)));
+
+// Book directories navigate by themes; existing chapter data remains reusable.
+assert.ok(catalog.every(b=>b.navigation==='topics'));
+const referencedChapters=new Set();
+for(const topic of topics.filter(t=>t.resourceGroups)){
+  assert.ok(books.has(topic.bookId));index(topic.resourceGroups);
+  for(const group of topic.resourceGroups){
+    assert.ok(group.title && group.chapterNumbers.length);
+    for(const number of group.chapterNumbers){
+      assert.ok(chapters.some(c=>c.bookId===topic.bookId&&c.number===number),'Theme resources must exist');
+      referencedChapters.add(topic.bookId+':'+number);
+    }
+  }
+}
+for(const chapter of chapters.filter(c=>c.bookId!=='exodus'))assert.ok(referencedChapters.has(chapter.bookId+':'+chapter.number),'Preserve every existing book resource in topic navigation');
+assert.deepEqual(topics.filter(t=>t.bookId==='exodus').map(t=>t.id),['ten-plagues','sea-crossing','tabernacle','sacrifices','covenant-renewal','tabernacle-building']);
+
+for(const [id,ranges] of [['sea-crossing',[[14,31],[15,21]]],['covenant-renewal',[[32,35],[33,23],[34,35]]]]){
+  const topic=topics.find(t=>t.id===id),coverage=new Set();index(topic.sections);
+  for(const section of topic.sections){index(section.blocks);for(const block of section.blocks){
+    const r=block.reference;assert.equal(r.bookId,'exodus');assert.ok(block.summary&&block.details.length);
+    for(let v=r.verseStart;v<=r.verseEnd;v++){const key=r.chapter+':'+v;assert.ok(!coverage.has(key));coverage.add(key);}
+  }}
+  for(const [chapter,last] of ranges)for(let v=1;v<=last;v++)assert.ok(coverage.has(chapter+':'+v));
+  assert.equal(coverage.size,ranges.reduce((sum,[,last])=>sum+last,0));
+}
+assert.ok(!topics.find(t=>t.id==='sea-crossing').sections.flatMap(s=>s.blocks).some(b=>b.reference.chapter===15&&b.reference.verseEnd>21));
+
+const bookPeopleLists=await read('data/book-people.json');
+assert.deepEqual(new Set(bookPeopleLists.map(r=>r.bookId)),new Set(catalog.map(b=>b.id)));
+for(const record of bookPeopleLists){
+  const book=books.get(record.bookId);assert.ok(book);assert.ok(record.selectionNote);index(record.entries.map(e=>({id:e.personId})));
+  assert.ok(record.entries.length>0);
+  if(record.bookId!=='genesis')assert.ok(record.entries.length<10,'Keep each book shortlist small');
+  for(const entry of record.entries){
+    assert.ok(personIds.has(entry.personId));assert.ok(entry.role&&entry.thread&&entry.references.length);
+    for(const r of entry.references){assert.equal(r.bookId,record.bookId);assert.ok(r.chapter>0&&r.chapter<=book.chapters);assert.ok(r.verseStart>0&&r.verseEnd>=r.verseStart);}
+  }
+}
+assert.ok(!bookPeopleLists.find(r=>r.bookId==='genesis').entries.some(e=>e.personId==='methuselah'));
+assert.ok(bookPeopleLists.find(r=>r.bookId==='exodus').entries.find(e=>e.personId==='pharaoh-exodus').note);
+assert.ok(!bookPeopleLists.find(r=>r.bookId==='daniel').entries.some(e=>e.personId==='belshazzar'));
+assert.equal(bookPeopleLists.filter(r=>['2-kings','daniel'].includes(r.bookId)).flatMap(r=>r.entries).filter(e=>e.personId==='nebuchadnezzar').length,2);
+
+const exodusCore=bookPeopleLists.find(r=>r.bookId==='exodus');
+assert.deepEqual(exodusCore.entries.map(e=>e.personId),['moses','aaron','pharaoh-exodus','joshua']);
+const genesisCore=bookPeopleLists.find(r=>r.bookId==='genesis');
+assert.ok(genesisCore.entries.some(e=>e.personId==='cain'&&e.importance.includes('杀人')));
+for(const id of ['laban','hagar','reuben','benjamin'])assert.ok(!genesisCore.entries.some(e=>e.personId===id));
+for(const record of bookPeopleLists)for(const entry of record.entries)assert.ok(entry.importance);
+
+// Compact book graphs preserve real lineage and stop at selected ancestors.
+const coreEdges=importantRelationships({families},genesisCore.entries);
+assert.deepEqual(coreEdges.find(e=>e.from==='adam'&&e.to==='noah').skipped,
+  ['seth','enosh','kenan','mahalalel','jared','enoch-seth','methuselah','lamech-seth']);
+assert.equal(coreEdges.find(e=>e.from==='noah'&&e.to==='abram').skipped.length,9);
+assert.ok(coreEdges.some(e=>e.from==='abram'&&e.to==='sarai'&&e.kind==='spouse'));
+assert.ok(!coreEdges.some(e=>e.from==='adam'&&e.to==='jacob'));
+for(const edge of coreEdges){
+  assert.ok(genesisCore.entries.some(e=>e.personId===edge.from));
+  assert.ok(genesisCore.entries.some(e=>e.personId===edge.to));
+  if(edge.kind==='parent'){
+    const chain=[edge.from,...edge.skipped,edge.to];
+    for(let i=1;i<chain.length;i++)assert.ok(families.some(f=>f.parents.includes(chain[i-1])&&f.children.includes(chain[i])));
+  }
+}
+assert.deepEqual(importantRelationships({families},exodusCore.entries),[], 'Do not infer Moses/Joshua/Pharaoh as parent-child');

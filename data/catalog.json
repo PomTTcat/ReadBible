@@ -3,7 +3,8 @@
     "id": "genesis",
     "name": "创世记",
     "section": "摩西五经",
-    "chapters": 50
+    "chapters": 50,
+    "navigation": "topics"
   },
   {
     "id": "exodus",
@@ -16,24 +17,28 @@
     "id": "judges",
     "name": "士师记",
     "section": "历史书",
-    "chapters": 21
+    "chapters": 21,
+    "navigation": "topics"
   },
   {
     "id": "1-kings",
     "name": "列王纪上",
     "section": "历史书",
-    "chapters": 22
+    "chapters": 22,
+    "navigation": "topics"
   },
   {
     "id": "2-kings",
     "name": "列王纪下",
     "section": "历史书",
-    "chapters": 25
+    "chapters": 25,
+    "navigation": "topics"
   },
   {
     "id": "daniel",
     "name": "但以理书",
     "section": "先知书",
-    "chapters": 12
+    "chapters": 12,
+    "navigation": "topics"
   }
 ]

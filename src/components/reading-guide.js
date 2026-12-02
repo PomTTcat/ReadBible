@@ -28,7 +28,7 @@ export function readingGuide(data, config) {
   }
   if (!guide.hidePeoplePicker) {
   const people=el('section','guide-people');
-  people.append(el('h3','','本章人物'));
+  people.append(el('h3','',config.topicMode?'相关人物':'本章人物'));
   const badges=el('div','guide-person-buttons');
   const personInfo=el('div','guide-person-info muted small');personInfo.setAttribute('aria-live','polite');
   let selectedPerson=guide.personIds[0];
@@ -85,7 +85,7 @@ export function readingGuide(data, config) {
     host.append(route);
   }
   if(guide.statue) host.append(statueGuide(guide.statue));
-  const sequence=el('section','guide-sequence');sequence.append(el('h3','','按顺序读这一章'));
+  const sequence=el('section','guide-sequence');sequence.append(el('h3','',config.topicMode?'按顺序读这一段':'按顺序读这一章'));
   const stops=el('div','guide-stops');
   const stageInfo=el('div','guide-stage-info');stageInfo.setAttribute('aria-live','polite');
   const actions=el('div','guide-step-actions');

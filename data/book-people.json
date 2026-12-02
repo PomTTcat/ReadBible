@@ -1,0 +1,1095 @@
+[
+  {
+    "bookId": "genesis",
+    "selectionNote": "只选主线人物，或在本书具有明确标志性意义的人物。多次出现本身不构成入选理由；这是帮助抓住主线的极简名单。",
+    "updated": "2026-12-02",
+    "entries": [
+      {
+        "personId": "adam",
+        "displayName": "亚当",
+        "role": "起初的人；夏娃的丈夫。",
+        "thread": "园中生活、违命及早期家庭的线索。",
+        "references": [
+          {
+            "bookId": "genesis",
+            "chapter": 2,
+            "verseStart": 15,
+            "verseEnd": 25
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 3,
+            "verseStart": 6,
+            "verseEnd": 24
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 5,
+            "verseStart": 1,
+            "verseEnd": 5
+          }
+        ],
+        "importance": "起初的人，连接创造、违命与人类世代的开端。"
+      },
+      {
+        "personId": "eve",
+        "displayName": "夏娃",
+        "role": "亚当的妻子；该隐、亚伯与塞特的母亲。",
+        "thread": "园中对话、离园与生育的叙事。",
+        "references": [
+          {
+            "bookId": "genesis",
+            "chapter": 3,
+            "verseStart": 1,
+            "verseEnd": 20
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 4,
+            "verseStart": 1,
+            "verseEnd": 2
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 4,
+            "verseStart": 25,
+            "verseEnd": 25
+          }
+        ],
+        "importance": "起初的女人，参与园中关键对话与人类家庭的开端。"
+      },
+      {
+        "personId": "cain",
+        "displayName": "该隐",
+        "role": "亚当与夏娃的儿子；亚伯的哥哥。",
+        "thread": "献祭后向弟弟发怒并杀害亚伯，随后面对神的追问与判罚。",
+        "references": [
+          {
+            "bookId": "genesis",
+            "chapter": 4,
+            "verseStart": 1,
+            "verseEnd": 16
+          }
+        ],
+        "importance": "经文中第一个被记载的杀人者；杀害弟弟亚伯。"
+      },
+      {
+        "personId": "noah",
+        "displayName": "挪亚",
+        "role": "洪水叙事的中心人物；闪、含、雅弗的父亲。",
+        "thread": "造方舟、经历洪水、立约及洪水后的家庭。",
+        "references": [
+          {
+            "bookId": "genesis",
+            "chapter": 6,
+            "verseStart": 9,
+            "verseEnd": 22
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 8,
+            "verseStart": 15,
+            "verseEnd": 22
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 9,
+            "verseStart": 1,
+            "verseEnd": 29
+          }
+        ],
+        "importance": "洪水、方舟与洪水后立约的主线人物。"
+      },
+      {
+        "personId": "abram",
+        "displayName": "亚伯拉罕",
+        "role": "以撒与以实玛利的父亲。",
+        "thread": "蒙召迁移、应许、立约与家庭故事。",
+        "references": [
+          {
+            "bookId": "genesis",
+            "chapter": 12,
+            "verseStart": 1,
+            "verseEnd": 9
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 17,
+            "verseStart": 1,
+            "verseEnd": 8
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 22,
+            "verseStart": 1,
+            "verseEnd": 19
+          }
+        ],
+        "importance": "族长叙事的起点；应许与立约主线围绕他展开。"
+      },
+      {
+        "personId": "sarai",
+        "displayName": "撒拉",
+        "role": "亚伯拉罕的妻子；以撒的母亲。",
+        "thread": "随行、等待应许之子与以撒出生后的家庭关系。",
+        "references": [
+          {
+            "bookId": "genesis",
+            "chapter": 12,
+            "verseStart": 10,
+            "verseEnd": 20
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 18,
+            "verseStart": 1,
+            "verseEnd": 15
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 21,
+            "verseStart": 1,
+            "verseEnd": 12
+          }
+        ],
+        "importance": "应许之子以撒的母亲，等待与应许成就的重要人物。"
+      },
+      {
+        "personId": "isaac",
+        "displayName": "以撒",
+        "role": "亚伯拉罕与撒拉的儿子；利百加的丈夫。",
+        "thread": "献以撒、婚姻、居留与为儿子祝福。",
+        "references": [
+          {
+            "bookId": "genesis",
+            "chapter": 22,
+            "verseStart": 1,
+            "verseEnd": 19
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 24,
+            "verseStart": 62,
+            "verseEnd": 67
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 26,
+            "verseStart": 1,
+            "verseEnd": 33
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 27,
+            "verseStart": 1,
+            "verseEnd": 40
+          }
+        ],
+        "importance": "承接亚伯拉罕的应许，连接雅各家族的族长。"
+      },
+      {
+        "personId": "rebekah",
+        "displayName": "利百加",
+        "role": "以撒的妻子；以扫、雅各的母亲。",
+        "thread": "婚姻、求问双子的事与祝福事件。",
+        "references": [
+          {
+            "bookId": "genesis",
+            "chapter": 24,
+            "verseStart": 15,
+            "verseEnd": 67
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 25,
+            "verseStart": 19,
+            "verseEnd": 28
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 27,
+            "verseStart": 5,
+            "verseEnd": 17
+          }
+        ],
+        "importance": "参与双子与祝福的关键转折，推动雅各故事。"
+      },
+      {
+        "personId": "esau",
+        "displayName": "以扫",
+        "role": "以撒与利百加的长子；雅各的哥哥。",
+        "thread": "长子名分、祝福、重逢及以东后裔。",
+        "references": [
+          {
+            "bookId": "genesis",
+            "chapter": 25,
+            "verseStart": 24,
+            "verseEnd": 34
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 27,
+            "verseStart": 30,
+            "verseEnd": 41
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 33,
+            "verseStart": 1,
+            "verseEnd": 17
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 36,
+            "verseStart": 1,
+            "verseEnd": 8
+          }
+        ],
+        "importance": "与雅各构成长子名分与祝福的核心冲突。"
+      },
+      {
+        "personId": "jacob",
+        "displayName": "雅各",
+        "role": "以扫的弟弟；以色列十二子的父亲。",
+        "thread": "离家、婚姻与儿女、归回、下埃及及临终宣告。",
+        "references": [
+          {
+            "bookId": "genesis",
+            "chapter": 28,
+            "verseStart": 10,
+            "verseEnd": 22
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 32,
+            "verseStart": 22,
+            "verseEnd": 32
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 46,
+            "verseStart": 1,
+            "verseEnd": 7
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 49,
+            "verseStart": 1,
+            "verseEnd": 28
+          }
+        ],
+        "importance": "以色列家族的中心人物，十二子主线由他展开。"
+      },
+      {
+        "personId": "judah",
+        "displayName": "犹大",
+        "role": "雅各与利亚的儿子；约瑟的哥哥。",
+        "thread": "卖约瑟的提议、他玛故事、为便雅悯担保与陈情。",
+        "references": [
+          {
+            "bookId": "genesis",
+            "chapter": 37,
+            "verseStart": 26,
+            "verseEnd": 27
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 38,
+            "verseStart": 1,
+            "verseEnd": 30
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 43,
+            "verseStart": 8,
+            "verseEnd": 10
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 44,
+            "verseStart": 18,
+            "verseEnd": 34
+          }
+        ],
+        "importance": "在兄弟故事中承担责任，49章又突出其掌权线索。"
+      },
+      {
+        "personId": "joseph",
+        "displayName": "约瑟",
+        "role": "雅各与拉结的儿子；便雅悯的哥哥。",
+        "thread": "梦、被卖、埃及中的遭遇、掌权与兄弟相认。",
+        "references": [
+          {
+            "bookId": "genesis",
+            "chapter": 37,
+            "verseStart": 1,
+            "verseEnd": 36
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 39,
+            "verseStart": 1,
+            "verseEnd": 23
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 41,
+            "verseStart": 37,
+            "verseEnd": 57
+          },
+          {
+            "bookId": "genesis",
+            "chapter": 45,
+            "verseStart": 1,
+            "verseEnd": 15
+          }
+        ],
+        "importance": "创世记后段的中心人物，把家族故事带到埃及。"
+      }
+    ]
+  },
+  {
+    "bookId": "exodus",
+    "selectionNote": "只选主线人物，或在本书具有明确标志性意义的人物。多次出现本身不构成入选理由；这是帮助抓住主线的极简名单。",
+    "updated": "2026-12-02",
+    "entries": [
+      {
+        "personId": "moses",
+        "displayName": "摩西",
+        "role": "亚伦的弟弟；领百姓出埃及的人。",
+        "thread": "蒙召、与法老交涉、领民、传达律法及代求。",
+        "references": [
+          {
+            "bookId": "exodus",
+            "chapter": 3,
+            "verseStart": 1,
+            "verseEnd": 22
+          },
+          {
+            "bookId": "exodus",
+            "chapter": 14,
+            "verseStart": 13,
+            "verseEnd": 31
+          },
+          {
+            "bookId": "exodus",
+            "chapter": 32,
+            "verseStart": 11,
+            "verseEnd": 14
+          },
+          {
+            "bookId": "exodus",
+            "chapter": 40,
+            "verseStart": 17,
+            "verseEnd": 33
+          }
+        ],
+        "importance": "出埃及、立约、律法与代求的中心人物。"
+      },
+      {
+        "personId": "aaron",
+        "displayName": "亚伦",
+        "role": "摩西的哥哥；祭司家族的核心人物。",
+        "thread": "与摩西交涉、祭司职分与金牛犊事件。",
+        "references": [
+          {
+            "bookId": "exodus",
+            "chapter": 4,
+            "verseStart": 14,
+            "verseEnd": 16
+          },
+          {
+            "bookId": "exodus",
+            "chapter": 7,
+            "verseStart": 1,
+            "verseEnd": 13
+          },
+          {
+            "bookId": "exodus",
+            "chapter": 28,
+            "verseStart": 1,
+            "verseEnd": 5
+          },
+          {
+            "bookId": "exodus",
+            "chapter": 32,
+            "verseStart": 1,
+            "verseEnd": 24
+          }
+        ],
+        "importance": "与摩西共同面对法老，也连接祭司与金牛犊两条关键线索。"
+      },
+      {
+        "personId": "pharaoh-exodus",
+        "displayName": "法老（出埃及时）",
+        "role": "反复与摩西、亚伦交涉的埃及王。",
+        "thread": "拒绝、附加条件、释放与派兵追赶。",
+        "references": [
+          {
+            "bookId": "exodus",
+            "chapter": 5,
+            "verseStart": 1,
+            "verseEnd": 23
+          },
+          {
+            "bookId": "exodus",
+            "chapter": 10,
+            "verseStart": 1,
+            "verseEnd": 29
+          },
+          {
+            "bookId": "exodus",
+            "chapter": 12,
+            "verseStart": 29,
+            "verseEnd": 32
+          },
+          {
+            "bookId": "exodus",
+            "chapter": 14,
+            "verseStart": 5,
+            "verseEnd": 9
+          }
+        ],
+        "note": "法老是王的称号；本条限定出埃及时的王，不把此前迫害时期的历任法老合成一个人，也不确定其现代姓名。",
+        "importance": "出埃及主线的核心对立者，代表奴役与拒绝释放。"
+      },
+      {
+        "personId": "joshua",
+        "displayName": "约书亚",
+        "role": "嫩的儿子；摩西的助手。",
+        "thread": "与亚玛力争战、随摩西上山及留守帐棚。",
+        "references": [
+          {
+            "bookId": "exodus",
+            "chapter": 17,
+            "verseStart": 8,
+            "verseEnd": 14
+          },
+          {
+            "bookId": "exodus",
+            "chapter": 24,
+            "verseStart": 13,
+            "verseEnd": 13
+          },
+          {
+            "bookId": "exodus",
+            "chapter": 32,
+            "verseStart": 17,
+            "verseEnd": 18
+          },
+          {
+            "bookId": "exodus",
+            "chapter": 33,
+            "verseStart": 11,
+            "verseEnd": 11
+          }
+        ],
+        "importance": "摩西的助手，参与争战与山上山下的关键节点。"
+      }
+    ]
+  },
+  {
+    "bookId": "judges",
+    "selectionNote": "只选主线人物，或在本书具有明确标志性意义的人物。多次出现本身不构成入选理由；这是帮助抓住主线的极简名单。",
+    "updated": "2026-12-02",
+    "entries": [
+      {
+        "personId": "deborah",
+        "displayName": "底波拉",
+        "role": "女先知与士师。",
+        "thread": "判断百姓、召巴拉出战，并参与得胜之歌。",
+        "references": [
+          {
+            "bookId": "judges",
+            "chapter": 4,
+            "verseStart": 4,
+            "verseEnd": 14
+          },
+          {
+            "bookId": "judges",
+            "chapter": 5,
+            "verseStart": 1,
+            "verseEnd": 15
+          }
+        ],
+        "note": "不是创世记中利百加的乳母底波拉。",
+        "importance": "女先知与士师，召集争战并参与得胜之歌。"
+      },
+      {
+        "personId": "gideon",
+        "displayName": "基甸",
+        "role": "约阿施的儿子；又称耶路巴力。",
+        "thread": "蒙召、拆坛、与米甸争战及胜利后的家庭。",
+        "references": [
+          {
+            "bookId": "judges",
+            "chapter": 6,
+            "verseStart": 11,
+            "verseEnd": 32
+          },
+          {
+            "bookId": "judges",
+            "chapter": 7,
+            "verseStart": 1,
+            "verseEnd": 25
+          },
+          {
+            "bookId": "judges",
+            "chapter": 8,
+            "verseStart": 1,
+            "verseEnd": 35
+          }
+        ],
+        "importance": "蒙召、争战到胜利后危机的一整段中心人物。"
+      },
+      {
+        "personId": "jephthah",
+        "displayName": "耶弗他",
+        "role": "基列人；被召回带领争战的士师。",
+        "thread": "与长老和亚扪人交涉、许愿及以法莲冲突。",
+        "references": [
+          {
+            "bookId": "judges",
+            "chapter": 11,
+            "verseStart": 1,
+            "verseEnd": 40
+          },
+          {
+            "bookId": "judges",
+            "chapter": 12,
+            "verseStart": 1,
+            "verseEnd": 7
+          }
+        ],
+        "importance": "交涉、许愿及其悲剧后果的中心人物。"
+      },
+      {
+        "personId": "samson",
+        "displayName": "参孙",
+        "role": "玛挪亚的儿子。",
+        "thread": "出生预告、与非利士人的多次冲突及最后遭遇。",
+        "references": [
+          {
+            "bookId": "judges",
+            "chapter": 13,
+            "verseStart": 1,
+            "verseEnd": 25
+          },
+          {
+            "bookId": "judges",
+            "chapter": 14,
+            "verseStart": 1,
+            "verseEnd": 20
+          },
+          {
+            "bookId": "judges",
+            "chapter": 15,
+            "verseStart": 1,
+            "verseEnd": 20
+          },
+          {
+            "bookId": "judges",
+            "chapter": 16,
+            "verseStart": 1,
+            "verseEnd": 31
+          }
+        ],
+        "importance": "出生、与非利士人冲突及结局构成长篇主线。"
+      }
+    ]
+  },
+  {
+    "bookId": "1-kings",
+    "selectionNote": "只选主线人物，或在本书具有明确标志性意义的人物。多次出现本身不构成入选理由；这是帮助抓住主线的极简名单。",
+    "updated": "2026-12-02",
+    "entries": [
+      {
+        "personId": "solomon",
+        "displayName": "所罗门",
+        "role": "大卫的儿子；继位的以色列王。",
+        "thread": "求智慧、治理、建殿与晚年的偏离。",
+        "references": [
+          {
+            "bookId": "1-kings",
+            "chapter": 3,
+            "verseStart": 1,
+            "verseEnd": 28
+          },
+          {
+            "bookId": "1-kings",
+            "chapter": 6,
+            "verseStart": 1,
+            "verseEnd": 38
+          },
+          {
+            "bookId": "1-kings",
+            "chapter": 8,
+            "verseStart": 1,
+            "verseEnd": 66
+          },
+          {
+            "bookId": "1-kings",
+            "chapter": 11,
+            "verseStart": 1,
+            "verseEnd": 43
+          }
+        ],
+        "importance": "王位承接、建殿与晚年偏离的中心人物。"
+      },
+      {
+        "personId": "rehoboam",
+        "displayName": "罗波安",
+        "role": "所罗门的儿子；分裂后的犹大王。",
+        "thread": "王位交接、拒绝减轻重担及南国的后续发展。",
+        "references": [
+          {
+            "bookId": "1-kings",
+            "chapter": 12,
+            "verseStart": 1,
+            "verseEnd": 24
+          },
+          {
+            "bookId": "1-kings",
+            "chapter": 14,
+            "verseStart": 21,
+            "verseEnd": 31
+          }
+        ],
+        "importance": "拒绝减轻重担，成为王国分裂的关键人物。"
+      },
+      {
+        "personId": "jeroboam-i",
+        "displayName": "耶罗波安",
+        "role": "尼八的儿子；分裂后的北国王。",
+        "thread": "受预告、成为王、设立金牛犊及家室结局的宣告。",
+        "references": [
+          {
+            "bookId": "1-kings",
+            "chapter": 11,
+            "verseStart": 26,
+            "verseEnd": 40
+          },
+          {
+            "bookId": "1-kings",
+            "chapter": 12,
+            "verseStart": 25,
+            "verseEnd": 33
+          },
+          {
+            "bookId": "1-kings",
+            "chapter": 14,
+            "verseStart": 1,
+            "verseEnd": 20
+          }
+        ],
+        "note": "本条为耶罗波安一世，不与列王纪下的耶罗波安二世混用。",
+        "importance": "北国建立与金牛犊崇拜的关键人物。"
+      },
+      {
+        "personId": "ahab",
+        "displayName": "亚哈",
+        "role": "暗利的儿子；耶洗别的丈夫。",
+        "thread": "与以利亚冲突、亚兰战争、拿伯葡萄园及战死。",
+        "references": [
+          {
+            "bookId": "1-kings",
+            "chapter": 16,
+            "verseStart": 29,
+            "verseEnd": 34
+          },
+          {
+            "bookId": "1-kings",
+            "chapter": 18,
+            "verseStart": 1,
+            "verseEnd": 46
+          },
+          {
+            "bookId": "1-kings",
+            "chapter": 21,
+            "verseStart": 1,
+            "verseEnd": 29
+          },
+          {
+            "bookId": "1-kings",
+            "chapter": 22,
+            "verseStart": 1,
+            "verseEnd": 40
+          }
+        ],
+        "importance": "北国与先知冲突的核心君王。"
+      },
+      {
+        "personId": "jezebel",
+        "displayName": "耶洗别",
+        "role": "亚哈的妻子。",
+        "thread": "巴力崇拜、追杀先知、威胁以利亚及拿伯事件。",
+        "references": [
+          {
+            "bookId": "1-kings",
+            "chapter": 18,
+            "verseStart": 4,
+            "verseEnd": 19
+          },
+          {
+            "bookId": "1-kings",
+            "chapter": 19,
+            "verseStart": 1,
+            "verseEnd": 2
+          },
+          {
+            "bookId": "1-kings",
+            "chapter": 21,
+            "verseStart": 5,
+            "verseEnd": 25
+          }
+        ],
+        "importance": "迫害先知、巴力崇拜与拿伯事件中的核心对立人物。"
+      },
+      {
+        "personId": "elijah",
+        "displayName": "以利亚",
+        "role": "提斯比人；先知。",
+        "thread": "旱灾、迦密山、何烈山与向王宣告审判。",
+        "references": [
+          {
+            "bookId": "1-kings",
+            "chapter": 17,
+            "verseStart": 1,
+            "verseEnd": 24
+          },
+          {
+            "bookId": "1-kings",
+            "chapter": 18,
+            "verseStart": 1,
+            "verseEnd": 46
+          },
+          {
+            "bookId": "1-kings",
+            "chapter": 19,
+            "verseStart": 1,
+            "verseEnd": 21
+          },
+          {
+            "bookId": "1-kings",
+            "chapter": 21,
+            "verseStart": 17,
+            "verseEnd": 29
+          }
+        ],
+        "importance": "与君王及巴力崇拜冲突的先知主线人物。"
+      }
+    ]
+  },
+  {
+    "bookId": "2-kings",
+    "selectionNote": "只选主线人物，或在本书具有明确标志性意义的人物。多次出现本身不构成入选理由；这是帮助抓住主线的极简名单。",
+    "updated": "2026-12-02",
+    "entries": [
+      {
+        "personId": "elisha",
+        "displayName": "以利沙",
+        "role": "接续以利亚事奉的先知。",
+        "thread": "神迹、百姓与列王的遭遇，以及先知的劝告。",
+        "references": [
+          {
+            "bookId": "2-kings",
+            "chapter": 2,
+            "verseStart": 1,
+            "verseEnd": 25
+          },
+          {
+            "bookId": "2-kings",
+            "chapter": 4,
+            "verseStart": 1,
+            "verseEnd": 44
+          },
+          {
+            "bookId": "2-kings",
+            "chapter": 6,
+            "verseStart": 1,
+            "verseEnd": 33
+          },
+          {
+            "bookId": "2-kings",
+            "chapter": 13,
+            "verseStart": 14,
+            "verseEnd": 21
+          }
+        ],
+        "importance": "列王纪下前段先知叙事的中心人物。"
+      },
+      {
+        "personId": "jehu-israel",
+        "displayName": "耶户",
+        "role": "宁示的孙子；以色列北国王。",
+        "thread": "受膏、推翻亚哈家及毁除巴力崇拜。",
+        "references": [
+          {
+            "bookId": "2-kings",
+            "chapter": 9,
+            "verseStart": 1,
+            "verseEnd": 37
+          },
+          {
+            "bookId": "2-kings",
+            "chapter": 10,
+            "verseStart": 1,
+            "verseEnd": 36
+          }
+        ],
+        "note": "不是列王纪上16章哈拿尼的儿子、先知耶户。",
+        "importance": "推翻亚哈家，改变北国王朝的关键人物。"
+      },
+      {
+        "personId": "hezekiah",
+        "displayName": "希西家",
+        "role": "亚哈斯的儿子；犹大王。",
+        "thread": "宗教整顿、亚述围攻、祷告与病愈。",
+        "references": [
+          {
+            "bookId": "2-kings",
+            "chapter": 18,
+            "verseStart": 1,
+            "verseEnd": 37
+          },
+          {
+            "bookId": "2-kings",
+            "chapter": 19,
+            "verseStart": 1,
+            "verseEnd": 37
+          },
+          {
+            "bookId": "2-kings",
+            "chapter": 20,
+            "verseStart": 1,
+            "verseEnd": 21
+          }
+        ],
+        "importance": "犹大改革与面对亚述危机的中心君王。"
+      },
+      {
+        "personId": "manasseh-judah",
+        "displayName": "玛拿西",
+        "role": "希西家的儿子；犹大王。",
+        "thread": "偶像崇拜、流无辜人的血及此后反复提及的后果。",
+        "references": [
+          {
+            "bookId": "2-kings",
+            "chapter": 21,
+            "verseStart": 1,
+            "verseEnd": 18
+          },
+          {
+            "bookId": "2-kings",
+            "chapter": 23,
+            "verseStart": 26,
+            "verseEnd": 27
+          },
+          {
+            "bookId": "2-kings",
+            "chapter": 24,
+            "verseStart": 3,
+            "verseEnd": 4
+          }
+        ],
+        "importance": "其罪行被反复关联到犹大最终遭审判的原因。"
+      },
+      {
+        "personId": "josiah",
+        "displayName": "约西亚",
+        "role": "亚们的儿子；犹大王。",
+        "thread": "发现律法书、更新约、清除偶像与守逾越节。",
+        "references": [
+          {
+            "bookId": "2-kings",
+            "chapter": 22,
+            "verseStart": 1,
+            "verseEnd": 20
+          },
+          {
+            "bookId": "2-kings",
+            "chapter": 23,
+            "verseStart": 1,
+            "verseEnd": 30
+          }
+        ],
+        "importance": "发现律法书与宗教改革的核心君王。"
+      },
+      {
+        "personId": "nebuchadnezzar",
+        "displayName": "尼布甲尼撒",
+        "role": "巴比伦王。",
+        "thread": "进攻犹大、掳掠与耶路撒冷陷落。",
+        "references": [
+          {
+            "bookId": "2-kings",
+            "chapter": 24,
+            "verseStart": 1,
+            "verseEnd": 17
+          },
+          {
+            "bookId": "2-kings",
+            "chapter": 25,
+            "verseStart": 1,
+            "verseEnd": 21
+          }
+        ],
+        "importance": "巴比伦攻陷耶路撒冷与犹大被掳结局的关键君王。"
+      }
+    ]
+  },
+  {
+    "bookId": "daniel",
+    "selectionNote": "只选主线人物，或在本书具有明确标志性意义的人物。多次出现本身不构成入选理由；这是帮助抓住主线的极简名单。",
+    "updated": "2026-12-02",
+    "entries": [
+      {
+        "personId": "daniel",
+        "displayName": "但以理",
+        "role": "被掳的犹大青年；在外邦宫廷任职。",
+        "thread": "持守信仰、解梦、祷告、狮子坑及异象。",
+        "references": [
+          {
+            "bookId": "daniel",
+            "chapter": 1,
+            "verseStart": 1,
+            "verseEnd": 21
+          },
+          {
+            "bookId": "daniel",
+            "chapter": 2,
+            "verseStart": 1,
+            "verseEnd": 49
+          },
+          {
+            "bookId": "daniel",
+            "chapter": 6,
+            "verseStart": 1,
+            "verseEnd": 28
+          },
+          {
+            "bookId": "daniel",
+            "chapter": 9,
+            "verseStart": 1,
+            "verseEnd": 27
+          }
+        ],
+        "importance": "整卷的中心人物，连接宫廷叙事、祷告与异象。"
+      },
+      {
+        "personId": "hananiah-judah",
+        "displayName": "哈拿尼雅",
+        "role": "但以理的同伴。",
+        "thread": "饮食选择、祷告、任职与火窑试炼。",
+        "references": [
+          {
+            "bookId": "daniel",
+            "chapter": 1,
+            "verseStart": 6,
+            "verseEnd": 20
+          },
+          {
+            "bookId": "daniel",
+            "chapter": 2,
+            "verseStart": 17,
+            "verseEnd": 18
+          },
+          {
+            "bookId": "daniel",
+            "chapter": 3,
+            "verseStart": 1,
+            "verseEnd": 30
+          }
+        ],
+        "importance": "与两位同伴一同成为拒绝拜像、经历火窑的标志人物。"
+      },
+      {
+        "personId": "mishael-judah",
+        "displayName": "米沙利",
+        "role": "但以理的同伴。",
+        "thread": "与另外两位同伴同被要求拜像，拒绝后被投入火窑。",
+        "references": [
+          {
+            "bookId": "daniel",
+            "chapter": 1,
+            "verseStart": 6,
+            "verseEnd": 20
+          },
+          {
+            "bookId": "daniel",
+            "chapter": 2,
+            "verseStart": 17,
+            "verseEnd": 18
+          },
+          {
+            "bookId": "daniel",
+            "chapter": 3,
+            "verseStart": 1,
+            "verseEnd": 30
+          }
+        ],
+        "importance": "与两位同伴一同成为拒绝拜像、经历火窑的标志人物。"
+      },
+      {
+        "personId": "azariah-judah",
+        "displayName": "亚撒利雅",
+        "role": "但以理的同伴。",
+        "thread": "从宫廷受训到火窑试炼，与同伴一同行动。",
+        "references": [
+          {
+            "bookId": "daniel",
+            "chapter": 1,
+            "verseStart": 6,
+            "verseEnd": 20
+          },
+          {
+            "bookId": "daniel",
+            "chapter": 2,
+            "verseStart": 17,
+            "verseEnd": 18
+          },
+          {
+            "bookId": "daniel",
+            "chapter": 3,
+            "verseStart": 1,
+            "verseEnd": 30
+          }
+        ],
+        "importance": "与两位同伴一同成为拒绝拜像、经历火窑的标志人物。"
+      },
+      {
+        "personId": "nebuchadnezzar",
+        "displayName": "尼布甲尼撒",
+        "role": "巴比伦王。",
+        "thread": "宫廷选人、梦与解梦、金像命令及降卑经历。",
+        "references": [
+          {
+            "bookId": "daniel",
+            "chapter": 1,
+            "verseStart": 1,
+            "verseEnd": 7
+          },
+          {
+            "bookId": "daniel",
+            "chapter": 2,
+            "verseStart": 1,
+            "verseEnd": 49
+          },
+          {
+            "bookId": "daniel",
+            "chapter": 3,
+            "verseStart": 1,
+            "verseEnd": 30
+          },
+          {
+            "bookId": "daniel",
+            "chapter": 4,
+            "verseStart": 1,
+            "verseEnd": 37
+          }
+        ],
+        "importance": "巴比伦君王，连接被掳、王权与神掌权的关键故事。"
+      }
+    ]
+  }
+]

@@ -895,7 +895,8 @@
     ],
     "note": "撒莱的丈夫、罗得的伯父。离开哈兰时75岁。本章沿用亚伯兰这一名字。",
     "aliases": [
-      "亚伯拉罕"
+      "亚伯拉罕",
+      "亚伯兰"
     ]
   },
   {
@@ -936,7 +937,8 @@
     ],
     "note": "亚伯兰的妻子。创11:30记载她当时没有孩子。",
     "aliases": [
-      "撒拉"
+      "撒拉",
+      "撒莱"
     ]
   },
   {
@@ -2258,5 +2260,389 @@
       "创 39:21–23"
     ],
     "note": "监中的管理者，姓名未记；将监里的事务交给约瑟。"
+  },
+  {
+    "id": "moses",
+    "name": "摩西",
+    "gender": "male",
+    "references": [
+      "出 3:1–22",
+      "出 14:13–31",
+      "出 32:11–14",
+      "出 40:17–33"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "aaron",
+    "name": "亚伦",
+    "gender": "male",
+    "references": [
+      "出 4:14–16",
+      "出 7:1–13",
+      "出 28:1–5",
+      "出 32:1–24"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "pharaoh-exodus",
+    "name": "法老（出埃及时）",
+    "gender": "male",
+    "references": [
+      "出 5:1–23",
+      "出 10:1–29",
+      "出 12:29–32",
+      "出 14:5–9"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "joshua",
+    "name": "约书亚",
+    "gender": "male",
+    "references": [
+      "出 17:8–14",
+      "出 24:13–13",
+      "出 32:17–18",
+      "出 33:11–11"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "jethro",
+    "name": "叶忒罗",
+    "gender": "male",
+    "references": [
+      "出 3:1–1",
+      "出 4:18–18",
+      "出 18:1–27"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "zipporah",
+    "name": "西坡拉",
+    "gender": "female",
+    "references": [
+      "出 2:21–22",
+      "出 4:24–26",
+      "出 18:2–6"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "bezalel",
+    "name": "比撒列",
+    "gender": "male",
+    "references": [
+      "出 31:1–5",
+      "出 35:30–35",
+      "出 36:1–2",
+      "出 37:1–9"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "oholiab",
+    "name": "亚何利亚伯",
+    "gender": "male",
+    "references": [
+      "出 31:6–11",
+      "出 35:34–35",
+      "出 36:1–2",
+      "出 38:23–23"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "ehud",
+    "name": "以笏",
+    "gender": "male",
+    "references": [
+      "士 3:15–30"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "deborah",
+    "name": "底波拉",
+    "gender": "female",
+    "references": [
+      "士 4:4–14",
+      "士 5:1–15"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "barak",
+    "name": "巴拉",
+    "gender": "male",
+    "references": [
+      "士 4:6–22",
+      "士 5:1–15"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "gideon",
+    "name": "基甸",
+    "gender": "male",
+    "references": [
+      "士 6:11–32",
+      "士 7:1–25",
+      "士 8:1–35"
+    ],
+    "aliases": [
+      "耶路巴力"
+    ]
+  },
+  {
+    "id": "abimelech-judge",
+    "name": "亚比米勒",
+    "gender": "male",
+    "references": [
+      "士 8:31–31",
+      "士 9:1–57"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "jephthah",
+    "name": "耶弗他",
+    "gender": "male",
+    "references": [
+      "士 11:1–40",
+      "士 12:1–7"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "samson",
+    "name": "参孙",
+    "gender": "male",
+    "references": [
+      "士 13:1–25",
+      "士 14:1–20",
+      "士 15:1–20",
+      "士 16:1–31"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "delilah",
+    "name": "大利拉",
+    "gender": "female",
+    "references": [
+      "士 16:4–22"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "david",
+    "name": "大卫",
+    "gender": "male",
+    "references": [
+      "王上 1:1–53",
+      "王上 2:1–12"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "solomon",
+    "name": "所罗门",
+    "gender": "male",
+    "references": [
+      "王上 3:1–28",
+      "王上 6:1–38",
+      "王上 8:1–66",
+      "王上 11:1–43"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "rehoboam",
+    "name": "罗波安",
+    "gender": "male",
+    "references": [
+      "王上 12:1–24",
+      "王上 14:21–31"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "jeroboam-i",
+    "name": "耶罗波安",
+    "gender": "male",
+    "references": [
+      "王上 11:26–40",
+      "王上 12:25–33",
+      "王上 14:1–20"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "asa-judah",
+    "name": "亚撒",
+    "gender": "male",
+    "references": [
+      "王上 15:9–24",
+      "王上 16:8–10",
+      "王上 22:41–43"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "omri",
+    "name": "暗利",
+    "gender": "male",
+    "references": [
+      "王上 16:15–28",
+      "王上 20:34–34"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "ahab",
+    "name": "亚哈",
+    "gender": "male",
+    "references": [
+      "王上 16:29–34",
+      "王上 18:1–46",
+      "王上 21:1–29",
+      "王上 22:1–40"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "jezebel",
+    "name": "耶洗别",
+    "gender": "female",
+    "references": [
+      "王上 18:4–19",
+      "王上 19:1–2",
+      "王上 21:5–25"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "elijah",
+    "name": "以利亚",
+    "gender": "male",
+    "references": [
+      "王上 17:1–24",
+      "王上 18:1–46",
+      "王上 19:1–21",
+      "王上 21:17–29"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "elisha",
+    "name": "以利沙",
+    "gender": "male",
+    "references": [
+      "王下 2:1–25",
+      "王下 4:1–44",
+      "王下 6:1–33",
+      "王下 13:14–21"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "jehu-israel",
+    "name": "耶户",
+    "gender": "male",
+    "references": [
+      "王下 9:1–37",
+      "王下 10:1–36"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "joash-judah",
+    "name": "约阿施",
+    "gender": "male",
+    "references": [
+      "王下 11:1–21",
+      "王下 12:1–21"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "ahaz-judah",
+    "name": "亚哈斯",
+    "gender": "male",
+    "references": [
+      "王下 16:1–20",
+      "王下 18:1–1"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "hezekiah",
+    "name": "希西家",
+    "gender": "male",
+    "references": [
+      "王下 18:1–37",
+      "王下 19:1–37",
+      "王下 20:1–21"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "manasseh-judah",
+    "name": "玛拿西",
+    "gender": "male",
+    "references": [
+      "王下 21:1–18",
+      "王下 23:26–27",
+      "王下 24:3–4"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "josiah",
+    "name": "约西亚",
+    "gender": "male",
+    "references": [
+      "王下 22:1–20",
+      "王下 23:1–30"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "zedekiah-judah",
+    "name": "西底家",
+    "gender": "male",
+    "references": [
+      "王下 24:17–20",
+      "王下 25:1–7"
+    ],
+    "aliases": [
+      "玛探雅"
+    ]
+  },
+  {
+    "id": "belshazzar",
+    "name": "伯沙撒",
+    "gender": "male",
+    "references": [
+      "但 5:1–31",
+      "但 7:1–1",
+      "但 8:1–1"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "darius-mede",
+    "name": "大利乌（玛代人）",
+    "gender": "male",
+    "references": [
+      "但 5:31–31",
+      "但 6:1–28",
+      "但 9:1–2"
+    ],
+    "aliases": []
   }
 ]

@@ -160,3 +160,49 @@
 .ritual-flow li { counter-increment:ritual; padding:18px; background:var(--soft); border-radius:6px; }
 .ritual-flow li:before { content:counter(ritual,decimal-leading-zero); display:block; color:var(--accent); font-size:12px; margin-bottom:8px; }
 .topic-visuals-single { grid-template-columns:minmax(0,1fr); max-width:600px; }
+
+.book-people-entry { margin-top:22px; padding-bottom:8px; }
+.book-people { display:grid; gap:18px; min-width:0; }
+.book-people-search { width:100%; max-width:440px; padding:12px 14px; border:1px solid var(--line); border-radius:5px; background:var(--surface); color:var(--ink); }
+.book-people-table { min-width:850px; }
+.book-people-table th,.book-people-table td { white-space:normal; vertical-align:top; }
+.book-people-table th:first-child { width:18%; }
+.book-people-table td:nth-child(2) { width:24%; }
+.book-people-table td:nth-child(3) { width:36%; }
+.book-people-table td:last-child { width:22%; }
+.book-person-name { display:inline-block; padding:5px 10px; border:1px solid var(--line); border-radius:5px; font-weight:500; }
+.book-person-name.gender-male { background:#e7eff8; border-color:#a9c6e5; color:#315f87; }
+.book-person-name.gender-female { background:#f6e8ed; border-color:#dfacc1; color:#914d68; }
+.book-person-identity p,.book-person-note { margin-top:10px; font-weight:400; }
+.book-person-refs .text-link { display:block; margin-bottom:8px; white-space:nowrap; }
+@media(max-width:650px){.book-people-table{min-width:800px}.book-people-entry .button{width:auto}}
+
+/* Book people: list and compact relationship views share the selected names. */
+.book-people-controls{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.book-people-controls .book-people-search{flex:1;min-width:220px}
+.book-people-switch{display:inline-flex;border:1px solid var(--line);border-radius:5px;overflow:hidden}
+.book-people-switch .button{border:0;border-radius:0;margin:0;white-space:nowrap}
+.book-people-switch .button+ .button{border-left:1px solid var(--line)}
+.book-people-switch [aria-pressed=true]{background:var(--accent);color:white}
+.book-people [hidden]{display:none!important}
+.people-graph-view{min-width:0;padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:5px}
+.people-graph-scroll{overflow:auto;max-height:78vh}
+.people-graph-scroll svg{display:block;margin:0 auto;max-width:none}
+.people-graph-lines path{fill:none;stroke:#a4b5aa;stroke-width:1.5}
+.people-graph-lines .non-family{stroke-dasharray:6 5}
+.people-graph-label{font-size:12px;fill:var(--muted);paint-order:stroke;stroke:var(--surface);stroke-width:5px;stroke-linejoin:round}
+.people-graph-person,.people-graph-gap{cursor:pointer;outline:none}
+.people-graph-person rect{fill:var(--soft);stroke:var(--line)}
+.people-graph-person text,.people-graph-gap text{fill:var(--ink);font:14px sans-serif}
+.people-graph-person.gender-male rect{fill:#e7eff8;stroke:#a9c6e5}
+.people-graph-person.gender-female rect{fill:#f6e8ed;stroke:#dfacc1}
+.people-graph-person.gender-male text{fill:#315f87}
+.people-graph-person.gender-female text{fill:#914d68}
+.people-graph-gap rect{fill:var(--surface);stroke:var(--accent)}
+.people-graph-person:hover rect,.people-graph-person:focus rect,.people-graph-gap:hover rect,.people-graph-gap:focus rect{stroke:var(--accent);stroke-width:2.5}
+.people-graph-person.is-dimmed{opacity:.25}
+.people-graph-details{border-top:1px solid var(--line);padding-top:18px;margin-top:18px;min-height:70px}
+.people-graph-details p{margin:8px 0}
+@media(max-width:650px){.book-people-controls{gap:12px}.people-graph-view{padding:12px}.book-people-switch{width:100%}.book-people-switch .button{flex:1}}
+
+.people-graph-gap text.people-graph-label{fill:var(--muted);font-size:11px}
