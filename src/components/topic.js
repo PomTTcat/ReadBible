@@ -55,8 +55,9 @@ export function topicPage(main, book, topic, intro) {
   main.append(article);
 }
 
-const refText=r=>`出 ${r.chapter}:${r.verseStart}${r.verseStart===r.verseEnd?'':'–'+r.verseEnd}`;
-const refLink=r=>link(refText(r)+' · 阅读经文 ↗',`https://www.bible.com/bible/48/EXO.${r.chapter}.${r.verseStart}${r.verseStart===r.verseEnd?'':'-'+r.verseEnd}`,'text-link');
+const scriptureBooks={exodus:{short:'出',name:'出埃及记',code:'EXO'},leviticus:{short:'利',name:'利未记',code:'LEV'}};
+const refText=r=>`${scriptureBooks[r.bookId].short} ${r.chapter}:${r.verseStart}${r.verseStart===r.verseEnd?'':'–'+r.verseEnd}`;
+const refLink=r=>link(refText(r)+' · 阅读经文 ↗',`https://www.bible.com/bible/48/${scriptureBooks[r.bookId].code}.${r.chapter}.${r.verseStart}${r.verseStart===r.verseEnd?'':'-'+r.verseEnd}`,'text-link');
 
 export function topicIndex(data){
   const grid=el('div','book-grid');
@@ -97,7 +98,8 @@ export function topicView(data,topic,sectionId){
   for(const item of topic.related)related.append(link(item.title+' →',item.href,'text-link'),el('p','muted small',item.summary));
   const sources=el('section','chapter-sources');sources.append(el('h2','','阅读说明与来源'));
   topic.notes.forEach(note=>sources.append(el('p','muted small',note)));
-  for(const n of topic.scriptureChapters)sources.append(link('Bible.com · 出埃及记'+n+'章 ↗','https://www.bible.com/bible/48/EXO.'+n,'text-link'));
+  const scriptureBook=scriptureBooks[topic.bookId];
+  for(const n of topic.scriptureChapters)sources.append(link('Bible.com · '+scriptureBook.name+n+'章 ↗','https://www.bible.com/bible/48/'+scriptureBook.code+'.'+n,'text-link'));
   for(const source of topic.sources)sources.append(link(source.title+' ↗',source.url,'text-link'));
   sources.append(el('p','muted small','经文核对：和合本与World English Bible；如有参考图片，署名与许可见图下。'));
   sources.append(el('p','muted small','已做原型 · '+topic.processing.review));

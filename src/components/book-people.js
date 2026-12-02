@@ -1,6 +1,6 @@
 import {bookPeopleGraph} from './book-people-graph.js';
 import {el,link,button} from '../dom.js';
-const codes={genesis:['创','GEN'],exodus:['出','EXO'],judges:['士','JDG'],'1-kings':['王上','1KI'],'2-kings':['王下','2KI'],daniel:['但','DAN']};
+const codes={genesis:['创','GEN'],exodus:['出','EXO'],leviticus:['利','LEV'],judges:['士','JDG'],'1-kings':['王上','1KI'],'2-kings':['王下','2KI'],daniel:['但','DAN']};
 function referenceLink(reference){
   const [label,code]=codes[reference.bookId],range=reference.verseStart+(reference.verseStart===reference.verseEnd?'':'–'+reference.verseEnd);
   return link(`${label} ${reference.chapter}:${range} ↗`,`https://www.bible.com/bible/48/${code}.${reference.chapter}.${reference.verseStart}${reference.verseStart===reference.verseEnd?'':'-'+reference.verseEnd}`,'text-link');

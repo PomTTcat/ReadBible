@@ -404,3 +404,21 @@ for(const edge of coreEdges){
   }
 }
 assert.deepEqual(importantRelationships({families},exodusCore.entries),[], 'Do not infer Moses/Joshua/Pharaoh as parent-child');
+
+// Leviticus is grouped by themes while scripture links retain book/chapter identity.
+const leviticus=catalog.find(b=>b.id==='leviticus');
+assert.equal(leviticus.chapters,27);assert.equal(leviticus.section,'摩西五经');
+assert.equal(catalog[catalog.indexOf(leviticus)-1].id,'exodus');
+const levTopics=topics.filter(t=>t.bookId==='leviticus'),levCoverage=[];
+assert.equal(levTopics.length,5);
+const levVerseCounts=[17,16,17,35,19,30,38,36,24,20,47,8,59,57,33,34,16,30,37,27,24,33,44,23,55,46,34];
+for(const t of levTopics){
+  levCoverage.push(...t.scriptureChapters);assert.ok(t.intro&&t.notes.length&&t.sources.length);
+  for(const s of t.sections)for(const b of s.blocks){
+    const r=b.reference;assert.equal(r.bookId,'leviticus');assert.ok(t.scriptureChapters.includes(r.chapter));
+    assert.ok(r.verseStart>=1&&r.verseEnd>=r.verseStart&&r.verseEnd<=levVerseCounts[r.chapter-1]);
+    assert.ok(b.summary&&b.details.length);
+  }
+}
+assert.deepEqual(levCoverage,Array.from({length:27},(_,i)=>i+1));
+assert.deepEqual(bookPeopleLists.find(r=>r.bookId==='leviticus').entries.map(e=>e.personId),['moses','aaron']);

@@ -51,9 +51,11 @@ try {
     }
     if(!topics.length)grid.append(el('p','empty-state','本书卷的主题正在整理。'));
     main.append(grid);
-    const peopleEntry=el('div','book-people-entry');
-    peopleEntry.append(link('重要人物表 →','#/book/'+book.id+'/people','button'));
-    main.append(peopleEntry);
+    if(data.bookPeople.some(record=>record.bookId===book.id)){
+      const peopleEntry=el('div','book-people-entry');
+      peopleEntry.append(link('重要人物表 →','#/book/'+book.id+'/people','button'));
+      main.append(peopleEntry);
+    }
   }
   function appendFigures(host,content,options={}){
     for(const id of content.figureIds){

@@ -489,6 +489,61 @@
     ]
   },
   {
+    "bookId": "leviticus",
+    "selectionNote": "只保留本书仪式与叙事的主线人物；单次事件人物在对应主题中查看。",
+    "updated": "2026-12-02",
+    "entries": [
+      {
+        "personId": "moses",
+        "displayName": "摩西",
+        "role": "领受并传达条例；主持亚伦与儿子的就职礼。",
+        "importance": "全书命令传达与祭司就职叙事的主线人物。",
+        "thread": "从会幕中的呼召，到传达献祭、洁净与圣洁生活的条例。",
+        "references": [
+          {
+            "bookId": "leviticus",
+            "chapter": 1,
+            "verseStart": 1,
+            "verseEnd": 2
+          },
+          {
+            "bookId": "leviticus",
+            "chapter": 8,
+            "verseStart": 1,
+            "verseEnd": 36
+          }
+        ]
+      },
+      {
+        "personId": "aaron",
+        "displayName": "亚伦",
+        "role": "祭司家族的核心人物；承担赎罪日的仪式。",
+        "importance": "由就职、开始献祭到赎罪日，祭司服事围绕他展开。",
+        "thread": "七天就职、第八天献祭、儿子死亡后的回应与赎罪日。",
+        "references": [
+          {
+            "bookId": "leviticus",
+            "chapter": 9,
+            "verseStart": 1,
+            "verseEnd": 24
+          },
+          {
+            "bookId": "leviticus",
+            "chapter": 10,
+            "verseStart": 1,
+            "verseEnd": 20
+          },
+          {
+            "bookId": "leviticus",
+            "chapter": 16,
+            "verseStart": 1,
+            "verseEnd": 34
+          }
+        ]
+      }
+    ]
+  },
+  {
     "bookId": "judges",
     "selectionNote": "只选主线人物，或在本书具有明确标志性意义的人物。多次出现本身不构成入选理由；这是帮助抓住主线的极简名单。",
     "updated": "2026-12-02",

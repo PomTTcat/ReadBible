@@ -3070,5 +3070,1084 @@
       "updated": "2026-12-02",
       "review": "按现有资料整理主题入口，待内容审核"
     }
+  },
+  {
+    "id": "leviticus-offerings",
+    "bookId": "leviticus",
+    "title": "五种祭与祭物去向",
+    "subtitle": "先看为什么献、献什么，再看谁能吃、什么要烧。",
+    "scope": "利未记 1–7章",
+    "intro": "出埃及记以会幕立起、荣耀充满收束；利未记从会幕中的呼召开始，接着说明百姓与祭司怎样来到神面前。1–5章主要按献祭者的情境说明，6–7章补充祭司处理祭物的条例，合起来读比逐章分开更清楚。",
+    "sections": [
+      {
+        "id": "five-offerings",
+        "title": "五种祭怎么分",
+        "description": "名称相近，献祭情境、血的处理和祭物去向并不相同。",
+        "blocks": [
+          {
+            "id": "burnt",
+            "title": "燔祭：祭坛上的焚烧",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 1,
+              "verseStart": 1,
+              "verseEnd": 17
+            },
+            "summary": "献牛、羊或鸟为燔祭；献祭者与祭司各有行动，祭物按规定在坛上焚烧。",
+            "details": [
+              "牛羊须无残疾；牛羊献祭中，献祭者按手、宰杀，祭司处理血与祭坛。鸟的处理另有规定。",
+              "燔祭也有赎罪的表述（1:4），不能把它与赎罪完全分开。",
+              "牛羊祭牲的皮另归经手祭司（7:8）；不能把“全烧”理解为所有部分都上坛。"
+            ],
+            "flow": [
+              "带到会幕门口",
+              "按祭物种类处理、宰杀",
+              "祭司处理血",
+              "处理祭物并在坛上焚烧"
+            ]
+          },
+          {
+            "id": "grain",
+            "title": "素祭：粮食也可以成为供物",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 2,
+              "verseStart": 1,
+              "verseEnd": 16
+            },
+            "summary": "细面、油与乳香，或烤制的饼，按规定献上；一部分焚烧，其余归祭司。",
+            "details": [
+              "素祭以谷物为主，不是另一种宰牲祭；不因缺少动物就把所有祭都概括为流血。",
+              "上坛焚烧的素祭不可有酵、不可有蜜，另有初熟供物的区分；供物要配盐。",
+              "祭司自己的素祭全烧，不可吃（6:19–23），所以“素祭剩下的都给祭司吃”有例外。"
+            ]
+          },
+          {
+            "id": "peace",
+            "title": "平安祭：有份共享，也有食用界限",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 3,
+              "verseStart": 1,
+              "verseEnd": 17
+            },
+            "summary": "平安祭把指定脂油等部分献在坛上；7章补充感恩、还愿和甘心献祭，以及可吃的部分与期限。",
+            "details": [
+              "本章规定血洒在坛周围，特定脂油、肾和肝上的网子焚烧；不可吃脂油和血。",
+              "胸与右腿有祭司所得的份；祭物其余可食部分并非全给祭司（7:28–34）。",
+              "感恩祭当天吃完；还愿与甘心祭可吃到次日，第三日剩下的要烧。献祭者洁净状态也影响能否吃（7:11–21）。"
+            ]
+          },
+          {
+            "id": "sin",
+            "title": "赎罪祭：先看是谁、犯了什么",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 4,
+              "verseStart": 1,
+              "verseEnd": 35
+            },
+            "summary": "受膏祭司、全会众、官长和普通人误犯禁令，按不同身份与情境献祭，处理血的位置也不同。",
+            "details": [
+              "祭司或会众的祭，血有带入会幕的规定；官长与普通人的祭，血抹在燔祭坛的角上。",
+              "不能画成所有赎罪祭都进至圣所：本章与16章赎罪日的地点和仪式不同。",
+              "5:1–13补充不作证、接触不洁与冒失起誓等情境，要求承认所犯的罪；也按经济能力规定羊、鸟或细面。"
+            ]
+          },
+          {
+            "id": "guilt",
+            "title": "赎愆祭：赔偿不能由献祭代替",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 5,
+              "verseStart": 14,
+              "verseEnd": 19
+            },
+            "summary": "误犯圣物等事，涉及赎愆祭；侵占、欺骗或拾遗不认的补偿条款接在6:1–7。",
+            "details": [
+              "侵犯圣物须补还并加上五分之一，再按规定献公绵羊。",
+              "6:1–7把侵占、抢夺、欺压、拾遗不认与假誓列出，要求归还并加五分之一。",
+              "赎愆祭不只等于“赔钱”：5:17–19另提不知而犯禁令的责任；献祭也不取消对受害者的归还。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "handling",
+        "title": "祭物最后到哪里",
+        "description": "回答“吃不完是不是都烧掉”，要先辨认祭的种类。",
+        "blocks": [
+          {
+            "id": "priest-rules",
+            "title": "6章：祭司怎样照管祭坛与祭物",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 6,
+              "verseStart": 8,
+              "verseEnd": 30
+            },
+            "summary": "祭坛上的火、灰烬、素祭和赎罪祭的处理都有规定，祭司并非只负责宰牲。",
+            "details": [
+              "燔祭坛的火持续燃烧，祭司更换衣服把灰运到营外洁净之处。",
+              "素祭余下的在圣处吃；祭司自己的素祭全烧。",
+              "赎罪祭中，血带入会幕赎罪的祭不可吃、要焚烧；其他可食规定不能套到所有赎罪祭上。"
+            ]
+          },
+          {
+            "id": "meal-limits",
+            "title": "7章：按祭的种类分份、按期限处理",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 7,
+              "verseStart": 1,
+              "verseEnd": 38
+            },
+            "summary": "赎愆祭、平安祭与祭司份额的规定补足前面几章，使“谁吃、何时吃、何时烧”可以对照。",
+            "details": [
+              "感恩平安祭只限当天，还愿或甘心平安祭容许次日；第三日吃剩下的不可再吃。",
+              "禁吃血与指定脂油是独立的要求，不只是“剩余食物处理”。",
+              "本段不是每天固定献一只牛、两只羊的菜单；日常常献燔祭在出29:38–42，祭司就职祭又有自己的安排。"
+            ]
+          }
+        ]
+      }
+    ],
+    "scriptureChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "related": [
+      {
+        "title": "出埃及记：献祭与祭司礼仪",
+        "href": "#/topics/sacrifices",
+        "summary": "对照会幕礼仪与祭司就职的先前指示。"
+      },
+      {
+        "title": "祭司就职与圣所的界限",
+        "href": "#/topics/leviticus-priests",
+        "summary": "从七天预备、第八天献祭，到拿答与亚比户的事件。"
+      },
+      {
+        "title": "洁净、不洁净与恢复",
+        "href": "#/topics/leviticus-purity",
+        "summary": "动物、生产、皮肤、衣物房屋和身体流出，怎样分开看。"
+      },
+      {
+        "title": "赎罪日与两只羊",
+        "href": "#/topics/leviticus-atonement",
+        "summary": "一只被宰献祭，一只担当所承认的罪，被送到旷野。"
+      },
+      {
+        "title": "圣洁生活、节期与土地",
+        "href": "#/topics/leviticus-holy-life",
+        "summary": "从敬拜、邻舍和公义，到安息、禧年与约的回应。"
+      }
+    ],
+    "notes": [
+      "本页为按主题编写的阅读摘要，不转载整章译文；点击经文可在Bible.com阅读。",
+      "主题分组是阅读安排，经文出处仍精确保留；仪式、叙事与解释分别说明。"
+    ],
+    "sources": [
+      {
+        "title": "World English Bible · 利未记1章",
+        "url": "https://ebible.org/engwebp/LEV01.htm"
+      },
+      {
+        "title": "World English Bible · 利未记2章",
+        "url": "https://ebible.org/engwebp/LEV02.htm"
+      },
+      {
+        "title": "World English Bible · 利未记3章",
+        "url": "https://ebible.org/engwebp/LEV03.htm"
+      },
+      {
+        "title": "World English Bible · 利未记4章",
+        "url": "https://ebible.org/engwebp/LEV04.htm"
+      },
+      {
+        "title": "World English Bible · 利未记5章",
+        "url": "https://ebible.org/engwebp/LEV05.htm"
+      },
+      {
+        "title": "World English Bible · 利未记6章",
+        "url": "https://ebible.org/engwebp/LEV06.htm"
+      },
+      {
+        "title": "World English Bible · 利未记7章",
+        "url": "https://ebible.org/engwebp/LEV07.htm"
+      }
+    ],
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-02",
+      "review": "已核对主要经文范围；待内容审核"
+    },
+    "overview": {
+      "title": "五种祭：先记住这些区别",
+      "columns": [
+        "祭名",
+        "阅读重点",
+        "主要去向",
+        "经文"
+      ],
+      "rows": [
+        [
+          "燔祭",
+          "献上、蒙悦纳，也提赎罪",
+          "祭牲在坛上焚烧；皮有例外",
+          {
+            "bookId": "leviticus",
+            "chapter": 1,
+            "verseStart": 1,
+            "verseEnd": 17
+          }
+        ],
+        [
+          "素祭",
+          "粮食、油与初熟供物",
+          "一部分焚烧，余下归祭司；祭司自己的祭另论",
+          {
+            "bookId": "leviticus",
+            "chapter": 2,
+            "verseStart": 1,
+            "verseEnd": 16
+          }
+        ],
+        [
+          "平安祭",
+          "感恩、还愿、甘心",
+          "坛上部分、祭司份额与共享部分分开",
+          {
+            "bookId": "leviticus",
+            "chapter": 7,
+            "verseStart": 11,
+            "verseEnd": 21
+          }
+        ],
+        [
+          "赎罪祭",
+          "身份与具体过犯",
+          "血的位置、可吃与焚烧规则各有区别",
+          {
+            "bookId": "leviticus",
+            "chapter": 4,
+            "verseStart": 1,
+            "verseEnd": 35
+          }
+        ],
+        [
+          "赎愆祭",
+          "责任、赔偿与赎罪",
+          "归还并加五分之一的情境需特别留意",
+          {
+            "bookId": "leviticus",
+            "chapter": 5,
+            "verseStart": 14,
+            "verseEnd": 19
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "id": "leviticus-priests",
+    "bookId": "leviticus",
+    "title": "祭司就职与圣所的界限",
+    "subtitle": "从七天预备、第八天献祭，到拿答与亚比户的事件。",
+    "scope": "利未记 8–10章",
+    "intro": "出埃及记29章给出就职指示，利未记8–9章叙述施行；10章紧接着出现严重事件。这三章一起看，才能理解祭司职分既是服事，也带着靠近圣所的责任。",
+    "sections": [
+      {
+        "id": "ordination",
+        "title": "从预备到开始服事",
+        "description": "按事件发生的顺序阅读。",
+        "blocks": [
+          {
+            "id": "seven-days",
+            "title": "七天就职：洗濯、穿衣、受膏与献祭",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 8,
+              "verseStart": 1,
+              "verseEnd": 36
+            },
+            "summary": "摩西在会众面前按吩咐为亚伦及其儿子举行就职礼，他们七天留在会幕门口。",
+            "details": [
+              "亚伦穿上祭司衣袍，帐幕、器具、坛与亚伦受膏；儿子们也穿上服事衣服。",
+              "本章依次叙述赎罪祭的公牛、燔祭的公绵羊，以及承接圣职之礼的公绵羊。",
+              "右耳垂、右手大拇指、右脚大拇指抹血；圣膏油和坛上的血弹在亚伦、儿子及衣服上。",
+              "就职祭肉与饼按规定食用，剩余用火烧掉；这是特定就职礼的要求，不是所有祭物的通则。"
+            ],
+            "flow": [
+              "聚集会众",
+              "洗濯、穿衣、受膏",
+              "献就职相关祭物",
+              "吃就职祭肉与饼",
+              "七天守在会幕门口"
+            ]
+          },
+          {
+            "id": "eighth-day",
+            "title": "第八天：亚伦开始献祭",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 9,
+              "verseStart": 1,
+              "verseEnd": 24
+            },
+            "summary": "七天预备后，亚伦为自己及百姓献祭；摩西与亚伦进入会幕，再出来为百姓祝福，荣耀显现。",
+            "details": [
+              "亚伦先为自己献赎罪祭和燔祭，再处理百姓的祭。",
+              "注意本章结尾有火从耶和华面前出来，烧尽坛上燔祭和脂油；百姓欢呼、俯伏。",
+              "第八天不是8章七天中的最后一天，而是就职预备之后新的节点。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "boundaries",
+        "title": "靠近圣所的责任",
+        "description": "9章与10章都提到火，结果却不同。",
+        "blocks": [
+          {
+            "id": "strange-fire",
+            "title": "拿答与亚比户：未经吩咐的火",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 10,
+              "verseStart": 1,
+              "verseEnd": 11
+            },
+            "summary": "亚伦两个儿子拿答、亚比户献上神未吩咐的凡火，火出来将他们烧灭。",
+            "details": [
+              "经文明确说未蒙吩咐，却没有交代全部技术细节；不凭空断定他们具体用了哪一种燃料。",
+              "随后有祭司进入会幕不可喝酒、要分辨圣与俗和洁净与不洁净的规定；经文没有直接说两人当时醉酒。",
+              "亚伦沉默；尸体被抬到营外，服事中的祭司仍受特定哀悼与离开会幕的限制。"
+            ]
+          },
+          {
+            "id": "sin-offering-debate",
+            "title": "同章后段：为什么赎罪祭没有吃",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 10,
+              "verseStart": 12,
+              "verseEnd": 20
+            },
+            "summary": "摩西查问赎罪祭的羊为何被焚烧；亚伦说明当日遭遇与顾虑，摩西听后认可。",
+            "details": [
+              "这段保留了摩西与亚伦围绕吃圣物的对话，不能只把10章概括为两人被烧灭。",
+              "赎罪祭血是否带入圣所，是摩西发问时的重要依据，回接6章祭物处理规则。"
+            ]
+          }
+        ]
+      }
+    ],
+    "scriptureChapters": [
+      8,
+      9,
+      10
+    ],
+    "related": [
+      {
+        "title": "出埃及记：献祭与祭司礼仪",
+        "href": "#/topics/sacrifices",
+        "summary": "对照会幕礼仪与祭司就职的先前指示。"
+      },
+      {
+        "title": "五种祭与祭物去向",
+        "href": "#/topics/leviticus-offerings",
+        "summary": "先看为什么献、献什么，再看谁能吃、什么要烧。"
+      },
+      {
+        "title": "洁净、不洁净与恢复",
+        "href": "#/topics/leviticus-purity",
+        "summary": "动物、生产、皮肤、衣物房屋和身体流出，怎样分开看。"
+      },
+      {
+        "title": "赎罪日与两只羊",
+        "href": "#/topics/leviticus-atonement",
+        "summary": "一只被宰献祭，一只担当所承认的罪，被送到旷野。"
+      },
+      {
+        "title": "圣洁生活、节期与土地",
+        "href": "#/topics/leviticus-holy-life",
+        "summary": "从敬拜、邻舍和公义，到安息、禧年与约的回应。"
+      }
+    ],
+    "notes": [
+      "本页为按主题编写的阅读摘要，不转载整章译文；点击经文可在Bible.com阅读。",
+      "主题分组是阅读安排，经文出处仍精确保留；仪式、叙事与解释分别说明。"
+    ],
+    "sources": [
+      {
+        "title": "World English Bible · 利未记8章",
+        "url": "https://ebible.org/engwebp/LEV08.htm"
+      },
+      {
+        "title": "World English Bible · 利未记9章",
+        "url": "https://ebible.org/engwebp/LEV09.htm"
+      },
+      {
+        "title": "World English Bible · 利未记10章",
+        "url": "https://ebible.org/engwebp/LEV10.htm"
+      }
+    ],
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-02",
+      "review": "已核对主要经文范围；待内容审核"
+    }
+  },
+  {
+    "id": "leviticus-purity",
+    "bookId": "leviticus",
+    "title": "洁净、不洁净与恢复",
+    "subtitle": "动物、生产、皮肤、衣物房屋和身体流出，怎样分开看。",
+    "scope": "利未记 11–15章",
+    "intro": "这些条例围绕可否接触、进入圣所与恢复礼仪生活展开。读的时候先问“不洁净怎样发生、持续多久、如何恢复”，不要把所有情况都归为个人作恶；生产和正常身体流出本身也可能涉及礼仪状态。",
+    "sections": [
+      {
+        "id": "daily-purity",
+        "title": "饮食与身体状态",
+        "description": "分别记住分类依据、时间与恢复方式。",
+        "blocks": [
+          {
+            "id": "animals",
+            "title": "动物分类与接触尸体",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 11,
+              "verseStart": 1,
+              "verseEnd": 47
+            },
+            "summary": "经文区分可吃与不可吃的动物，并规定触摸或处理动物尸体后可能发生的不洁净。",
+            "details": [
+              "陆地走兽的反刍、分蹄，水中生物的鳍与鳞，以及鸟、昆虫各有条款。",
+              "“可以吃”和“触摸死尸后的状态”是两层问题；可食牲畜自然死亡后也有接触规定。",
+              "本页按经文的礼仪分类说明，不把每个禁令都解释成已经证明的现代卫生原因。"
+            ]
+          },
+          {
+            "id": "childbirth",
+            "title": "生产之后：时间、献祭与经济能力",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 12,
+              "verseStart": 1,
+              "verseEnd": 8
+            },
+            "summary": "生产后有分段的洁净时间，期满带祭物；贫困者有以鸟代替羊羔的安排。",
+            "details": [
+              "生男孩先七天，再三十三天；生女孩先两周，再六十六天，两个阶段不要混为一段。",
+              "男孩第八天受割礼。期满的供物为燔祭与赎罪祭；经济不足时可用两只斑鸠或两只雏鸽。",
+              "这里记录礼仪规定，没有把生产本身定作道德犯罪，也没有解释男女期限不同的全部原因。"
+            ]
+          },
+          {
+            "id": "discharges",
+            "title": "身体流出：洗濯、等待与恢复",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 15,
+              "verseStart": 1,
+              "verseEnd": 33
+            },
+            "summary": "本章区分异常流出、遗精、经期与持续出血，并规定人、床和座位受影响后的处理。",
+            "details": [
+              "有些情形洗濯、等到晚上，有些须停止后计算七天，并于第八天献祭；不能一概说“都等七天”。",
+              "正常身体过程与异常流出分别有条款，不能统称性犯罪。",
+              "结尾把这些要求与百姓中的帐幕联系起来，说明关注的不只是个人身体。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "inspection",
+        "title": "察验与重新接纳",
+        "description": "祭司负责礼仪上的察验和宣告。",
+        "blocks": [
+          {
+            "id": "skin-clothes",
+            "title": "13章：皮肤与衣物的察验",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 13,
+              "verseStart": 1,
+              "verseEnd": 59
+            },
+            "summary": "祭司观察不同皮肤病征及衣物上的病斑；有些情况需要隔离后再复查。",
+            "details": [
+              "传统译名“大麻风”涵盖本段一组病征，不宜直接等同今天单一的汉森病诊断。",
+              "本章列出病斑颜色、深浅、毛发与扩散等观察；隔离并不是在这里施行一种医学治疗。",
+              "衣物也有同类病斑条款，因此这组词不能只理解为人的一种疾病。"
+            ]
+          },
+          {
+            "id": "restoration",
+            "title": "14章：复归的次序与房屋病斑",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 14,
+              "verseStart": 1,
+              "verseEnd": 57
+            },
+            "summary": "病得医治之后，祭司察看，再按程序举行洁净礼；房屋另有察验、拆除污染部分或整屋拆毁等规定。",
+            "details": [
+              "对人的洁净礼包括鸟、香柏木、朱红色线、牛膝草，随后洗濯、剃毛、等待及献祭。",
+              "经文先说病得医治，之后举行恢复礼仪，不能把仪式本身画成保证治病的方法。",
+              "房屋条款预设将来进入迦南地；房屋病斑不宜直接认定为某一种现代霉菌。"
+            ]
+          }
+        ]
+      }
+    ],
+    "scriptureChapters": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "related": [
+      {
+        "title": "五种祭与祭物去向",
+        "href": "#/topics/leviticus-offerings",
+        "summary": "先看为什么献、献什么，再看谁能吃、什么要烧。"
+      },
+      {
+        "title": "祭司就职与圣所的界限",
+        "href": "#/topics/leviticus-priests",
+        "summary": "从七天预备、第八天献祭，到拿答与亚比户的事件。"
+      },
+      {
+        "title": "赎罪日与两只羊",
+        "href": "#/topics/leviticus-atonement",
+        "summary": "一只被宰献祭，一只担当所承认的罪，被送到旷野。"
+      },
+      {
+        "title": "圣洁生活、节期与土地",
+        "href": "#/topics/leviticus-holy-life",
+        "summary": "从敬拜、邻舍和公义，到安息、禧年与约的回应。"
+      }
+    ],
+    "notes": [
+      "本页为按主题编写的阅读摘要，不转载整章译文；点击经文可在Bible.com阅读。",
+      "主题分组是阅读安排，经文出处仍精确保留；仪式、叙事与解释分别说明。"
+    ],
+    "sources": [
+      {
+        "title": "World English Bible · 利未记11章",
+        "url": "https://ebible.org/engwebp/LEV11.htm"
+      },
+      {
+        "title": "World English Bible · 利未记12章",
+        "url": "https://ebible.org/engwebp/LEV12.htm"
+      },
+      {
+        "title": "World English Bible · 利未记13章",
+        "url": "https://ebible.org/engwebp/LEV13.htm"
+      },
+      {
+        "title": "World English Bible · 利未记14章",
+        "url": "https://ebible.org/engwebp/LEV14.htm"
+      },
+      {
+        "title": "World English Bible · 利未记15章",
+        "url": "https://ebible.org/engwebp/LEV15.htm"
+      }
+    ],
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-02",
+      "review": "已核对主要经文范围；待内容审核"
+    },
+    "overview": {
+      "title": "三个常混淆的词",
+      "columns": [
+        "概念",
+        "这里怎样读",
+        "避免混同"
+      ],
+      "rows": [
+        [
+          "圣／俗",
+          "是否分别归神、是否属于圣物范围",
+          "俗不自动等于邪恶"
+        ],
+        [
+          "洁净／不洁净",
+          "按具体条款判断礼仪状态与恢复步骤",
+          "不洁净不自动等于犯了道德罪"
+        ],
+        [
+          "罪与赎罪",
+          "看经文明列的过犯、责任与赦免安排",
+          "出现赎罪祭，也须先读具体处境"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "leviticus-atonement",
+    "bookId": "leviticus",
+    "title": "赎罪日与两只羊",
+    "subtitle": "一只被宰献祭，一只担当所承认的罪，被送到旷野。",
+    "scope": "利未记 16章",
+    "intro": "16章回接亚伦两个儿子死亡的事件，先规定不能随时进入幔内，再叙述大祭司为自己、百姓和圣所行赎罪礼。一年一次的赎罪日，不能与每天的献祭混成同一流程。",
+    "sections": [
+      {
+        "id": "sequence",
+        "title": "赎罪日怎样进行",
+        "description": "先辨认对象，再看先后次序。",
+        "blocks": [
+          {
+            "id": "prepare",
+            "title": "预备：沐浴、细麻衣与祭物",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 16,
+              "verseStart": 1,
+              "verseEnd": 10
+            },
+            "summary": "亚伦沐浴、穿细麻圣衣，预备为自己与本家的公牛，以及百姓的两只公山羊等祭物；两羊抽签分别。",
+            "details": [
+              "这里突出细麻衣，不要直接套用大祭司所有华丽衣饰的形象。",
+              "两羊共同属于这次仪式，却有不同去向：一只归耶和华，一只归阿撒泻勒。",
+              "阿撒泻勒一词的具体含义有解释分歧；本页保留译名，以经文明述的行动为准。"
+            ]
+          },
+          {
+            "id": "blood",
+            "title": "血的礼仪：为自己、百姓与圣所",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 16,
+              "verseStart": 11,
+              "verseEnd": 19
+            },
+            "summary": "先处理为自己及本家的公牛，再处理为百姓的公山羊；血的礼仪也涉及至圣所、会幕和坛的洁净。",
+            "details": [
+              "香的烟云遮掩施恩座；不能把进入幔内画成拿着血直接随意走到约柜旁。",
+              "祭司自己也需要赎罪；本段不只处理百姓个人的过犯，也提圣所因不洁与过犯而需要洁净。",
+              "本页流程概括主要次序，不把多次进入与不同洒血位置合成一次动作。"
+            ],
+            "flow": [
+              "沐浴、穿细麻衣并预备祭物",
+              "为自己与本家宰公牛",
+              "带香与炭入幔内，形成烟云",
+              "按规定使用公牛血",
+              "宰为百姓的公山羊，按规定使用其血",
+              "为圣所、会幕和坛行洁净礼"
+            ]
+          },
+          {
+            "id": "living-goat",
+            "title": "活羊：承认罪，再送走",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 16,
+              "verseStart": 20,
+              "verseEnd": 28
+            },
+            "summary": "完成圣所、会幕和坛的赎罪礼后，亚伦双手按在活羊头上，承认以色列人的罪孽、过犯和罪，由指定的人送到旷野。",
+            "details": [
+              "活羊没有在本章被宰作祭牲；宰献的羊与送走的羊不能合并成同一只。",
+              "送羊者须洗衣、洗身后才回营；被带入圣所之血所属的公牛、公山羊，其皮肉和粪运到营外焚烧。",
+              "本章只说送到旷野，不把后世仪式的其他细节补进本章。"
+            ]
+          },
+          {
+            "id": "annual",
+            "title": "百姓怎样参与：一年一次",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 16,
+              "verseStart": 29,
+              "verseEnd": 34
+            },
+            "summary": "七月初十，百姓要刻苦己心、停止工作；这项赎罪礼每年一次。",
+            "details": [
+              "本地人与寄居者同受本段要求。",
+              "仪式、日期与全体百姓的回应共同构成赎罪日，不只是大祭司的个人行动。"
+            ]
+          }
+        ]
+      }
+    ],
+    "scriptureChapters": [
+      16
+    ],
+    "related": [
+      {
+        "title": "五种祭与祭物去向",
+        "href": "#/topics/leviticus-offerings",
+        "summary": "先看为什么献、献什么，再看谁能吃、什么要烧。"
+      },
+      {
+        "title": "祭司就职与圣所的界限",
+        "href": "#/topics/leviticus-priests",
+        "summary": "从七天预备、第八天献祭，到拿答与亚比户的事件。"
+      },
+      {
+        "title": "洁净、不洁净与恢复",
+        "href": "#/topics/leviticus-purity",
+        "summary": "动物、生产、皮肤、衣物房屋和身体流出，怎样分开看。"
+      },
+      {
+        "title": "圣洁生活、节期与土地",
+        "href": "#/topics/leviticus-holy-life",
+        "summary": "从敬拜、邻舍和公义，到安息、禧年与约的回应。"
+      }
+    ],
+    "notes": [
+      "本页为按主题编写的阅读摘要，不转载整章译文；点击经文可在Bible.com阅读。",
+      "主题分组是阅读安排，经文出处仍精确保留；仪式、叙事与解释分别说明。"
+    ],
+    "sources": [
+      {
+        "title": "World English Bible · 利未记16章",
+        "url": "https://ebible.org/engwebp/LEV16.htm"
+      }
+    ],
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-02",
+      "review": "已核对主要经文范围；待内容审核"
+    },
+    "overview": {
+      "title": "两只公山羊：不要弄混",
+      "columns": [
+        "羊",
+        "行动",
+        "去向",
+        "经文"
+      ],
+      "rows": [
+        [
+          "归耶和华的羊",
+          "宰为赎罪祭，血用于赎罪礼",
+          "血带入幔内，祭牲余部另按规定处理",
+          {
+            "bookId": "leviticus",
+            "chapter": 16,
+            "verseStart": 15,
+            "verseEnd": 19
+          }
+        ],
+        [
+          "归阿撒泻勒的活羊",
+          "按手承认百姓的罪，由指定的人送走",
+          "旷野",
+          {
+            "bookId": "leviticus",
+            "chapter": 16,
+            "verseStart": 20,
+            "verseEnd": 22
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "id": "leviticus-holy-life",
+    "bookId": "leviticus",
+    "title": "圣洁生活、节期与土地",
+    "subtitle": "从敬拜、邻舍和公义，到安息、禧年与约的回应。",
+    "scope": "利未记 17–27章",
+    "intro": "后半卷把圣洁铺展到共同生活：怎样处理血、性关系、邻舍与穷人，怎样守节和使用土地，以及违约的后果。祭坛与日常并非两个互不相干的世界。",
+    "sections": [
+      {
+        "id": "community",
+        "title": "敬拜与共同生活",
+        "description": "先看百姓中的边界与责任。",
+        "blocks": [
+          {
+            "id": "blood",
+            "title": "血与献祭：生命的归属",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 17,
+              "verseStart": 1,
+              "verseEnd": 16
+            },
+            "summary": "牲畜宰献、祭物的地点与不可吃血相连，经文用生命与血的关系说明规定。",
+            "details": [
+              "本段在旷野会幕的处境中说明献祭与宰牲，不把一张现代肉类饮食表当作它的全部意义。",
+              "血的规定关联赎罪；自然死或被野兽撕裂的动物另有洗濯和等到晚上的条款。"
+            ]
+          },
+          {
+            "id": "sexual-boundaries",
+            "title": "亲属、婚姻与禁戒",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 18,
+              "verseStart": 1,
+              "verseEnd": 30
+            },
+            "summary": "本章列出禁止的亲属性关系等禁令，要求以色列人不效法埃及与迦南的行为。",
+            "details": [
+              "“露下体”是本章反复出现的表达，应结合列出的亲属对象阅读。",
+              "条款还涉及经期性关系、奸淫、使儿女经火归摩洛、男男性行为及人与兽；不要省略本段真实涉及的内容。",
+              "这一页解释古代立约文本的要求，不把经文中的土地与群体后果改写成针对现代个人的处置指令。"
+            ]
+          },
+          {
+            "id": "neighbors",
+            "title": "19章：圣洁也关乎工资、收割和公平",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 19,
+              "verseStart": 1,
+              "verseEnd": 37
+            },
+            "summary": "尊亲、安息与敬拜，同留给穷人和寄居者的余粮、公平审判、诚实度量衡和爱邻舍放在同章。",
+            "details": [
+              "收割不割尽田角，也不拾尽落下的穗子；余粮留给穷人与寄居者。",
+              "不可欺压、不可扣留工价，不偏待穷人或有权势的人，不报仇也不埋怨。",
+              "对寄居者的爱与以色列人曾在埃及寄居相连；读圣洁不能只关注礼仪细节。"
+            ]
+          },
+          {
+            "id": "sanctions",
+            "title": "20章：禁令与群体后果",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 20,
+              "verseStart": 1,
+              "verseEnd": 27
+            },
+            "summary": "本章再论摩洛、交鬼与一些性禁令，并列出不同后果，强调分别为圣。",
+            "details": [
+              "18章主要列禁令，20章补充部分违犯的处罚，二者并非完全逐项重复。",
+              "死亡、剪除与无子等表述不能全部合并成同一种处罚；按具体经文阅读。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "holy-time",
+        "title": "圣物、祭司与节期",
+        "description": "留意不同身份、不同日期的要求。",
+        "blocks": [
+          {
+            "id": "priest-holiness",
+            "title": "祭司与大祭司的分别",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 21,
+              "verseStart": 1,
+              "verseEnd": 24
+            },
+            "summary": "祭司在丧事、婚姻与身体条件上有特定规定；大祭司的要求又更严格。",
+            "details": [
+              "普通祭司在近亲丧事上有例外，大祭司则另有要求。",
+              "身体有残疾的祭司后裔不可近坛献祭，但仍可吃圣物；服事限制与是否属于祭司家族不能混同。"
+            ]
+          },
+          {
+            "id": "holy-gifts",
+            "title": "吃圣物与合宜的祭物",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 22,
+              "verseStart": 1,
+              "verseEnd": 33
+            },
+            "summary": "祭司家庭吃圣物的资格、状态，以及祭牲是否合宜，都有具体限制。",
+            "details": [
+              "祭司不洁净时不可吃圣物；祭司家中的不同人员并非一律有同样资格。",
+              "祭物须按种类和情境符合要求，不可用有缺陷的祭牲随意应付。",
+              "初生牲畜有等待日期，也不可同日宰母与子；感谢祭肉的食用期限在本章再次提及。"
+            ]
+          },
+          {
+            "id": "calendar",
+            "title": "23章：一年中的节期",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 23,
+              "verseStart": 1,
+              "verseEnd": 44
+            },
+            "summary": "先提每周安息日，再按一年顺序列逾越节、无酵节、初熟献禾捆、七七节与七月的节期。",
+            "details": [
+              "正月十四日逾越节，十五日起无酵节七天；初熟献禾捆之后计算七个完整安息日，直到第五十天献新素祭。",
+              "七月初一是吹角纪念的圣会，初十赎罪日，十五日起住棚节七天，第八天另有严肃会。",
+              "日期用经文的月份表达，不直接换算为固定公历日；古代历法与现代年份的对应需另查。",
+              "节期与收割、安息、记念出埃及相连，期间还再次提醒给穷人与寄居者留余粮。"
+            ]
+          },
+          {
+            "id": "lamp-bread",
+            "title": "24章：灯、饼与营中的公义",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 24,
+              "verseStart": 1,
+              "verseEnd": 23
+            },
+            "summary": "前段说明常点的灯与每安息日更换的十二个饼，后段转到亵渎神名的事件和相关判例。",
+            "details": [
+              "饼分两行，每行六个，亚伦和子孙在圣处吃，回接圣物食用的主题。",
+              "亵渎神名的事件之后，出现伤害生命、损坏牲畜及同一律例适用于本地人与寄居者的规定。",
+              "“以眼还眼”在这段是司法处罚尺度的一部分，不等于个人可以自行报复。"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "land-covenant",
+        "title": "土地、约与奉献",
+        "description": "把安息与归还放进整本书的末段。",
+        "blocks": [
+          {
+            "id": "jubilee",
+            "title": "25章：安息年、禧年与赎回",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 25,
+              "verseStart": 1,
+              "verseEnd": 55
+            },
+            "summary": "土地每七年安息；七个安息年之后宣告禧年，涉及产业归还、亲属赎回和贫困者的处境。",
+            "details": [
+              "地属于神，土地交易按到禧年所剩收成年数估价；不等同现代土地永久所有权的买卖。",
+              "禧年在第五十年，赎罪日吹角宣告；安息年与禧年是相关而不同的时间安排。",
+              "田地、有城墙城内房屋、无城墙村庄房屋，以及利未人城邑各有差别，不能都套同一归还规则。",
+              "以色列贫困弟兄被卖服役与外邦奴仆的条款不同；44–46节仍容许占有和传承外邦奴仆，不能概括为“本章废除了所有奴隶制度”。"
+            ]
+          },
+          {
+            "id": "covenant",
+            "title": "26章：祝福、惩治与记念约",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 26,
+              "verseStart": 1,
+              "verseEnd": 46
+            },
+            "summary": "顺服与违约分别带来约中的祝福和惩治；后段仍提承认罪孽及神记念与列祖所立的约。",
+            "details": [
+              "雨水、收成、平安和神同住在祝福之中；惩治描写逐步加重，直到荒凉与被掳。",
+              "地荒凉时享安息，与25章土地安息形成照应。",
+              "这些是向古代立约群体说明的后果，不宜直接把一个现代人的疾病或贫穷判为他违约的证明。"
+            ]
+          },
+          {
+            "id": "vows",
+            "title": "27章：许愿、估价与奉献的边界",
+            "reference": {
+              "bookId": "leviticus",
+              "chapter": 27,
+              "verseStart": 1,
+              "verseEnd": 34
+            },
+            "summary": "末章处理许愿所涉及的人、牲畜、房屋、田地及十分之一，说明估价与赎回的不同规定。",
+            "details": [
+              "许愿涉及人的估价有年龄与性别差别，也有贫困者由祭司按能力估价的规定；这是许愿条例，不是人的价值排名。",
+              "圣别、许愿、永献与十分之一不是完全相同的类别；不是所有奉献都可按同样条件赎回。",
+              "某些赎回要加五分之一；牲畜十分之一另有不可挑选、调换的要求，读时看清对象。"
+            ]
+          }
+        ]
+      }
+    ],
+    "scriptureChapters": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "related": [
+      {
+        "title": "五种祭与祭物去向",
+        "href": "#/topics/leviticus-offerings",
+        "summary": "先看为什么献、献什么，再看谁能吃、什么要烧。"
+      },
+      {
+        "title": "祭司就职与圣所的界限",
+        "href": "#/topics/leviticus-priests",
+        "summary": "从七天预备、第八天献祭，到拿答与亚比户的事件。"
+      },
+      {
+        "title": "洁净、不洁净与恢复",
+        "href": "#/topics/leviticus-purity",
+        "summary": "动物、生产、皮肤、衣物房屋和身体流出，怎样分开看。"
+      },
+      {
+        "title": "赎罪日与两只羊",
+        "href": "#/topics/leviticus-atonement",
+        "summary": "一只被宰献祭，一只担当所承认的罪，被送到旷野。"
+      }
+    ],
+    "notes": [
+      "本页为按主题编写的阅读摘要，不转载整章译文；点击经文可在Bible.com阅读。",
+      "主题分组是阅读安排，经文出处仍精确保留；仪式、叙事与解释分别说明。"
+    ],
+    "sources": [
+      {
+        "title": "World English Bible · 利未记17章",
+        "url": "https://ebible.org/engwebp/LEV17.htm"
+      },
+      {
+        "title": "World English Bible · 利未记18章",
+        "url": "https://ebible.org/engwebp/LEV18.htm"
+      },
+      {
+        "title": "World English Bible · 利未记19章",
+        "url": "https://ebible.org/engwebp/LEV19.htm"
+      },
+      {
+        "title": "World English Bible · 利未记20章",
+        "url": "https://ebible.org/engwebp/LEV20.htm"
+      },
+      {
+        "title": "World English Bible · 利未记21章",
+        "url": "https://ebible.org/engwebp/LEV21.htm"
+      },
+      {
+        "title": "World English Bible · 利未记22章",
+        "url": "https://ebible.org/engwebp/LEV22.htm"
+      },
+      {
+        "title": "World English Bible · 利未记23章",
+        "url": "https://ebible.org/engwebp/LEV23.htm"
+      },
+      {
+        "title": "World English Bible · 利未记24章",
+        "url": "https://ebible.org/engwebp/LEV24.htm"
+      },
+      {
+        "title": "World English Bible · 利未记25章",
+        "url": "https://ebible.org/engwebp/LEV25.htm"
+      },
+      {
+        "title": "World English Bible · 利未记26章",
+        "url": "https://ebible.org/engwebp/LEV26.htm"
+      },
+      {
+        "title": "World English Bible · 利未记27章",
+        "url": "https://ebible.org/engwebp/LEV27.htm"
+      }
+    ],
+    "processing": {
+      "status": "prototype",
+      "updated": "2026-12-02",
+      "review": "已核对主要经文范围；待内容审核"
+    }
   }
 ]
