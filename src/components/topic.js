@@ -72,6 +72,7 @@ export function topicView(data,topic,sectionId){
   const section=topic.sections.find(s=>s.id===sectionId)||topic.sections[0];
   for(const s of topic.sections){const a=link(s.title,`#/topics/${topic.id}?section=${s.id}`,'button');if(s===section)a.setAttribute('aria-current','page');nav.append(a);}
   host.append(nav,el('h2','',section.title),el('p','muted',section.description));
+  if(section.comparison)host.append(comparisonTable(section.comparison));
   const choices=el('div','topic-choices'),body=el('section','topic-detail');body.setAttribute('aria-live','polite');
   const controls=section.blocks.map((b,i)=>{const control=button(b.title,()=>render(i),'button');choices.append(control);return control;});
   function render(index){

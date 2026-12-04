@@ -415,7 +415,7 @@ const levVerseCounts=[17,16,17,35,19,30,38,36,24,20,47,8,59,57,33,34,16,30,37,27
 for(const t of levTopics){
   levCoverage.push(...t.scriptureChapters);assert.ok(t.intro&&t.notes.length&&t.sources.length);
   for(const s of t.sections)for(const b of s.blocks){
-    const r=b.reference;assert.equal(r.bookId,'leviticus');assert.ok(t.scriptureChapters.includes(r.chapter));
+    const r=b.reference;assert.equal(r.bookId,'leviticus');assert.ok(t.scriptureChapters.includes(r.chapter)||t.sources.some(source=>source.url.endsWith('/LEV'+String(r.chapter).padStart(2,'0')+'.htm')),'Cross-topic exceptions must include their scripture source');
     assert.ok(r.verseStart>=1&&r.verseEnd>=r.verseStart&&r.verseEnd<=levVerseCounts[r.chapter-1]);
     assert.ok(b.summary&&b.details.length);
   }
